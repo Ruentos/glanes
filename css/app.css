@@ -113,7 +113,7 @@ h1, h2 { font-family: var(--serif); font-weight: 600; margin: 0; }
 textarea { min-height: 110px; resize: vertical; line-height: 1.45; }
 .recherche:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
 .tris { display: flex; gap: 8px; margin: 12px 0; }
-.tri { flex: 1; background: transparent; border: 1px solid var(--trait); border-radius: 10px; min-height: 40px; font-size: 13.5px; }
+.tri { flex: 1; background: transparent; border: 1px solid var(--trait); border-radius: 10px; min-height: 44px; font-size: 13.5px; }
 .tri.actif { background: var(--carte); border-color: var(--accent); }
 .totaux { display: flex; gap: 14px; font-size: 13px; color: var(--doux); margin: 6px 0 10px; flex-wrap: wrap; }
 .grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; }
