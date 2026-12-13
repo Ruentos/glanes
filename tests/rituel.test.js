@@ -130,3 +130,34 @@ test("repondreBonus révise sans toucher à la série", () => {
   assert.equal(e.cartes.v4.etape, 2);
   assert.equal(e.serie, serie);
 });
+
+import { marquerJourVide } from "../js/logique/rituel.js";
+import { enregistrerJour, serieAffichee } from "../js/logique/serie.js";
+
+test("un jour sans rien à jouer garde la série et le joker", () => {
+  let e = etatInitial();
+  e.serie = { compte: 41, dernierJour: "2026-12-12", jokerSemaine: null };
+  e.rituel = composerRituel(e, [], J);                 // 13 déc. : rien à faire
+  e = marquerJourVide(e, J);
+  assert.equal(e.serie.compte, 41);
+  assert.equal(serieAffichee(e.serie, "2026-12-14"), 41);
+  const s = enregistrerJour(e.serie, "2026-12-14");
+  assert.equal(s.compte, 42); assert.equal(s.jokerSemaine, null);
+});
+test("marquerJourVide ne ressuscite pas une série perdue", () => {
+  let e = etatInitial();
+  e.serie = { compte: 5, dernierJour: "2026-12-01", jokerSemaine: null };
+  e.rituel = composerRituel(e, [], J);
+  assert.equal(marquerJourVide(e, J).serie.compte, 0);
+});
+test("marquerJourVide ne fait rien si le rituel du jour a des cartes", () => {
+  let e = etatInitial();
+  e.rituel = composerRituel(e, RICHES, J);
+  assert.equal(marquerJourVide(e, J), e);
+});
+test("une réponse donnée après le changement de jour est ignorée", () => {
+  let e = etatInitial();
+  e.rituel = composerRituel(e, RICHES, "2026-12-12");
+  assert.equal(repondre(e, J, true), e);
+  assert.equal(validerDefi(e, J, true), e);
+});

@@ -43,6 +43,7 @@ const app = {
 
   async redessiner() {
     const ecran = app.ecran;
+    app.jourAffiche = app.aujourdhui();
     let noeud;
     try {
       const module = await ECRANS[ecran]();
@@ -72,9 +73,11 @@ async function demarrer() {
   app.redessiner();
 }
 
-// Au retour sur l'app (par exemple le lendemain), l'accueil se met à jour.
+// Si le jour a changé pendant que l'app dormait (par exemple après minuit), on repart de l'accueil.
 document.addEventListener("visibilitychange", () => {
-  if (document.visibilityState === "visible" && app.donnees && app.ecran === "accueil") app.redessiner();
+  if (document.visibilityState !== "visible" || !app.donnees) return;
+  if (app.jourAffiche !== app.aujourdhui()) app.aller("accueil");
+  else if (app.ecran === "accueil") app.redessiner();
 });
 
 if ("serviceWorker" in navigator && location.protocol !== "file:") {

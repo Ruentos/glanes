@@ -18,3 +18,11 @@ export function serieAffichee(serie, jour) {
   if (ecart === 2 && serie.jokerSemaine !== semaineIso(jour)) return serie.compte;
   return 0;
 }
+
+// Jour sans rien à jouer : la série est conservée (le joker est dépensé si un jour a été manqué juste avant).
+export function garderJour(serie, jour) {
+  if (serie.dernierJour === jour) return serie;
+  if (serieAffichee(serie, jour) === 0) return { ...serie, compte: 0 };
+  const joker = serie.dernierJour && ecartJours(serie.dernierJour, jour) === 2 ? semaineIso(jour) : serie.jokerSemaine;
+  return { ...serie, dernierJour: jour, jokerSemaine: joker };
+}

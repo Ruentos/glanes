@@ -91,3 +91,19 @@ test("motJuste utilise le n-ième trou", () => {
   assert.equal(m.avant, ""); assert.equal(m.plat, "Crevé"); assert.equal(m.options[m.bonne], "Fourbu");
   assert.equal(motJuste(RICHE, 2, creerRng(1)).plat, "très fatigué");
 });
+
+import { tirerMotLibre } from "../js/logique/bluff.js";
+
+test("tirerMotLibre exclut les mots riches et préfère zipf 1.5–3.5", () => {
+  const lx = [
+    { mot: "laconique", nature: "adj", zipf: 2.5, definition: "d" },
+    { mot: "rayon", nature: "nom", zipf: 4.8, definition: "d" },
+    { mot: "jambier", nature: "nom", zipf: 2.0, definition: "d" },
+  ];
+  const exclus = new Set(["laconique"]);
+  for (let g = 0; g < 30; g++) assert.equal(tirerMotLibre(lx, exclus, creerRng(g)).mot, "jambier");
+});
+test("tirerMotLibre se rabat sur n'importe quel mot non exclu", () => {
+  const lx = [{ mot: "a", nature: "nom", zipf: 6, definition: "d" }, { mot: "b", nature: "nom", zipf: 2, definition: "d" }];
+  assert.equal(tirerMotLibre(lx, new Set(["b"]), creerRng(1)).mot, "a");
+});

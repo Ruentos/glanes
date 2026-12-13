@@ -1,5 +1,5 @@
 import { el, pluriel } from "./commun.js";
-import { rituelDuJour } from "../logique/rituel.js";
+import { rituelDuJour, marquerJourVide } from "../logique/rituel.js";
 import { compter } from "../logique/herbier.js";
 import { serieAffichee } from "../logique/serie.js";
 
@@ -7,8 +7,12 @@ export function dessiner(app) {
   const jour = app.aujourdhui();
   const { etat, donnees } = app;
   const rituel = rituelDuJour(etat, donnees.riches, jour);
+  if (rituel.etapes.length === 0) {               // jour sans rien à jouer : la série est préservée
+    const e2 = marquerJourVide({ ...etat, rituel }, jour);
+    if (e2.serie !== etat.serie || etat.rituel !== rituel) app.maj(e2, { redessiner: false });
+  }
   const n = compter(etat);
-  const serie = serieAffichee(etat.serie, jour);
+  const serie = serieAffichee(app.etat.serie, jour);
 
   let tuileRituel;
   if (rituel.fini) {

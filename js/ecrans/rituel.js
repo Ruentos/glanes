@@ -1,6 +1,6 @@
 // Écrans du rituel : Bluff, mot juste, rappel, fin, défi d'écriture, tour bonus.
 import { el, hash, pluriel } from "./commun.js";
-import { rituelDuJour, repondre, validerDefi, repondreBonus } from "../logique/rituel.js";
+import { rituelDuJour, repondre, validerDefi, repondreBonus, marquerJourVide } from "../logique/rituel.js";
 import { creerRng, bluffRiche, bluffSimple, motJuste } from "../logique/bluff.js";
 import { contientMot } from "../logique/texte.js";
 import { serieAffichee } from "../logique/serie.js";
@@ -13,7 +13,10 @@ export function dessiner(app, params = {}) {
   const r = rituelDuJour(app.etat, app.donnees.riches, jour);
   if (app.etat.rituel !== r) app.maj({ ...app.etat, rituel: r }, { redessiner: false }); // pour reprendre plus tard
 
-  if (r.etapes.length === 0) return rienDeNeuf(app);
+  if (r.etapes.length === 0) {
+    app.maj(marquerJourVide(app.etat, jour), { redessiner: false });
+    return rienDeNeuf(app);
+  }
   if (r.fini) return fin(app, r, jour);
   const etape = r.etapes[r.index];
   const progression = { index: r.index, total: r.etapes.length };
@@ -21,7 +24,7 @@ export function dessiner(app, params = {}) {
   return carteBluff(app, {
     mot: etape.mot, jour, progression,
     libelle: etape.type === "rappel" ? "Rappel · tu te souviens ?" : "Le Bluff · une seule est vraie",
-    repondre: reussi => repondre(app.etat, jour, reussi),
+    repondre: reussi => repondre(app.etat, app.aujourdhui(), reussi),
     suivant: "Suivant",
   });
 }
@@ -76,7 +79,9 @@ function carteBluff(app, { mot, jour, progression, libelle, repondre: calculer, 
   const nature = riche ? `${riche.nature} · ${riche.registre}` : entree.nature;
 
   const opts = options(b.options, b.bonne, reussi => {
-    app.maj(calculer(reussi), { redessiner: false });
+    const nouvel = calculer(reussi);
+    if (nouvel === app.etat) { app.aller("accueil"); return; }   // le jour a changé entre-temps
+    app.maj(nouvel, { redessiner: false });
     const panneau = el("div", { class: "panneau" }, verdict(reussi),
       el("p", {}, el("span", { class: "titre" }, mot), " : ", riche ? riche.definition : entree.definition));
     if (riche) {
@@ -103,7 +108,9 @@ function carteMotJuste(app, mot, jour, progression) {
   const m = motJuste(riche, 0, creerRng(hash(`${jour}|${mot}|motjuste`)));
   const zone = el("div");
   const opts = options(m.options, m.bonne, reussi => {
-    app.maj(repondre(app.etat, jour, reussi), { redessiner: false });
+    const nouvel = repondre(app.etat, app.aujourdhui(), reussi);
+    if (nouvel === app.etat) { app.aller("accueil"); return; }
+    app.maj(nouvel, { redessiner: false });
     zone.replaceChildren(
       el("div", { class: "panneau" }, verdict(reussi), el("p", {}, m.explication),
         el("p", { class: "titre" }, "Les voisins"),
@@ -175,8 +182,8 @@ function defi(app, mot, jour) {
         el("ul", {}, riche.defi.exemples.map(x => el("li", { class: "exemple" }, x)))),
       el("p", { class: "doux" }, "Ta phrase emploie-t-elle le mot correctement ?"),
       el("div", { class: "actions rangee" },
-        el("button", { class: "bouton", onclick: () => app.maj(validerDefi(app.etat, jour, true)) }, "Juste ✓"),
-        el("button", { class: "bouton secondaire", onclick: () => app.maj(validerDefi(app.etat, jour, false)) }, "À revoir")));
+        el("button", { class: "bouton", onclick: () => app.maj(validerDefi(app.etat, app.aujourdhui(), true)) }, "Juste ✓"),
+        el("button", { class: "bouton secondaire", onclick: () => app.maj(validerDefi(app.etat, app.aujourdhui(), false)) }, "À revoir")));
   } }, "Valider ma phrase");
   texte.addEventListener("input", () => { valider.disabled = !texte.value.trim(); });
 
@@ -202,7 +209,7 @@ function dessinerBonus(app) {
   const mot = bonus[0];
   return carteBluff(app, {
     mot, jour, progression: null, libelle: "Tour bonus",
-    repondre: reussi => repondreBonus(app.etat, mot, reussi, jour),
+    repondre: reussi => repondreBonus(app.etat, mot, reussi, app.aujourdhui()),
     suivant: bonus.length > 1 ? "Encore une ?" : "Terminer",
     extra: el("button", { class: "lien", onclick: () => app.aller("accueil") }, "J'arrête là"),
   });

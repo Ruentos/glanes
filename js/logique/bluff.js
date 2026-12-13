@@ -71,3 +71,15 @@ export function motJuste(riche, n, rng) {
   const options = melanger(t.options, rng);
   return { avant: m[1], plat: m[2], apres: m[3], options, bonne: options.indexOf(t.reponse), explication: t.explication };
 }
+
+// Mot du mode libre : jamais un mot riche (il doit passer par le rituel), de préférence ni trop courant ni introuvable.
+export function tirerMotLibre(lexique, exclus, rng) {
+  const ok = e => !exclus.has(e.mot);
+  for (let i = 0; i < 60; i++) {
+    const e = lexique[Math.floor(rng() * lexique.length)];
+    if (ok(e) && e.zipf >= 1.5 && e.zipf <= 3.5) return e;
+  }
+  const candidats = lexique.filter(e => ok(e) && e.zipf >= 1.5 && e.zipf <= 3.5);
+  const pool = candidats.length ? candidats : lexique.filter(ok);
+  return pool[Math.floor(rng() * pool.length)];
+}

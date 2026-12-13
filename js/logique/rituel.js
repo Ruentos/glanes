@@ -1,7 +1,7 @@
 // Rituel du jour : au plus 5 cartes. Les rappels passent avant les mots nouveaux,
 // ce qui ne rentre pas va dans un tour bonus facultatif.
 import { nouvelleCarte, revoir, promouvoirArgent, employer, aRevoir } from "./srs.js";
-import { enregistrerJour } from "./serie.js";
+import { enregistrerJour, garderJour } from "./serie.js";
 
 const etape = (type, mot) => ({ type, mot, fait: false, reussi: null });
 
@@ -26,7 +26,7 @@ export function rituelDuJour(etat, riches, jour) {
 
 export function repondre(etat, jour, reussi) {
   const r = etat.rituel;
-  if (!r || r.fini || r.index >= r.etapes.length) return etat;
+  if (!r || r.jour !== jour || r.fini || r.index >= r.etapes.length) return etat;   // réponse d'un autre jour : ignorée
   const e = r.etapes[r.index];
   const cartes = { ...etat.cartes };
   const carte = cartes[e.mot];
@@ -42,7 +42,7 @@ export function repondre(etat, jour, reussi) {
 
 export function validerDefi(etat, jour, juste) {
   const r = etat.rituel;
-  if (!r?.defi?.mot) return etat;
+  if (!r?.defi?.mot || r.jour !== jour) return etat;
   const cartes = { ...etat.cartes };
   const carte = cartes[r.defi.mot];
   if (juste && carte) cartes[r.defi.mot] = employer(carte, jour);
@@ -54,4 +54,12 @@ export function repondreBonus(etat, mot, reussi, jour) {
   const cartes = carte ? { ...etat.cartes, [mot]: revoir(carte, reussi, jour) } : etat.cartes;
   const rituel = etat.rituel ? { ...etat.rituel, bonus: etat.rituel.bonus.filter(m => m !== mot) } : etat.rituel;
   return { ...etat, cartes, rituel };
+}
+
+// Le rituel du jour est vide (aucun mot à revoir, plus de mot inédit) : la série ne doit pas en souffrir.
+export function marquerJourVide(etat, jour) {
+  const r = etat.rituel;
+  if (!r || r.jour !== jour || r.etapes.length) return etat;
+  const serie = garderJour(etat.serie, jour);
+  return serie === etat.serie ? etat : { ...etat, serie };
 }

@@ -1,22 +1,14 @@
 // Mode libre : Bluff à volonté sur tout le lexique, avec un bouton pour cueillir les mots qui plaisent.
 import { el } from "./commun.js";
-import { creerRng, bluffSimple } from "../logique/bluff.js";
+import { creerRng, bluffSimple, tirerMotLibre } from "../logique/bluff.js";
 import { cueillir } from "../logique/herbier.js";
 
 const session = { bons: 0, total: 0 };          // compteur de la session, non sauvegardé
 let rng = creerRng(Date.now());
 
-function tirerMot(lexique) {
-  for (let i = 0; i < 40; i++) {
-    const e = lexique[Math.floor(rng() * lexique.length)];
-    if (e.zipf >= 1.5 && e.zipf <= 3.5) return e;
-  }
-  return lexique[Math.floor(rng() * lexique.length)];
-}
-
 export function dessiner(app) {
   const { lexique, index } = app.donnees;
-  const entree = tirerMot(lexique);
+  const entree = tirerMotLibre(lexique, app.donnees.richesParMot, rng);
   const b = bluffSimple(entree, index, rng);
   const zone = el("div");
   const boutons = b.options.map((texte, i) => el("button", { class: "option", onclick: () => choisir(i) }, texte));
