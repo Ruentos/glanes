@@ -1,0 +1,31 @@
+// Réglages : thème, remise à zéro, sources.
+import { el, appliquerTheme } from "./commun.js";
+import { etatInitial } from "../logique/stockage.js";
+
+const THEMES = [
+  { cle: "encre", nom: "Encre & Or", fond: "#1B2340", texte: "#F3EEE3", couleurs: ["#1B2340", "#E3B85C", "#F3EEE3"] },
+  { cle: "ocean", nom: "Océan & Corail", fond: "#0F3A3D", texte: "#EAF6F3", couleurs: ["#0F3A3D", "#66D9C6", "#FF7E66"] },
+];
+
+export function dessiner(app) {
+  const actuel = app.etat.reglages.theme;
+  return el("div", {},
+    el("div", { class: "entete" }, el("button", { class: "icone retour", onclick: () => app.aller("accueil") }, "← Accueil"), el("span")),
+    el("h1", { class: "accueil-titre", style: "margin-top:10px" }, "Réglages"),
+    el("div", { class: "section" }, el("h2", {}, "Couleurs"),
+      el("div", { class: "themes" }, THEMES.map(t => el("button", {
+        class: `theme${t.cle === actuel ? " actif" : ""}`, style: `background:${t.fond};color:${t.texte}`,
+        "aria-pressed": String(t.cle === actuel),
+        onclick: () => { appliquerTheme(t.cle); app.maj({ ...app.etat, reglages: { ...app.etat.reglages, theme: t.cle } }); },
+      }, el("div", { style: "font-weight:700" }, t.nom), el("div", { class: "sw" }, t.couleurs.map(c => el("span", { style: `background:${c}` }))))))),
+    el("div", { class: "section" }, el("h2", {}, "Progression"),
+      el("p", { class: "doux" }, "Efface ton herbier, ta série et le rituel en cours. Les couleurs sont conservées."),
+      el("button", { class: "bouton secondaire", onclick: () => {
+        if (!confirm("Effacer toute ta progression ? Cette action est définitive.")) return;
+        app.maj({ ...etatInitial(), reglages: app.etat.reglages }, { redessiner: false });
+        app.aller("accueil");
+      } }, "Réinitialiser ma progression")),
+    el("div", { class: "section" }, el("h2", {}, "À propos"),
+      el("p", { class: "doux" }, "Définitions issues du Wiktionnaire, licence CC BY-SA 4.0, extraites par kaikki.org. Fréquences : wordfreq."),
+      el("p", { class: "doux" }, "Le contenu des mots riches (bluffs, nuances, exemples) est rédigé pour Glanes.")));
+}
