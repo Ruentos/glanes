@@ -26,10 +26,10 @@ NATURES = {"noun": "nom", "adj": "adj", "verb": "verbe", "adv": "adv"}
 LETTRES = "a-zàâäçéèêëîïôöùûüÿœæ"
 MOT = re.compile(rf"^[{LETTRES}]+(-[{LETTRES}]+)*$")
 BAD_TAGS = {"form-of", "alt-of", "abbreviation", "initialism", "acronym", "obsolete", "archaic",
-            "vulgar", "offensive", "derogatory", "slur", "misspelling", "nonstandard", "dated",
+            "vulgar", "offensive", "derogatory", "slur", "misspelling", "nonstandard",
             "rare", "proscribed", "pronunciation-spelling", "eye-dialect", "historical", "uncommon",
             "trademark"}
-BAD_RAW = {"vulgaire", "injurieux", "péjoratif", "désuet", "archaïsme", "vieilli", "très rare",
+BAD_RAW = {"vulgaire", "injurieux", "péjoratif", "désuet", "archaïsme", "très rare",
            "rare", "ethnonyme", "argot", "sexualité", "insultes", "raciste", "homophobe",
            "anglicisme informel", "néologisme", "hapax", "marque", "marque commerciale", "marque déposée"}
 BAD_START = re.compile(

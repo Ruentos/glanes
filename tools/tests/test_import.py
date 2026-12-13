@@ -38,6 +38,16 @@ class TestGarder(unittest.TestCase):
     def test_zipf_minimum(self):
         self.assertIsNone(garder(ENTREES["zorglubique"]))
 
+    def test_garde_sens_vieilli(self):
+        d = {"word": "vergogne", "pos": "noun", "lang_code": "fr",
+             "senses": [{"glosses": ["Retenue, pudeur, modestie, honte."], "tags": ["dated", "literary"]}]}
+        self.assertIsNotNone(garder(d))
+
+    def test_rejette_sens_archaique(self):
+        d = {"word": "vergogne", "pos": "noun", "lang_code": "fr",
+             "senses": [{"glosses": ["Honte."], "tags": ["archaic"]}]}
+        self.assertIsNone(garder(d))
+
     def test_definition_terminee_par_point(self):
         r = garder(ENTREES["vergogne"])
         self.assertEqual(r[3], "Honte, pudeur.")
