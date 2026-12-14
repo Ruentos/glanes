@@ -1,5 +1,5 @@
 // Cache hors ligne de Glanes. Incrémenter VERSION à chaque changement de fichier.
-const VERSION = "glanes-v30";
+const VERSION = "glanes-v31";
 const FICHIERS = [
   "./", "index.html", "manifest.json", "css/app.css",
   "js/app.js", "js/donnees.js",
