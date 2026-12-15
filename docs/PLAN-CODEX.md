@@ -12,8 +12,8 @@ Glanes est une PWA de vocabulaire français, sans framework (modules ES), instal
 
 ## Où en est le projet (15/12/2026)
 
-- **Mots riches :** 3 322, répartis entre `contenu/riches/lot-002.json` et `lot-079.json`, plus les lots 83 à 89. Le build les rassemble dans `data/riches.json`.
-- **Cache :** la version actuelle est `glanes-v92`, indiquée dans `sw.js`. Chaque lot la fait monter de 1, automatiquement.
+- **Mots riches :** 3 443, dont 2 943 dans le vocabulaire général et 500 dans Langue verte, répartis entre `contenu/riches/lot-002.json` et `lot-089.json`. Le build les rassemble dans `data/riches.json`.
+- **Cache :** la version actuelle est `glanes-v96`, indiquée dans `sw.js`. Chaque lot la fait monter de 1, automatiquement.
 - **Langue verte :** 500 entrées uniques. Les lots 83 à 89 apportent 280 fiches et les lots précédents en fournissent 220, sans doublons ni changement de registre.
   - Dictionnaire visible par défaut, apprentissage désactivé par défaut. Les deux réglages sont indépendants.
   - Une découverte sur dix environ si activé. La désactivation retire aussi les rappels, défis et bonus concernés sans effacer les cartes.
@@ -37,15 +37,12 @@ Glanes est une PWA de vocabulaire français, sans framework (modules ES), instal
 
 ## Tâches, dans l'ordre
 
-### 1. Récupérer les lots 80 à 82 (rédigés juste avant la pause)
-Ils sont peut-être déjà écrits dans `C:\Users\yhp\AppData\Local\Temp\claude\s\756505604260\scratchpad\` sous les noms `lot80.json`, `lot81.json` et `lot82.json` :
-- **lot 80 :** 41 mots écartés trop vite, à remettre (liste 2 et 3 de `brouillons/lots79.json`) ;
-- **lot 81 :** des mots rares, de A à L ;
-- **lot 82 :** des mots rares, de M à Z.
-
-Pour chaque fichier présent : le copier dans `brouillons/`, le valider, relire les phrases, puis lancer `commit_lot.sh`. Pour chaque fichier absent : le rédiger soi-même avec la même mission.
+### 1. Lots 80 à 82 terminés
+121 fiches de vocabulaire général (65 courantes, 42 soutenues et 14 littéraires). Dans le lot 80, « éclaircie » remplace « dondon » pour éviter une appellation péjorative. Les lots 81 et 82 couvrent les lettres A à L puis M à Z.
 
 ### 2. Lots 83 à 89 terminés
+Les 500 étymologies ont été relues et 146 formulations révisées. Consulter [le relevé des sources et limites](ETYMOLOGIES-VERTE.md) pour les hypothèses et les origines non établies.
+
 Dictionnaire, filtres, fiche et réglages vérifiés localement. Pour les prochains lots, garder des exemples drôles et éviter les insultes visant un groupe.
 
 ### 3. Lots 90 et plus : continuer à étendre le vocabulaire
