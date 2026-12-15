@@ -147,3 +147,9 @@ textarea { min-height: 110px; resize: vertical; line-height: 1.45; }
 @keyframes monter { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 @keyframes pop { 0% { transform: scale(.6); opacity: 0; } 70% { transform: scale(1.1); opacity: 1; } 100% { transform: scale(1); } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+.interrupteur { display:flex; align-items:center; justify-content:space-between; gap:1rem; min-height:52px; cursor:pointer }
+.interrupteur input { appearance:none; flex:none; width:46px; height:26px; border-radius:20px; background:var(--trait); border:1px solid var(--doux); cursor:pointer }
+.interrupteur input::before { content:""; display:block; margin:3px; width:18px; height:18px; border-radius:50%; background:var(--texte) }
+.interrupteur input:checked { background:var(--accent) }
+.interrupteur input:checked::before { transform:translateX(20px); background:var(--sur-accent) }

@@ -6,9 +6,18 @@ import { enregistrerJour, garderJour } from "./serie.js";
 const etape = (type, mot) => ({ type, mot, fait: false, reussi: null });
 
 export function composerRituel(etat, riches, jour) {
-  const dus = aRevoir(Object.values(etat.cartes), jour);
+  const verts = new Set(riches.filter(r => r.registre === "vulgaire").map(r => r.mot));
+  const inclure = etat.reglages?.apprendreVerte;
+  const dus = aRevoir(Object.values(etat.cartes), jour).filter(c => inclure || !verts.has(c.mot));
   const R = Math.min(dus.length, 4);
-  const inedits = riches.filter(r => !(r.mot in etat.cartes)).map(r => r.mot);
+  const inedits = riches.filter(r => !verts.has(r.mot) && !(r.mot in etat.cartes)).map(r => r.mot);
+  if (inclure) {
+    // Une découverte verte sur dix, ou la suite du lot si les autres mots sont épuisés.
+    const restants = [...verts].filter(m => !(m in etat.cartes));
+    const appris = riches.length - inedits.length - restants.length;
+    if (!inedits.length) inedits.push(...restants);
+    else if (restants.length) inedits.splice((12 - appris % 10) % 10, 0, restants[0]);
+  }
   const N = Math.min(Math.max(1, 3 - Math.max(0, R - 1)), inedits.length);
   const nouveaux = inedits.slice(0, N);
   const rappels = dus.slice(0, R);
@@ -18,6 +27,21 @@ export function composerRituel(etat, riches, jour) {
   const defiMot = nouveaux[0] ?? rappels.find(c => c.type === "riche")?.mot ?? null;
   return { jour, etapes, index: 0, fini: false, bonus: dus.slice(R).map(c => c.mot),
            defi: { mot: defiMot, fait: false } };
+}
+
+// Lors du retrait du consentement, garder les réponses et la série acquises.
+export function sansLangueVerte(etat, riches) {
+  const r = etat.rituel;
+  if (!r) return etat;
+  const verts = new Set(riches.filter(m => m.registre === "vulgaire").map(m => m.mot));
+  const etapes = r.etapes.filter(e => !verts.has(e.mot));
+  const index = etapes.filter(e => e.fait).length;
+  const fini = r.fini || (index > 0 && index === etapes.length);
+  const rituel = !etapes.length && !r.fini ? null : {
+    ...r, etapes, index, fini, bonus: r.bonus.filter(m => !verts.has(m)),
+    defi: verts.has(r.defi.mot) ? { mot: null, fait: false } : r.defi,
+  };
+  return { ...etat, rituel, serie: fini && !r.fini ? enregistrerJour(etat.serie, r.jour) : etat.serie };
 }
 
 export function rituelDuJour(etat, riches, jour) {

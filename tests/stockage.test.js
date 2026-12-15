@@ -28,7 +28,7 @@ test("charger complète un état partiel", () => {
 });
 test("sauver puis charger redonne le même état", () => {
   const s = store();
-  const e = { ...etatInitial(), reglages: { theme: "ocean" } };
+  const e = { ...etatInitial(), reglages: { theme: "ocean", afficherVerte: false, apprendreVerte: true } };
   sauver(e, s);
   assert.deepEqual(charger(s), e);
 });

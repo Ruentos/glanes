@@ -6,7 +6,7 @@ export function etatInitial() {
     cartes: {},
     serie: { compte: 0, dernierJour: null, jokerSemaine: null },
     rituel: null,
-    reglages: { theme: "encre" },
+    reglages: { theme: "encre", afficherVerte: true, apprendreVerte: false },
   };
 }
 

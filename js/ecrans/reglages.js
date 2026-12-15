@@ -2,6 +2,20 @@
 import { el, appliquerTheme } from "./commun.js";
 import { etatInitial } from "../logique/stockage.js";
 
+import { sansLangueVerte } from "../logique/rituel.js";
+
+function interrupteur(app, cle, texte) {
+  return el("label", { class: "interrupteur" }, texte,
+    el("input", { type: "checkbox", role: "switch", checked: app.etat.reglages[cle],
+      onchange: e => {
+        const actif = e.target.checked;
+        const etat = cle === "apprendreVerte" && !actif && app.etat.rituel?.jour === app.aujourdhui()
+          ? sansLangueVerte(app.etat, app.donnees.riches) : app.etat;
+        app.maj({ ...etat, reglages: { ...etat.reglages, [cle]: actif } }, { redessiner: false });
+      },
+    }));
+}
+
 const THEMES = [
   { cle: "encre", nom: "Encre & Or", fond: "#1B2340", texte: "#F3EEE3", couleurs: ["#1B2340", "#E3B85C", "#F3EEE3"] },
   { cle: "ocean", nom: "Océan & Corail", fond: "#0F3A3D", texte: "#EAF6F3", couleurs: ["#0F3A3D", "#66D9C6", "#FF7E66"] },
@@ -18,6 +32,10 @@ export function dessiner(app) {
         "aria-pressed": String(t.cle === actuel),
         onclick: () => { appliquerTheme(t.cle); app.maj({ ...app.etat, reglages: { ...app.etat.reglages, theme: t.cle } }); },
       }, el("div", { style: "font-weight:700" }, t.nom), el("div", { class: "sw" }, t.couleurs.map(c => el("span", { style: `background:${c}` }))))))),
+    el("div", { class: "section" }, el("h2", {}, "Langue verte"),
+      interrupteur(app, "afficherVerte", "Afficher le dictionnaire sur l’accueil"),
+      interrupteur(app, "apprendreVerte", "Inclure les mots crus dans le rituel"),
+      el("p", { class: "doux" }, "L’ajout prend effet au prochain rituel. Si tu désactives cette option, les rappels et les bonus concernés s’arrêtent aussitôt. Tes mots restent dans l’herbier.")),
     el("div", { class: "section" }, el("h2", {}, "Progression"),
       el("p", { class: "doux" }, "Efface ton herbier, ta série et le rituel en cours. Les couleurs sont conservées."),
       el("button", { class: "bouton secondaire", onclick: () => {

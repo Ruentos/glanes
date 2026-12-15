@@ -6,6 +6,10 @@ export function normaliser(s) {
 // Le mot (ou une forme fléchie proche) figure-t-il dans la phrase ?
 export function contientMot(phrase, mot) {
   const m = normaliser(mot).trim();
+  if (/[ ’']/.test(m)) {
+    const mots = s => " " + normaliser(s).replace(/[^a-z-]+/g, " ").trim() + " ";
+    return mots(phrase).includes(mots(m));
+  }
   const jetons = normaliser(phrase).split(/[^a-z-]+/).filter(Boolean)
     .flatMap(j => (m.includes("-") ? [j] : [j, ...j.split("-")]));
   if (m.length <= 4) return jetons.includes(m);

@@ -46,7 +46,7 @@ export function dessiner(app) {
       el("div", {}, el("div", { class: "t" }, "Herbier"), el("div", { class: "s" }, n.total ? `${pluriel(n.total, "mot")} · ${n.or} en or` : "Encore vide"))),
   );
   const verts = listerVerts(donnees.riches).length;
-  if (verts) tuiles.push(el("button", { class: "tuile", onclick: () => app.aller("verte") }, el("span", { class: "emoji" }, "🤬"),
+  if (verts && etat.reglages.afficherVerte) tuiles.push(el("button", { class: "tuile", onclick: () => app.aller("verte") }, el("span", { class: "emoji" }, "🤬"),
     el("div", {}, el("div", { class: "t" }, "Langue verte"), el("div", { class: "s" }, `${pluriel(verts, "gros mot")} pour jurer avec style`))));
 
   return el("div", {},
