@@ -1,22 +1,34 @@
 // Rituel du jour : au plus 5 cartes. Les rappels passent avant les mots nouveaux,
 // ce qui ne rentre pas va dans un tour bonus facultatif.
+import { estVert } from "./verte.js";
 import { nouvelleCarte, revoir, promouvoirArgent, employer, aRevoir } from "./srs.js";
 import { enregistrerJour, garderJour } from "./serie.js";
 
 const etape = (type, mot) => ({ type, mot, fait: false, reussi: null });
 
 export function composerRituel(etat, riches, jour) {
-  const verts = new Set(riches.filter(r => r.registre === "vulgaire").map(r => r.mot));
+  const verts = new Set(riches.filter(estVert).map(r => r.mot));
   const inclure = etat.reglages?.apprendreVerte;
   const dus = aRevoir(Object.values(etat.cartes), jour).filter(c => inclure || !verts.has(c.mot));
   const R = Math.min(dus.length, 4);
   const inedits = riches.filter(r => !verts.has(r.mot) && !(r.mot in etat.cartes)).map(r => r.mot);
   if (inclure) {
     // Une découverte verte sur dix, ou la suite du lot si les autres mots sont épuisés.
-    const restants = [...verts].filter(m => !(m in etat.cartes));
+    // Alterner le vocabulaire cru et les autres registres du dictionnaire.
+    const crus = [], autres = [];
+    for (const r of riches) {
+      if (verts.has(r.mot) && !(r.mot in etat.cartes)) {
+        (r.registre === "vulgaire" ? crus : autres).push(r.mot);
+      }
+    }
+    const restants = [...crus, ...autres];
     const appris = riches.length - inedits.length - restants.length;
     if (!inedits.length) inedits.push(...restants);
-    else if (restants.length) inedits.splice((12 - appris % 10) % 10, 0, restants[0]);
+    else if (restants.length) {
+      const rang = verts.size - restants.length;
+      const prochain = rang % 2 ? autres[0] ?? crus[0] : crus[0] ?? autres[0];
+      inedits.splice((12 - appris % 10) % 10, 0, prochain);
+    }
   }
   const N = Math.min(Math.max(1, 3 - Math.max(0, R - 1)), inedits.length);
   const nouveaux = inedits.slice(0, N);
@@ -33,7 +45,7 @@ export function composerRituel(etat, riches, jour) {
 export function sansLangueVerte(etat, riches) {
   const r = etat.rituel;
   if (!r) return etat;
-  const verts = new Set(riches.filter(m => m.registre === "vulgaire").map(m => m.mot));
+  const verts = new Set(riches.filter(estVert).map(m => m.mot));
   const etapes = r.etapes.filter(e => !verts.has(e.mot));
   const index = etapes.filter(e => e.fait).length;
   const fini = r.fini || (index > 0 && index === etapes.length);

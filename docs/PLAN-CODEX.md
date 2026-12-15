@@ -12,12 +12,12 @@ Glanes est une PWA de vocabulaire français, sans framework (modules ES), instal
 
 ## Où en est le projet (15/12/2026)
 
-- **Mots riches :** 3 082, répartis entre `contenu/riches/lot-002.json` et `lot-079.json`, plus `lot-083.json`. Le build les rassemble dans `data/riches.json`.
-- **Cache :** la version actuelle est `glanes-v86`, indiquée dans `sw.js`. Chaque lot la fait monter de 1, automatiquement.
-- **Langue verte :** 40 entrées dans le lot 83, intégré avant les lots 80 à 82.
+- **Mots riches :** 3 322, répartis entre `contenu/riches/lot-002.json` et `lot-079.json`, plus les lots 83 à 89. Le build les rassemble dans `data/riches.json`.
+- **Cache :** la version actuelle est `glanes-v92`, indiquée dans `sw.js`. Chaque lot la fait monter de 1, automatiquement.
+- **Langue verte :** 500 entrées uniques. Les lots 83 à 89 apportent 280 fiches et les lots précédents en fournissent 220, sans doublons ni changement de registre.
   - Dictionnaire visible par défaut, apprentissage désactivé par défaut. Les deux réglages sont indépendants.
   - Une découverte sur dix environ si activé. La désactivation retire aussi les rappels, défis et bonus concernés sans effacer les cartes.
-  - Pour les futurs mots de registre « vulgaire », compléter les catégories dans `js/logique/verte.js`.
+  - Pour chaque nouvelle entrée de Langue verte, même familière, compléter les catégories dans `js/logique/verte.js`.
 
 ## Comment produire un lot
 
@@ -45,10 +45,10 @@ Ils sont peut-être déjà écrits dans `C:\Users\yhp\AppData\Local\Temp\claude\
 
 Pour chaque fichier présent : le copier dans `brouillons/`, le valider, relire les phrases, puis lancer `commit_lot.sh`. Pour chaque fichier absent : le rédiger soi-même avec la même mission.
 
-### 2. Lot 83 terminé
+### 2. Lots 83 à 89 terminés
 Dictionnaire, filtres, fiche et réglages vérifiés localement. Pour les prochains lots, garder des exemples drôles et éviter les insultes visant un groupe.
 
-### 3. Lots 84 et plus : continuer à étendre le vocabulaire
+### 3. Lots 90 et plus : continuer à étendre le vocabulaire
 Mélanger mots rares, mots soutenus, mots courants mais imagés et mots vulgaires. Les initiales X, Y et W sont peu représentées.
 
 ### 4. Avant de publier

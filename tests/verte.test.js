@@ -1,6 +1,7 @@
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { listerVerts } from "../js/logique/verte.js";
+import { categories, estVert, listerVerts } from "../js/logique/verte.js";
 
 const riches = [
   { mot: "pérenne", registre: "soutenu" },
@@ -57,4 +58,35 @@ test("expressions et apostrophes dans la recherche et le défi", () => {
   assert.equal(listerVerts(mots, "", "Insultes classiques").length, 0);
   assert.ok(contientMot("Il préfère s'en foutre.", "s’en foutre"));
   assert.ok(!contientMot("Il faudrait en foutre davantage.", "s’en foutre"));
+});
+
+test("une fiche familière peut appartenir à la langue verte sans changer de registre", () => {
+  const mot = { mot: "gougnafier", registre: "familier" };
+  assert.ok(estVert(mot));
+  assert.deepEqual(listerVerts([mot], "GOUG", "Insultes fleuries"), [mot]);
+  const profil = charger(null);
+  assert.equal(composerRituel(profil, [mot], jour).etapes.length, 0);
+  profil.reglages.apprendreVerte = true;
+  assert.equal(composerRituel(profil, [mot], jour).etapes[0].mot, mot.mot);
+  assert.equal(mot.registre, "familier");
+});
+
+test("une seule catégorie par entrée, recherche avec ou sans tirets", () => {
+  const mots = Object.values(categories).flat();
+  assert.equal(new Set(mots).size, mots.length);
+  const fiche = { mot: "tire-au-flanc", registre: "familier" };
+  assert.deepEqual(listerVerts([fiche], "tire au flanc"), [fiche]);
+});
+
+test("chaque entrée du dictionnaire correspond à une fiche unique et classée", () => {
+  const fiches = JSON.parse(readFileSync(new URL("../data/riches.json", import.meta.url), "utf8"));
+  const mots = Object.values(categories).flat();
+  assert.ok(mots.length >= 500);
+  assert.deepEqual(listerVerts(fiches).map(f => f.mot).sort(), mots.sort());
+  const profil = charger(null);
+  const ordinaires = fiches.filter(f => !estVert(f));
+  profil.cartes = Object.fromEntries(ordinaires.map(f => [f.mot, { mot: f.mot, du: "2100-01-01" }]));
+  assert.equal(composerRituel(profil, fiches, jour).etapes.length, 0);
+  profil.reglages.apprendreVerte = true;
+  assert.ok(composerRituel(profil, fiches, jour).etapes.length > 0);
 });

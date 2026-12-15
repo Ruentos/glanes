@@ -34,8 +34,8 @@ export function dessiner(app) {
       }, el("div", { style: "font-weight:700" }, t.nom), el("div", { class: "sw" }, t.couleurs.map(c => el("span", { style: `background:${c}` }))))))),
     el("div", { class: "section" }, el("h2", {}, "Langue verte"),
       interrupteur(app, "afficherVerte", "Afficher le dictionnaire sur l’accueil"),
-      interrupteur(app, "apprendreVerte", "Inclure les mots crus dans le rituel"),
-      el("p", { class: "doux" }, "L’ajout prend effet au prochain rituel. Si tu désactives cette option, les rappels et les bonus concernés s’arrêtent aussitôt. Tes mots restent dans l’herbier.")),
+      interrupteur(app, "apprendreVerte", "Inclure la langue verte dans le rituel"),
+      el("p", { class: "doux" }, "Ce réglage concerne aussi l’argot et les insultes familières. L’ajout prend effet au prochain rituel. Si tu désactives cette option, les rappels et les bonus concernés s’arrêtent aussitôt. Tes mots restent dans l’herbier.")),
     el("div", { class: "section" }, el("h2", {}, "Progression"),
       el("p", { class: "doux" }, "Efface ton herbier, ta série et le rituel en cours. Les couleurs sont conservées."),
       el("button", { class: "bouton secondaire", onclick: () => {
