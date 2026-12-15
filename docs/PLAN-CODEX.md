@@ -12,12 +12,12 @@ Glanes est une PWA de vocabulaire français, sans framework (modules ES), instal
 
 ## Où en est le projet (15/12/2026)
 
-- **Mots riches :** environ 3 040, répartis entre `contenu/riches/lot-002.json` et `lot-079.json`. Le build les rassemble dans `data/riches.json`.
-- **Cache :** la version actuelle est `glanes-v85`, indiquée dans `sw.js`. Chaque lot la fait monter de 1, automatiquement.
-- **Langue verte :** cette fonctionnalité est codée mais n'a encore aucun mot. Un mot vulgaire est un mot riche avec `"registre": "vulgaire"`.
-  - Il apparaît dans le rituel quotidien comme les autres mots riches.
-  - Il apparaît aussi dans la section « Langue verte » de l'accueil, qui reste cachée tant qu'elle ne contient aucun mot.
-  - Le code se trouve dans `js/logique/verte.js`, `js/ecrans/verte.js` et `tests/verte.test.js`.
+- **Mots riches :** 3 082, répartis entre `contenu/riches/lot-002.json` et `lot-079.json`, plus `lot-083.json`. Le build les rassemble dans `data/riches.json`.
+- **Cache :** la version actuelle est `glanes-v86`, indiquée dans `sw.js`. Chaque lot la fait monter de 1, automatiquement.
+- **Langue verte :** 40 entrées dans le lot 83, intégré avant les lots 80 à 82.
+  - Dictionnaire visible par défaut, apprentissage désactivé par défaut. Les deux réglages sont indépendants.
+  - Une découverte sur dix environ si activé. La désactivation retire aussi les rappels, défis et bonus concernés sans effacer les cartes.
+  - Pour les futurs mots de registre « vulgaire », compléter les catégories dans `js/logique/verte.js`.
 
 ## Comment produire un lot
 
@@ -45,13 +45,8 @@ Ils sont peut-être déjà écrits dans `C:\Users\yhp\AppData\Local\Temp\claude\
 
 Pour chaque fichier présent : le copier dans `brouillons/`, le valider, relire les phrases, puis lancer `commit_lot.sh`. Pour chaque fichier absent : le rédiger soi-même avec la même mission.
 
-### 2. Lot 83 et suivants : la langue verte
-Rédiger 40 mots avec `"registre": "vulgaire"` : gros mots, jurons, argot cru et insultes classiques (*emmerder*, *bordel*, *foutre*, *couillon*, *se branler*, *chiant*, *merdier*, *trou du cul*, *bordel de Dieu*, *putain*, *connard*…).
-- **Le ton :** des définitions exactes, avec l'étymologie, et des exemples drôles.
-- **À éviter :** les insultes qui visent une origine, une religion, une orientation sexuelle ou un handicap.
-
-Une fois le lot commité, vérifier dans l'app que la tuile « Langue verte » apparaît sur l'accueil, puis ouvrir une fiche.
-Pour servir l'app en local : `npx serve .` ou `python -m http.server`.
+### 2. Lot 83 terminé
+Dictionnaire, filtres, fiche et réglages vérifiés localement. Pour les prochains lots, garder des exemples drôles et éviter les insultes visant un groupe.
 
 ### 3. Lots 84 et plus : continuer à étendre le vocabulaire
 Mélanger mots rares, mots soutenus, mots courants mais imagés et mots vulgaires. Les initiales X, Y et W sont peu représentées.
