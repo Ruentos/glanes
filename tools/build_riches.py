@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parents[1]
-REGISTRES = {"courant", "soutenu", "littéraire", "familier"}
+REGISTRES = {"courant", "soutenu", "littéraire", "familier", "vulgaire"}
 OBLIGATOIRES = {"mot", "nature", "registre", "definition", "etymologie", "exemples", "bluffs",
                 "voisins", "trous", "defi"}
 CHAMPS = OBLIGATOIRES | {"piege"}

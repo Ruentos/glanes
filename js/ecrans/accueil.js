@@ -2,6 +2,7 @@ import { el, pluriel } from "./commun.js";
 import { rituelDuJour, marquerJourVide } from "../logique/rituel.js";
 import { compter } from "../logique/herbier.js";
 import { serieAffichee } from "../logique/serie.js";
+import { listerVerts } from "../logique/verte.js";
 
 export function dessiner(app) {
   const jour = app.aujourdhui();
@@ -44,6 +45,9 @@ export function dessiner(app) {
     el("button", { class: "tuile", onclick: () => app.aller("herbier") }, el("span", { class: "emoji" }, "🌿"),
       el("div", {}, el("div", { class: "t" }, "Herbier"), el("div", { class: "s" }, n.total ? `${pluriel(n.total, "mot")} · ${n.or} en or` : "Encore vide"))),
   );
+  const verts = listerVerts(donnees.riches).length;
+  if (verts) tuiles.push(el("button", { class: "tuile", onclick: () => app.aller("verte") }, el("span", { class: "emoji" }, "🤬"),
+    el("div", {}, el("div", { class: "t" }, "Langue verte"), el("div", { class: "s" }, `${pluriel(verts, "gros mot")} pour jurer avec style`))));
 
   return el("div", {},
     el("div", { class: "entete" },

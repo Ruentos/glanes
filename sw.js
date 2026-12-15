@@ -1,12 +1,12 @@
 // Cache hors ligne de Glanes. Incrémenter VERSION à chaque changement de fichier.
-const VERSION = "glanes-v83";
+const VERSION = "glanes-v84";
 const FICHIERS = [
   "./", "index.html", "manifest.json", "css/app.css",
   "js/app.js", "js/donnees.js",
   "js/logique/dates.js", "js/logique/texte.js", "js/logique/stockage.js", "js/logique/srs.js",
-  "js/logique/serie.js", "js/logique/bluff.js", "js/logique/rituel.js", "js/logique/herbier.js",
+  "js/logique/serie.js", "js/logique/bluff.js", "js/logique/rituel.js", "js/logique/herbier.js", "js/logique/verte.js",
   "js/ecrans/commun.js", "js/ecrans/accueil.js", "js/ecrans/rituel.js", "js/ecrans/libre.js",
-  "js/ecrans/herbier.js", "js/ecrans/fiche.js", "js/ecrans/reglages.js",
+  "js/ecrans/herbier.js", "js/ecrans/fiche.js", "js/ecrans/reglages.js", "js/ecrans/verte.js",
   "data/lexique.tsv", "data/riches.json",
   "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png",
 ];

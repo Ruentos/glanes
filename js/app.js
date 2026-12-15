@@ -10,6 +10,7 @@ const ECRANS = {
   bonus: () => import("./ecrans/rituel.js"),
   libre: () => import("./ecrans/libre.js"),
   herbier: () => import("./ecrans/herbier.js"),
+  verte: () => import("./ecrans/verte.js"),
   fiche: () => import("./ecrans/fiche.js"),
   reglages: () => import("./ecrans/reglages.js"),
 };

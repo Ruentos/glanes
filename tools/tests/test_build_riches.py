@@ -82,6 +82,9 @@ class TestValider(unittest.TestCase):
     def test_registre_connu(self):
         self.assertTrue(erreurs_sur(variante(registre="chic"), "registre"))
 
+    def test_registre_vulgaire_admis(self):
+        self.assertFalse(erreurs_sur(variante(registre="vulgaire"), "registre"))
+
     def test_bluff_different_definition(self):
         self.assertTrue(erreurs_sur(variante(bluffs=[OK["definition"].upper(), "autre"]), "bluffs"))
 
