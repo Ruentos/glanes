@@ -15,10 +15,10 @@ L'ordre des lots, puis l'ordre des mots dans chaque lot, est **l'ordre d'apparit
 ## Quels mots
 
 - **La cible :** les mots qu'on comprend vaguement sans jamais les employer. Ils sont assez courants pour servir au travail, dans un mail ou en discussion, et assez rares pour qu'on se démarque en les utilisant. Exemples : *pérenne, sibyllin, velléitaire, opiniâtre, ubuesque, rédhibitoire*.
+- **Les mots rares aussi :** les raretés curieuses (*callipyge*, *nycthémère*, *hanap*) sont bienvenues. On étend le vocabulaire, on ne le limite pas.
 - **À écarter :**
   - le jargon technique ou scientifique (*litharge*, *chromique*) ;
   - les mots trop vieillis que personne ne comprendrait ;
-  - les raretés curieuses (*callipyge*, *pétrichor*), qui restent dans le mode libre ;
   - les noms propres, les mots vulgaires et les mots blessants.
 - La liste des candidats est large, avec une fréquence zipf entre 1.7 et 3.4. La fréquence seule ne suffit pas à trier, car *callipyge* est à 1.69 et *palabrer* à 1.73 : le choix se fait à la main.
 
