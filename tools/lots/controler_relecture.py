@@ -20,13 +20,30 @@ def controler():
     with (ROOT / "docs/candidats-20k.tsv").open(encoding="utf8") as f:
         candidats = list(csv.reader(f, delimiter="\t"))[1:]
     assert len(candidats) == 10000
-    assert Counter(int(l[1]) for l in candidats) == Counter({n: 40 for n in range(255, 505)})
-    cles = {cle(w) for w in index}
+    assert Counter(int(l[0]) for l in candidats) == {15000: 5000, 20000: 5000}
+    par_lot = {}
     for palier, lot, mot, _, _ in candidats:
-        assert int(palier) == (15000 if int(lot) < 380 else 20000)
-        if not (ROOT / f"contenu/riches/lot-{lot}.json").exists():
-            assert cle(mot) not in cles, mot
-        cles.add(cle(mot))
+        assert int(palier) == (15000 if int(lot) <= 380 else 20000)
+        par_lot.setdefault(int(lot), []).append(mot)
+    assert set(par_lot) == set(range(255, 506))
+    assert sum(len(par_lot[n]) for n in range(255, 273)) == 700
+    cles = {cle(w) for w in index}
+    vus = set()
+    for numero, mots in par_lot.items():
+        if numero >= 273:
+            assert len(mots) == (20 if numero == 380 else 40), numero
+        chemin = ROOT / f"contenu/riches/lot-{numero}.json"
+        integre = chemin.exists()
+        if integre:
+            contenu = json.loads(chemin.read_bytes())
+            assert mots == [e["mot"] for e in contenu], numero
+            assert all(index.get(e["mot"]) == e for e in contenu), numero
+        for mot in mots:
+            identifiant = cle(mot)
+            assert identifiant not in vus, mot
+            if not integre:
+                assert identifiant not in cles, mot
+            vus.add(identifiant)
 
     with (ROOT / "docs/relecture-10k.tsv").open(encoding="utf8") as f:
         file = list(csv.reader(f, delimiter="\t"))[1:]

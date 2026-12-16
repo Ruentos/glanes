@@ -12,29 +12,48 @@ Glanes est une PWA de vocabulaire français, sans framework (modules ES), instal
 
 ## Reprise immédiate pour Claude ou Codex — 16/12/2026
 
-**Objectif approuvé de 20 000 fiches au total, dont 500 de Langue verte.** Paliers successifs de 10 000, 15 000 et 20 000. Le premier palier est atteint localement. Les objectifs incluent les 500 fiches de Langue verte.
+**Objectif approuvé de 20 000 fiches au total, dont 500 de Langue verte.** Paliers successifs de 10 000, 15 000 et 20 000. Les trois paliers sont atteints localement. Les objectifs incluent les 500 fiches de Langue verte.
 
-**Priorité immédiate — reprendre la relecture au lot 144, mot « accidenté ».** 313 fiches sur 2 851 corrigées, 2 538 restantes.
+**Priorité immédiate — reprendre la relecture au lot 150, mot « anisotrope ».** 450 fiches sur 2 851 corrigées, 2 401 restantes.
 
-**Prochain lot à rédiger — 280 (lots 255 à 272 tous commités (266 remplacé par sa version complète) ; 273 à 279 en cours par agents Sonnet, brouillons dans brouillons/lotNNN.json ; vérifier git log avant de reprendre). Procédure : lire brouillons/brief_cand.md (remplacer NN), puis dedup.py, valider_lot.py, bash tools/lots/commit_lot.sh N, ajouter Co-Authored-By par amend. Commiter les lots un par un en relançant dedup.py avant chacun.** Dernier lot validé et commité — 260 (lots 255 à 260 rédigés par Claude/Sonnet, tests OK). Total local : 10700 fiches ; il en reste environ 4 800 pour atteindre 15 000. Les lots 256 à 260 ont des tailles variables (29 à 40) : dedup.py retire les doublons entre brouillons parallèles, lancer dedup après chaque commit.
+**20 000 fiches intégrées localement.** Lots 255 à 505 terminés. Les deux paliers ont été atteints. Prochain travail — relecture éditoriale. Ne pas ajouter de lot 506 sans nouvel objectif.
 
-Avant de reprendre, vérifier `git status -sb`, les lots de `contenu/riches/`, les brouillons locaux et le compteur de `data/riches.json`. Si un lot existe déjà, vérifier son intégration avant de poursuivre. Le lot 129 et les suivants restent locaux sans commit. Reprendre dans ce même dossier, les changements ne sont pas sur GitHub.
+Avant de reprendre, vérifier `git status -sb`, les lots de `contenu/riches/`, les brouillons locaux et le compteur de `data/riches.json`. Si un lot existe déjà, vérifier son intégration avant de poursuivre. Les lots jusqu’au 272 sont commités localement. Vérifier les suivants avec git status et git log. Reprendre dans ce même dossier, les changements ne sont pas sur GitHub.
 
 **Après chaque lot validé et avant toute limite de session**, actualiser ici le dernier lot, le prochain numéro, le total, le reste à produire et le cache. Si un lot reste inachevé, indiquer son chemin et les contrôles restants. Ne compter que les fiches intégrées.
 
+## Contrôle des lots automatisés
+
+Dernière passe du 16 décembre — 11 fiches reprises avec l’Académie, dont 6 remplacements. Voir data/sources-20k.txt. Les 88 tests JavaScript et 31 tests Python passent. Sur 9 140 fiches préparées automatiquement, 8 354 ont au moins un exemple externe dont le sens reste à contrôler, dont 5 905 avec deux exemples externes (14 259 exemples à contrôler). Ce suivi est distinct des 2 401 priorités du premier palier.
+
+20 000 fiches reconstruites depuis les lots. 15 corrections supplémentaires après sondage, dont un remplacement et quatre consultations ciblées de l’Académie (air, canette, retraiter, prothèse). Les références de cette passe figurent dans data/sources-20k.txt.
+
+Palier de 15 000 vérifié par reconstruction intégrale. Une seconde passe a repris 28 fiches, dont quinze remplacements, et corrigé les renvois dans les exercices liés.
+
+Claude a intégré les lots 255 à 272. Les lots 274, 275, 276 et 278 ont été repris depuis ses brouillons, dédoublonnés et complétés. Les lots 273, 277, 279 et suivants sont préparés automatiquement à partir de Kaikki, Tatoeba, ELTeC et des romans français du projet Gutenberg. Les sources sont accessibles depuis les réglages. Contrôles de format, unicité, reconstruction des réponses, tests Python et JavaScript après chaque lot. Relecture linguistique par sondage seulement. À vérifier avant publication, en priorité les exemples externes et les mots polysémiques du [tableau de suivi](relecture-20k.tsv). « Même sens » signifie que l’exemple provient de la même rubrique du Wiktionnaire. Les autres rapprochements restent à confirmer.
+
+Les brouillons locaux sont dans `brouillons/reprise/` avec les journaux de tests. Les fichiers de contenu et le compteur intégré font foi. Le lot 380 doit contenir 20 fiches pour atteindre exactement 15 000, puis les lots 381 à 505 en comptent 40 chacun.
+
 ## État local
 
-- **Phase 1 en relecture.** 10 000 mots riches, dont 9 500 en vocabulaire général et 500 en Langue verte.
-- Le lot 128 est commité. Les lots 129 à 254 sont intégrés localement. Les 88 tests JavaScript et les 31 tests Python passent.
-- **Cache** « glanes-v359 » après corrections du lot 143.
+- **Palier de 20 000 atteint, relecture en cours.** 20 000 mots riches, dont 19 500 en vocabulaire général et 500 en Langue verte.
+- Lot 266 remplacé par sa version complète. Le compteur de data/riches.json prime sur le nombre théorique de mots par lot.
+- **Cache** « glanes-v614 » après corrections du lot 149.
 - **Choix des mots (demande du propriétaire) :** moitié mots communs mais riches (*chipoter*, *sibyllin*), moitié mots rares mais utilisables (*atrabilaire*, *vergogne*). Pas de niche (jargon technique, archaïsmes morts). Consigne complète : **`tools/lots/brief_5k.md`**.
 - Rien n'est poussé depuis v83 : demander l'accord avant `git push`.
 
 ## Suivi des lots 132 à 254
+- Lot 149 — 25 fiches prioritaires corrigées et testées. 7 articles de l’Académie consultés.
+- Lot 148 — 28 fiches prioritaires corrigées et testées. 7 articles de l’Académie consultés.
+- Lot 147 — 17 fiches prioritaires corrigées et testées. 5 articles de l’Académie consultés.
+- Lot 146 — 18 fiches prioritaires corrigées et testées. 7 articles de l’Académie consultés.
+- Lot 145 — 24 fiches prioritaires corrigées et testées. 2 articles de l’Académie consultés.
+- Lot 144 — 25 fiches prioritaires corrigées et testées. 3 articles de l’Académie consultés.
 - Lot 143 — 25 fiches prioritaires corrigées et testées. 4 articles de l’Académie consultés.
 - Lot 142 — 20 fiches prioritaires corrigées et testées. 4 articles de l’Académie consultés.
 - Lot 141 — 28 fiches prioritaires corrigées et testées. 3 articles de l’Académie consultés.
 - Lot 140 — 21 fiches prioritaires corrigées et testées. 4 articles de l’Académie consultés.
+- Lots 136 à 139 — 88 fiches prioritaires corrigées et testées.
 
 - Lots 132 à 135 — toutes les fiches prioritaires de ces quatre lots sont traitées. Le lot 134 en comptait 20 et le lot 135 en comptait 25.
 - Au-delà du lot 135 — 50 corrections ciblées, dont « promener », « réduit » et « parleur ». Retrait des formulations crues repérées dans les exemples et les voisins. Les autres entrées restent dans le tableau de relecture.
@@ -44,7 +63,7 @@ Avant de reprendre, vérifier `git status -sb`, les lots de `contenu/riches/`, l
 
 122 lots de 40 et un lot de 14 ont ajouté 4 894 fiches. Les fichiers de référence sont dans `contenu/riches/`. Brouillons et journaux des tests par lot dans `brouillons/phase10/` en local. Ne pas relancer l’intégration des lots terminés.
 
-Le fichier [relecture-10k.tsv](relecture-10k.tsv) contient les 2 538 fiches restant à contrôler sur 2 851. Reprendre au mot **accidenté**, lot 144. Voir les références par mot dans [sources-10k.txt](../data/sources-10k.txt).
+Le fichier [relecture-10k.tsv](relecture-10k.tsv) contient les 2 401 fiches restant à contrôler sur 2 851. Reprendre au mot **anisotrope**, lot 150. Voir les références par mot dans [sources-10k.txt](../data/sources-10k.txt).
 
 Les exercices qui reprennent la définition entière affichent un blanc et un indice séparé. Le contrôle final reconstruit les 4 894 phrases à partir des bonnes réponses. Les 500 fiches de Langue verte restent inchangées.
 
@@ -52,9 +71,9 @@ Les fiches sont adaptées automatiquement du Wiktionnaire via Kaikki. Les contr�
 
 ## Prochaine séance
 
-Les 10 000 mots du [tableau des candidats](candidats-20k.tsv) sont des propositions issues du lexique local Wiktionnaire via Kaikki, classées avec wordfreq. Les lots 255 à 379 visent 15 000 et les lots 380 à 504 visent 20 000. Aucun de ces candidats n’est encore intégré. Filtrer les mots techniques, les variantes et les entrées trop banales avant rédaction. Remplacer les candidats écartés dans le tableau pour conserver 40 mots par lot.
+Reprendre au lot 150 dans [le suivi prioritaire](relecture-10k.tsv). Le [tableau des 10 000 ajouts](candidats-20k.tsv) correspond aux lots intégrés de 255 à 505. En cas de remplacement, synchroniser le tableau, les sources et les exercices puis reconstruire data/riches.json.
 
-Pour la relecture, consulter les articles individuellement selon les difficultés. Les [conditions du site de l’Académie](https://www.dictionnaire-academie.fr/CGU) excluent l’extraction automatisée. Les 57 consultations directes sont référencées dans data/sources-10k.txt. Les autres corrections reposent sur une réécriture en français courant. Le nom technique « déclenche » a été remplacé par le verbe « déclencher » dans le lot 133, encore inédit.
+Pour la relecture, consulter les articles individuellement selon les difficultés. Les [conditions du site de l’Académie](https://www.dictionnaire-academie.fr/CGU) excluent l’extraction automatisée. Les 88 consultations directes sont référencées dans data/sources-10k.txt. Les autres corrections reposent sur une réécriture en français courant. Le nom technique « déclenche » a été remplacé par le verbe « déclencher » dans le lot 133, encore inédit.
 
 Après chaque série, retirer uniquement les lignes corrigées du TSV de relecture et exécuter `python tools/lots/controler_relecture.py`. Ce contrôle reconstruit les 4 894 phrases et régénère les [alertes](alertes-10k.tsv). Les alertes servent à orienter la relecture. Aucun score ne valide le sens d’un exemple. Conserver les sources à jour et ne pas réutiliser les anciens générateurs de brouillons qui écraseraient les corrections.
 
