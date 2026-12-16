@@ -12,9 +12,9 @@ Glanes est une PWA de vocabulaire français, sans framework (modules ES), instal
 
 ## Où en est le projet (16/12/2026)
 
-- **Objectif : 5 000 mots minimum.** Actuellement **4 320** (dont 500 en Langue verte, complète : plus de mots vulgaires).
-- Lots commités : lot-090 à lot-111. **En cours chez Claude (si absents de contenu/riches/, à faire)** : 112 = N à Q, 113 = R à Z, 114 = A-C, 115 = D-F, 116 = G-J, 117 = L-O, 118 = P-R, 119 = S-V. Ensuite 120 et suivants jusqu'à 5 000 (~10 lots de plus). Avant de commencer un numéro, vérifier qu'il n'existe pas déjà dans contenu/riches/ ni dans brouillons/.
-- **Cache :** `glanes-v118` dans `sw.js` (monte de 1 par lot, automatiquement).
+- **Objectif : 5 000 mots minimum.** Actuellement **4 519** (dont 500 en Langue verte, complète : plus de mots vulgaires).
+- Lots commités : lot-090 à lot-113, 115, 117, 118. **En cours chez Claude (si absents de contenu/riches/, à faire)** : 114 = A-C, 116 = G-J, 119 = S-V, 120 = A-B, 121 = C-D, 122 = E-G, 123 = H-M, 124 = N-R, 125 = S-Z. Après eux on devrait être vers 4 880 : 3 ou 4 lots de plus pour passer 5 000. Avant de commencer un numéro, vérifier qu'il n'existe pas déjà dans contenu/riches/ ni dans brouillons/.
+- **Cache :** `glanes-v123` dans `sw.js` (monte de 1 par lot, automatiquement).
 - **Choix des mots (demande du propriétaire) :** moitié mots communs mais riches (*chipoter*, *sibyllin*), moitié mots rares mais utilisables (*atrabilaire*, *vergogne*). Pas de niche (jargon technique, archaïsmes morts). Consigne complète : **`tools/lots/brief_5k.md`**.
 - Rien n'est poussé depuis v83 : demander l'accord avant `git push`.
 
