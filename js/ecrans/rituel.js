@@ -1,7 +1,7 @@
 // Écrans du rituel : Bluff, mot juste, rappel, fin, défi d'écriture, tour bonus.
 import { el, hash, pluriel } from "./commun.js";
 import { rituelDuJour, repondre, validerDefi, repondreBonus, marquerJourVide } from "../logique/rituel.js";
-import { creerRng, bluffRiche, bluffSimple, motJuste } from "../logique/bluff.js";
+import { creerRng, bluffRiche, bluffSimple, motJuste, indiceSepare } from "../logique/bluff.js";
 import { contientMot } from "../logique/texte.js";
 import { serieAffichee } from "../logique/serie.js";
 
@@ -85,7 +85,7 @@ function carteBluff(app, { mot, jour, progression, libelle, repondre: calculer, 
     const panneau = el("div", { class: "panneau" }, verdict(reussi),
       el("p", {}, el("span", { class: "titre" }, mot), " : ", riche ? riche.definition : entree.definition));
     if (riche) {
-      panneau.append(el("p", { class: "doux" }, riche.etymologie), el("p", { class: "exemple" }, `« ${riche.exemples[0]} »`));
+      panneau.append(el("p", { class: "doux" }, riche.etymologie), el("p", { class: "exemple" }, `« ${riche.exemples[indiceSepare(riche) ? 1 : 0]} »`));
     }
     zone.replaceChildren(panneau, el("div", { class: "actions" },
       el("button", { class: "bouton", onclick: () => app.redessiner() }, suivant), extra || null));
@@ -106,22 +106,23 @@ function carteMotJuste(app, mot, jour, progression) {
   const riche = app.donnees.richesParMot.get(mot);
   if (!riche) return el("div", {}, el("button", { class: "bouton", onclick: () => app.maj(repondre(app.etat, jour, true)) }, "Suivant"));
   const m = motJuste(riche, 0, creerRng(hash(`${jour}|${mot}|motjuste`)));
+  const avecIndice = indiceSepare(riche);
   const zone = el("div");
   const opts = options(m.options, m.bonne, reussi => {
     const nouvel = repondre(app.etat, app.aujourdhui(), reussi);
     if (nouvel === app.etat) { app.aller("accueil"); return; }
     app.maj(nouvel, { redessiner: false });
     zone.replaceChildren(
-      el("div", { class: "panneau" }, verdict(reussi), el("p", {}, m.explication),
-        el("p", { class: "titre" }, "Les voisins"),
+      el("div", { class: "panneau" }, verdict(reussi), el("p", {}, avecIndice ? m.avant + m.options[m.bonne] + m.apres : m.explication),
+        el("p", { class: "titre" }, avecIndice ? "À comparer" : "Les voisins"),
         el("ul", {}, riche.voisins.map(v => el("li", {}, el("strong", {}, v.mot), " : ", v.nuance)))),
       el("div", { class: "actions" }, el("button", { class: "bouton", onclick: () => app.redessiner() }, "Suivant")));
   });
   return el("div", { style: "display:flex;flex-direction:column;flex:1" },
     haut(app, ""),
     el("div", { class: "libelle" }, "Le mot juste"),
-    el("p", { class: "phrase" }, m.avant, el("span", { class: "plat" }, m.plat), m.apres),
-    el("p", { class: "doux", style: "margin:0 0 12px" }, "Quel mot remplace le mieux l'expression surlignée ?"),
+    el("p", { class: "phrase" }, m.avant, el("span", { class: "plat" }, avecIndice ? "____" : m.plat), m.apres),
+    el("p", { class: "doux", style: "margin:0 0 12px" }, avecIndice ? "Indice · " + riche.definition : "Quel mot remplace le mieux l'expression surlignée ?"),
     opts, zone, bas(progression));
 }
 

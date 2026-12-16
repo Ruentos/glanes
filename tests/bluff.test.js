@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { creerRng, melanger, indexerLexique, bluffRiche, bluffSimple, motJuste } from "../js/logique/bluff.js";
+import { creerRng, melanger, indexerLexique, bluffRiche, bluffSimple, motJuste, indiceSepare } from "../js/logique/bluff.js";
 
 const RICHE = {
   mot: "fourbu", definition: "Épuisé de fatigue.", bluffs: ["Frotté jusqu'à briller.", "Rusé et trompeur."],
@@ -77,6 +77,11 @@ test("une définition identique n'est jamais prise comme leurre", () => {
     assert.equal(b.options.filter(o => o === lx[0].definition).length, 1);
   }
 });
+test("une définition complète sert d’indice séparé", () => {
+  assert.equal(indiceSepare(RICHE), false);
+  assert.equal(indiceSepare({ ...RICHE, trous: [{ phrase: "Il est {épuisé de fatigue}." }] }), true);
+});
+
 test("motJuste découpe la phrase", () => {
   const m = motJuste(RICHE, 0, creerRng(1));
   assert.equal(m.avant, "Après la rando il était ");

@@ -65,6 +65,12 @@ export function bluffSimple(entree, index, rng) {
   return presenter(entree.mot, vraie, choisis, rng);
 }
 
+// Quand la paraphrase reprend la définition entière, la lire en dehors de la phrase.
+export function indiceSepare(riche) {
+  const expression = riche.trous[0].phrase.match(/\{([^{}]+)\}/)?.[1];
+  return expression?.toLowerCase() === riche.definition.slice(0, -1).toLowerCase();
+}
+
 export function motJuste(riche, n, rng) {
   const t = riche.trous[n % riche.trous.length];
   const m = t.phrase.match(/^(.*?)\{([^{}]+)\}(.*)$/s);

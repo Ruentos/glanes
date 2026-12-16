@@ -45,5 +45,5 @@ export function dessiner(app) {
       } }, "Réinitialiser ma progression")),
     el("div", { class: "section" }, el("h2", {}, "À propos"),
       el("p", { class: "doux" }, "Définitions issues du Wiktionnaire, licence CC BY-SA 4.0, extraites par kaikki.org. Fréquences : wordfreq."),
-      el("p", { class: "doux" }, "Le contenu des mots riches (bluffs, nuances, exemples) est rédigé pour Glanes.")));
+      el("p", { class: "doux" }, "Les lots 132 à 254 adaptent aussi des étymologies et exemples du Wiktionnaire. ", el("a", { href: "data/sources-10k.txt" }, "Sources et licence"))));
 }

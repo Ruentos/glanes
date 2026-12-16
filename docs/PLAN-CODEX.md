@@ -12,9 +12,11 @@ Glanes est une PWA de vocabulaire français, sans framework (modules ES), instal
 
 ## Reprise immédiate pour Claude ou Codex — 16/12/2026
 
-**Objectif approuvé de 20 000 fiches au total, dont 500 de Langue verte.** Paliers successifs de 10 000, 15 000 et 20 000. Travailler sur les 10 000 en premier. Les objectifs incluent les 500 fiches de Langue verte.
+**Objectif approuvé de 20 000 fiches au total, dont 500 de Langue verte.** Paliers successifs de 10 000, 15 000 et 20 000. Le premier palier est atteint localement. Les objectifs incluent les 500 fiches de Langue verte.
 
-**Prochain lot à rédiger — 132.** Il manque 4 894 fiches au premier palier. Le dernier lot validé est le 131.
+**Priorité immédiate — reprendre la relecture au lot 144, mot « accidenté ».** 313 fiches sur 2 851 corrigées, 2 538 restantes.
+
+**Prochain lot à rédiger — 255.** Dernier lot validé localement — 254. Palier de 10 000 atteint. Il reste 5 000 fiches pour atteindre 15 000.
 
 Avant de reprendre, vérifier `git status -sb`, les lots de `contenu/riches/`, les brouillons locaux et le compteur de `data/riches.json`. Si un lot existe déjà, vérifier son intégration avant de poursuivre. Le lot 129 et les suivants restent locaux sans commit. Reprendre dans ce même dossier, les changements ne sont pas sur GitHub.
 
@@ -22,15 +24,39 @@ Avant de reprendre, vérifier `git status -sb`, les lots de `contenu/riches/`, l
 
 ## État local
 
-- **Phase 1 en cours.** 5 106 mots riches, dont 4 606 en vocabulaire général et 500 en Langue verte.
-- Le lot 128 est commité. Les lots 129 à 131 sont intégrés et validés localement, sans commit. Les 87 tests JavaScript et les 31 tests Python passent.
-- **Cache** `glanes-v135` dans `sw.js`. Déjà incrémenté pour le lot 131.
+- **Phase 1 en relecture.** 10 000 mots riches, dont 9 500 en vocabulaire général et 500 en Langue verte.
+- Le lot 128 est commité. Les lots 129 à 254 sont intégrés localement. Les 88 tests JavaScript et les 31 tests Python passent.
+- **Cache** « glanes-v353 » après corrections du lot 143.
 - **Choix des mots (demande du propriétaire) :** moitié mots communs mais riches (*chipoter*, *sibyllin*), moitié mots rares mais utilisables (*atrabilaire*, *vergogne*). Pas de niche (jargon technique, archaïsmes morts). Consigne complète : **`tools/lots/brief_5k.md`**.
 - Rien n'est poussé depuis v83 : demander l'accord avant `git push`.
 
+## Suivi des lots 132 à 254
+- Lot 143 — 25 fiches prioritaires corrigées et testées. 4 articles de l’Académie consultés.
+- Lot 142 — 20 fiches prioritaires corrigées et testées. 4 articles de l’Académie consultés.
+- Lot 141 — 28 fiches prioritaires corrigées et testées. 3 articles de l’Académie consultés.
+- Lot 140 — 21 fiches prioritaires corrigées et testées. 4 articles de l’Académie consultés.
+
+- Lots 132 à 135 — toutes les fiches prioritaires de ces quatre lots sont traitées. Le lot 134 en comptait 20 et le lot 135 en comptait 25.
+- Au-delà du lot 135 — 50 corrections ciblées, dont « promener », « réduit » et « parleur ». Retrait des formulations crues repérées dans les exemples et les voisins. Les autres entrées restent dans le tableau de relecture.
+- Lot 133 — 26 fiches prioritaires corrigées. Consultations ciblées de l’Académie pour 7 mots. Exemples, exercices et nuances réécrits. Tests Python et JS réussis.
+
+- Lot 132 — 10 fiches prioritaires revues avec la 9e édition de l’Académie. Nouveaux exemples, exercices, bluffs et nuances. Tests Python et JS réussis.
+
+122 lots de 40 et un lot de 14 ont ajouté 4 894 fiches. Les fichiers de référence sont dans `contenu/riches/`. Brouillons et journaux des tests par lot dans `brouillons/phase10/` en local. Ne pas relancer l’intégration des lots terminés.
+
+Le fichier [relecture-10k.tsv](relecture-10k.tsv) contient les 2 538 fiches restant à contrôler sur 2 851. Reprendre au mot **accidenté**, lot 144. Voir les références par mot dans [sources-10k.txt](../data/sources-10k.txt).
+
+Les exercices qui reprennent la définition entière affichent un blanc et un indice séparé. Le contrôle final reconstruit les 4 894 phrases à partir des bonnes réponses. Les 500 fiches de Langue verte restent inchangées.
+
+Les fiches sont adaptées automatiquement du Wiktionnaire via Kaikki. Les contrôles portent sur les doublons, le format, la reconstruction des exemples et les tests de l’application. Relecture par sondage seulement. Vérifier en priorité le sens des exemples, les voisins et les étymologies avant publication. Aucune validation systématique par l’Académie française.
+
 ## Prochaine séance
 
-Claude peut commencer au lot 132. Les lots 130 et 131 ont surtout ajouté des noms. Pour varier, privilégier les verbes et adjectifs, avec environ 20 mots courants à sens riche et 20 mots moins fréquents mais utilisables. Il reste 122 lots de 40 et un dernier complément de 14 si tous les lots sont complets. Vérifier le total après chaque intégration.
+Les 10 000 mots du [tableau des candidats](candidats-20k.tsv) sont des propositions issues du lexique local Wiktionnaire via Kaikki, classées avec wordfreq. Les lots 255 à 379 visent 15 000 et les lots 380 à 504 visent 20 000. Aucun de ces candidats n’est encore intégré. Filtrer les mots techniques, les variantes et les entrées trop banales avant rédaction. Remplacer les candidats écartés dans le tableau pour conserver 40 mots par lot.
+
+Pour la relecture, consulter les articles individuellement selon les difficultés. Les [conditions du site de l’Académie](https://www.dictionnaire-academie.fr/CGU) excluent l’extraction automatisée. Les 57 consultations directes sont référencées dans data/sources-10k.txt. Les autres corrections reposent sur une réécriture en français courant. Le nom technique « déclenche » a été remplacé par le verbe « déclencher » dans le lot 133, encore inédit.
+
+Après chaque série, retirer uniquement les lignes corrigées du TSV de relecture et exécuter `python tools/lots/controler_relecture.py`. Ce contrôle reconstruit les 4 894 phrases et régénère les [alertes](alertes-10k.tsv). Les alertes servent à orienter la relecture. Aucun score ne valide le sens d’un exemple. Conserver les sources à jour et ne pas réutiliser les anciens générateurs de brouillons qui écraseraient les corrections.
 
 Sous Windows, le Python utilisé pour les tests se trouve dans `$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe`. Si nécessaire, définir `$env:PYTHONPATH="brouillons/deps"` pour wordfreq et `$env:PYTHONIOENCODING="utf-8"` dans PowerShell. Le fichier `tools/brut/fr-extract.jsonl.gz` contient les notices locales du Wiktionnaire.
 
@@ -60,7 +86,7 @@ Les 500 étymologies ont été relues et 146 formulations révisées. Consulter 
 
 Dictionnaire, filtres, fiche et réglages vérifiés localement. Pour les prochains lots, garder des exemples drôles et éviter les insultes visant un groupe.
 
-### 3. Phase 1 — 10 000 fiches
+### 3. Phase 1 — 10 000 fiches intégrées, relecture en cours
 
 Suivre les critères de `tools/lots/brief_5k.md` pour les séries de 40. Le titre historique du brief est dépassé. Adapter le dernier lot au solde du palier. Privilégier la 9e édition du [Dictionnaire de l’Académie française](https://www.dictionnaire-academie.fr/) pour les sens et usages, compléter avec le TLFi et le Wiktionnaire pour les étymologies. Rédiger des définitions et exercices originaux.
 
