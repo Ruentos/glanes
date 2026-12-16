@@ -35,8 +35,24 @@ function presenter(mot, vraie, leurres, rng) {
   return { mot, options, bonne: options.indexOf(vraie) };
 }
 
+// Certains lots numérotent les acceptions, d’autres ont un champ autresSens.
+export function sensDuMot(riche) {
+  const texte = riche.definition;
+  const numeros = [...texte.matchAll(/(?:^|\s)(\d+)\.\s+/gu)];
+  const numerote = numeros.length > 1 && numeros[0].index === 0 &&
+    numeros.every((m, i) => Number(m[1]) === i + 1);
+  const sens = numerote ? numeros.map((m, i) => {
+    const s = texte.slice(m.index + m[0].length, numeros[i + 1]?.index).trim().replace(/\s*;$/, "");
+    return /[.!?…]$/.test(s) ? s : s + ".";
+  }) : [texte];
+  return { principal: sens[0], nombre: sens.length, autres: [
+    ...sens.slice(1).map((definition, i) => ({ definition, exemple: riche.exemples?.[i + 1] })),
+    ...(riche.autresSens || []).map(definition => ({ definition })),
+  ] };
+}
+
 export function bluffRiche(riche, rng) {
-  return presenter(riche.mot, riche.definition, riche.bluffs, rng);
+  return presenter(riche.mot, sensDuMot(riche).principal, riche.bluffs, rng);
 }
 
 const TIRAGES = 50;
@@ -79,13 +95,40 @@ export function motJuste(riche, n, rng) {
 }
 
 // Mot du mode libre : jamais un mot riche (il doit passer par le rituel), de préférence ni trop courant ni introuvable.
+const frequenceLibre = e => e.zipf >= 1.5 && e.zipf <= 3.5;
+export function vivierLibre(lexique, exclus) {
+  const disponibles = lexique.filter(e => !exclus.has(e.mot));
+  const candidats = disponibles.filter(frequenceLibre);
+  return candidats.length ? candidats : disponibles;
+}
 export function tirerMotLibre(lexique, exclus, rng) {
   const ok = e => !exclus.has(e.mot);
   for (let i = 0; i < 60; i++) {
     const e = lexique[Math.floor(rng() * lexique.length)];
-    if (ok(e) && e.zipf >= 1.5 && e.zipf <= 3.5) return e;
+    if (ok(e) && frequenceLibre(e)) return e;
   }
-  const candidats = lexique.filter(e => ok(e) && e.zipf >= 1.5 && e.zipf <= 3.5);
-  const pool = candidats.length ? candidats : lexique.filter(ok);
+  const pool = vivierLibre(lexique, exclus);
   return pool[Math.floor(rng() * pool.length)];
+}
+
+// Deux réponses par position sur six cartes, jamais trois de suite au même endroit.
+export function positions(rng, precedent = []) {
+  const reste = [0, 0, 1, 1, 2, 2];
+  const suite = [];
+  while (reste.length) {
+    const historique = [...precedent, ...suite];
+    const choix = reste.filter(i => i !== historique.at(-1) || i !== historique.at(-2));
+    const place = choix[Math.floor(rng() * choix.length)];
+    suite.push(place);
+    reste.splice(reste.indexOf(place), 1);
+  }
+  return suite;
+}
+
+export function placer(question, place) {
+  if (question.options.length !== 3 || place == null) return question;
+  const options = [...question.options];
+  const i = question.bonne;
+  [options[i], options[place]] = [options[place], options[i]];
+  return { ...question, options, bonne: place };
 }

@@ -1,4 +1,4 @@
-// Rituel du jour : au plus 5 cartes. Les rappels passent avant les mots nouveaux,
+// Rituel du jour : 5 mots distincts si disponibles, puis un exercice de consolidation. Les rappels passent avant les mots nouveaux,
 // ce qui ne rentre pas va dans un tour bonus facultatif.
 import { estVert } from "./verte.js";
 import { nouvelleCarte, revoir, promouvoirArgent, employer, aRevoir } from "./srs.js";
@@ -10,7 +10,6 @@ export function composerRituel(etat, riches, jour) {
   const verts = new Set(riches.filter(estVert).map(r => r.mot));
   const inclure = etat.reglages?.apprendreVerte;
   const dus = aRevoir(Object.values(etat.cartes), jour).filter(c => inclure || !verts.has(c.mot));
-  const R = Math.min(dus.length, 4);
   const inedits = riches.filter(r => !verts.has(r.mot) && !(r.mot in etat.cartes)).map(r => r.mot);
   if (inclure) {
     // Une découverte verte sur dix, ou la suite du lot si les autres mots sont épuisés.
@@ -30,11 +29,12 @@ export function composerRituel(etat, riches, jour) {
       inedits.splice((12 - appris % 10) % 10, 0, prochain);
     }
   }
-  const N = Math.min(Math.max(1, 3 - Math.max(0, R - 1)), inedits.length);
+  const R = Math.min(dus.length, inedits.length ? 4 : 5);
+  const N = Math.min(5 - R, inedits.length);
   const nouveaux = inedits.slice(0, N);
   const rappels = dus.slice(0, R);
   const etapes = nouveaux.map(m => etape("bluff", m));
-  if (N >= 1 && N + R < 5) etapes.push(etape("motjuste", nouveaux[0]));
+  if (N >= 1) etapes.push(etape("motjuste", nouveaux[0]));
   etapes.push(...rappels.map(c => etape("rappel", c.mot)));
   const defiMot = nouveaux[0] ?? rappels.find(c => c.type === "riche")?.mot ?? null;
   return { jour, etapes, index: 0, fini: false, bonus: dus.slice(R).map(c => c.mot),

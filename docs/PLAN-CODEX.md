@@ -2,19 +2,23 @@
 
 Glanes est une PWA de vocabulaire français, sans framework (modules ES), installée hors connexion. Elle est en ligne sur https://ruentos.github.io/glanes/ ; le dépôt est `Ruentos/glanes`. La branche locale `master` suit `origin/main`.
 
+Le 17 décembre, pause avant le lot 190. Le rituel propose cinq mots distincts si disponibles, rappels compris, et un Mot juste en cas de découverte. Les sessions déjà créées sont conservées. Le bilan distingue score et maîtrise. Le mode libre affiche les 24 760 mots distincts accessibles au tirage actuel.
+
+Langue verte propose désormais un Bluff indépendant de cinq mots et le dictionnaire. Positions équilibrées sur six cartes en rituel et en mode libre. Guigne et boudoir corrigés pour ne plus présenter un sens réel comme faux.
+
 ## Règles à respecter
 
 1. **Ne jamais pousser (`git push`) sans l'accord explicite du propriétaire.** Pousser publie le site.
 2. **Ne jamais publier l'adresse e-mail du propriétaire.** Les commits utilisent l'identité locale déjà configurée.
 3. Le contenu est en français et les messages de commit aussi, au format `contenu: lot N, X mots riches (premier → dernier)`.
-4. Vocabulaire général uniquement. Conserver les 500 fiches de Langue verte. Écarter les doublons, les termes blessants, le jargon de niche et les archaïsmes sans usage actuel.
+4. Conserver les 500 fiches de Langue verte et respecter leur réglage. Pour les mots intégrés, conserver tous les sens attestés, même rares, anciens, techniques, régionaux, figurés, familiers, argotiques, injurieux ou vulgaires. Préciser le domaine et le registre. Aucun plafond de sens.
 5. Après chaque lot, `npm test` doit afficher `ℹ fail 0` et `python -m unittest discover tools/tests` doit afficher `OK`.
 
 ## Reprise immédiate pour Claude ou Codex — 16/12/2026
 
 **Objectif approuvé de 20 000 fiches au total, dont 500 de Langue verte.** Paliers successifs de 10 000, 15 000 et 20 000. Les trois paliers sont atteints localement. Les objectifs incluent les 500 fiches de Langue verte.
 
-**Priorité immédiate — reprendre la relecture au lot 168 (voir la première ligne de docs/relecture-10k.tsv).** 1 980 fiches restantes sur 2 851 (lots 154 à 167 relus par Claude/Sonnet). Procédure : brouillons/brief_relecture.md, un agent par lot, puis build_riches.py, tests, retrait des lignes du TSV, controler_relecture.py. Lots 154 à 167 commités et repassés (un exemple par sens). Vague 168 à 175 en cours par agents Sonnet (ne commiter que les lots relus ; vérifier git status). Le champ exemples accepte maintenant 2 à 8 phrases (un par sens, build_riches.py et test mis à jour), defi.exemples reste à 2-3. Les lots 154 à 159 (commités) sont à repasser pour ajouter un exemple par sens, y compris familier/argotique/vulgaire. Règles du propriétaire : AUCUNE censure, aucune limite du nombre de sens ; garder TOUS les sens (polysémie, numérotés dans la définition) y compris vulgaires/familiers/argotiques ; ne jamais les écarter.
+**Priorité immédiate — reprendre au lot 190, mot « aura ».** 1 387 fiches prioritaires traitées sur 2 851, 1 464 restantes. Consulter docs/relecture-10k.tsv. Les lots déjà intégrés peuvent se trouver après le prochain lot à traiter.
 
 **20 000 fiches intégrées localement.** Lots 255 à 505 terminés. Les deux paliers ont été atteints. Prochain travail — relecture éditoriale. Ne pas ajouter de lot 506 sans nouvel objectif.
 
@@ -24,14 +28,15 @@ Avant de reprendre, vérifier `git status -sb`, les lots de `contenu/riches/`, l
 
 ## Sens multiples — consigne du propriétaire
 
-Conserver les autres sens attestés dans le champ facultatif `autresSens` (liste de textes avec domaine ou registre). Une seule entrée par mot. Garder un sens clair pour la question et ses exemples. Aucun autre sens valable ne doit servir de réponse fausse. Afficher les sens complémentaires après la réponse au Bluff et au Mot juste, ainsi que dans l’Herbier. Avant une réécriture, comparer la fiche antérieure et conserver les acceptions pertinentes. Distinguer les homonymes et leurs origines si nécessaire.
+Ne jamais éliminer une acception attestée au profit du seul sens courant. Conserver les nuances et les homonymes avec leurs origines. Pour chaque sens, indiquer le contexte et rédiger un exemple naturel. Vérifier les sens antérieurs avant de réécrire. Un sens réel ne doit jamais servir de fausse réponse.
 
-Première passe sur les lots 146 à 152 — 169 sens complémentaires sur 115 fiches. Couverture partielle. Reprendre cette vérification dans chaque lot suivant et revenir ensuite sur les lots antérieurs à 146. Les 14 259 exemples externes restent à vérifier séparément.
+Format des nouvelles révisions — définition numérotée « 1. … 2. … » et exemples dans le même ordre, sans plafond. Garder au moins deux exemples par fiche. Le champ defi.exemples conserve deux ou trois exemples. Le champ historique autresSens reste pris en charge. Le Bluff propose le premier sens, les résultats des deux jeux et l’Herbier affichent les autres sens avec leurs exemples disponibles.
 
-Suivi global des sens complémentaires — 194 sens sur 130 fiches. Dernier lot revu 153.
+État de la couverture — 799 définitions numérotées et 130 fiches avec autresSens. Ces chiffres ne garantissent pas l’exhaustivité. Reprendre aussi les anciennes fiches pour illustrer chaque sens, en particulier les lots 146 à 153.
+
 ## Contrôle des lots automatisés
 
-Dernière passe du 16 décembre — 11 fiches reprises avec l’Académie, dont 6 remplacements. Voir data/sources-20k.txt. Les 88 tests JavaScript et 31 tests Python passent. Sur 9 140 fiches préparées automatiquement, 8 354 ont au moins un exemple externe dont le sens reste à contrôler, dont 5 905 avec deux exemples externes (14 259 exemples à contrôler). Ce suivi est distinct des 2 302 priorités du premier palier.
+Dernière passe du 16 décembre — 11 fiches reprises avec l’Académie, dont 6 remplacements. Voir data/sources-20k.txt. Les 92 tests JavaScript et 32 tests Python passent. Sur 9 140 fiches préparées automatiquement, 8 354 ont au moins un exemple externe dont le sens reste à contrôler, dont 5 905 avec deux exemples externes (14 259 exemples à contrôler). Ce suivi est distinct des 1 464 priorités du premier palier.
 
 20 000 fiches reconstruites depuis les lots. 15 corrections supplémentaires après sondage, dont un remplacement et quatre consultations ciblées de l’Académie (air, canette, retraiter, prothèse). Les références de cette passe figurent dans data/sources-20k.txt.
 
@@ -45,11 +50,34 @@ Les brouillons locaux sont dans `brouillons/reprise/` avec les journaux de tests
 
 - **Palier de 20 000 atteint, relecture en cours.** 20 000 mots riches, dont 19 500 en vocabulaire général et 500 en Langue verte.
 - Lot 266 remplacé par sa version complète. Le compteur de data/riches.json prime sur le nombre théorique de mots par lot.
-- **Cache** « glanes-v619 » après corrections du lot 153.
+- **Cache** « glanes-v640 ».
 - **Choix des mots (demande du propriétaire) :** moitié mots communs mais riches (*chipoter*, *sibyllin*), moitié mots rares mais utilisables (*atrabilaire*, *vergogne*). Pas de niche (jargon technique, archaïsmes morts). Consigne complète : **`tools/lots/brief_5k.md`**.
 - Rien n'est poussé depuis v83 : demander l'accord avant `git push`.
 
+## Vérification de l’affichage
+
+Le contrôle sur les 20 000 entrées reconnaît 2 892 sens complémentaires. Aucun doublon textuel exact entre un sens complémentaire et un choix du Bluff dans la même fiche. Les tests de rendu simulé couvrent « moucheron » et les 23 emplois de « prendre », jusqu’au dernier exemple. Ce contrôle ne garantit ni l’exhaustivité des acceptions ni l’absence de faux choix synonymes.
+
 ## Suivi des lots 132 à 254
+- Lot 189 — 26 fiches révisées avec exemples par sens. 10 articles de l’Académie consultés.
+- Lot 188 — 24 fiches révisées avec exemples par sens. 11 articles de l’Académie consultés.
+- Lot 187 — 21 fiches révisées avec exemples par sens. 9 articles de l’Académie consultés.
+- Lot 186 — 19 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
+- Lot 185 — 23 fiches révisées avec exemples par sens. 9 articles de l’Académie consultés.
+- Lot 184 — 24 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
+- Lot 183 — 27 fiches révisées avec exemples par sens. 9 articles de l’Académie consultés.
+- Lot 182 — 24 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
+- Lot 181 — 22 fiches révisées avec exemples par sens. 9 articles de l’Académie consultés.
+- Lot 180 — 25 fiches révisées avec exemples par sens. 9 articles de l’Académie consultés.
+- Lot 179 — 20 fiches révisées avec exemples par sens. 9 articles de l’Académie consultés.
+- Lot 178 — 26 fiches révisées avec exemples par sens. 9 articles de l’Académie consultés.
+- Lot 177 — 27 fiches révisées avec exemples par sens. 12 articles de l’Académie consultés.
+- Lot 176 — 19 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
+- Lot 174 — 24 fiches révisées avec exemples par sens. 7 articles de l’Académie consultés.
+- Lot 173 — 26 fiches révisées avec exemples par sens. 10 articles de l’Académie consultés.
+- Lot 171 — 27 fiches révisées avec exemples par sens. 10 articles de l’Académie consultés.
+- Lots 168, 169, 170, 172 et 175 repris des fichiers de Claude, 112 fiches intégrées et testées. Exemples complétés pour brûler, cause et silence après consultation de l’Académie.
+- Lots 154 à 167 — 322 priorités traitées par Claude.
 - Lot 153 — 22 fiches prioritaires corrigées et testées. 4 articles de l’Académie consultés.
 - Lot 152 — 25 fiches prioritaires corrigées et testées. 5 articles de l’Académie consultés.
 - Lot 151 — 26 fiches prioritaires corrigées et testées. 6 articles de l’Académie consultés.
@@ -74,7 +102,7 @@ Les brouillons locaux sont dans `brouillons/reprise/` avec les journaux de tests
 
 122 lots de 40 et un lot de 14 ont ajouté 4 894 fiches. Les fichiers de référence sont dans `contenu/riches/`. Brouillons et journaux des tests par lot dans `brouillons/phase10/` en local. Ne pas relancer l’intégration des lots terminés.
 
-Le fichier [relecture-10k.tsv](relecture-10k.tsv) contient les 2 302 fiches restant à contrôler sur 2 851. Reprendre au mot **appendice**, lot 154. Voir les références par mot dans [sources-10k.txt](../data/sources-10k.txt).
+Le fichier [relecture-10k.tsv](relecture-10k.tsv) contient les 1 464 fiches restant à contrôler sur 2 851. Reprendre au mot **aura**, lot 190. Voir les références par mot dans [sources-10k.txt](../data/sources-10k.txt).
 
 Les exercices qui reprennent la définition entière affichent un blanc et un indice séparé. Le contrôle final reconstruit les 4 894 phrases à partir des bonnes réponses. Les 500 fiches de Langue verte restent inchangées.
 
@@ -82,9 +110,9 @@ Les fiches sont adaptées automatiquement du Wiktionnaire via Kaikki. Les contr�
 
 ## Prochaine séance
 
-Reprendre au lot 154 dans [le suivi prioritaire](relecture-10k.tsv). Le [tableau des 10 000 ajouts](candidats-20k.tsv) correspond aux lots intégrés de 255 à 505. En cas de remplacement, synchroniser le tableau, les sources et les exercices puis reconstruire data/riches.json.
+Reprendre au lot 190 dans [le suivi prioritaire](relecture-10k.tsv). Le [tableau des 10 000 ajouts](candidats-20k.tsv) correspond aux lots intégrés de 255 à 505. En cas de remplacement, synchroniser le tableau, les sources et les exercices puis reconstruire data/riches.json.
 
-Pour la relecture, consulter les articles individuellement selon les difficultés. Les [conditions du site de l’Académie](https://www.dictionnaire-academie.fr/CGU) excluent l’extraction automatisée. Les 109 consultations directes sont référencées dans data/sources-10k.txt. Les autres corrections reposent sur une réécriture en français courant. Le nom technique « déclenche » a été remplacé par le verbe « déclencher » dans le lot 133, encore inédit.
+Pour la relecture, consulter les articles individuellement selon les difficultés. Les [conditions du site de l’Académie](https://www.dictionnaire-academie.fr/CGU) excluent l’extraction automatisée. Les consultations directes sont référencées dans data/sources-10k.txt. Les autres corrections reposent sur une réécriture en français courant. Le nom technique « déclenche » a été remplacé par le verbe « déclencher » dans le lot 133, encore inédit.
 
 Après chaque série, retirer uniquement les lignes corrigées du TSV de relecture et exécuter `python tools/lots/controler_relecture.py`. Ce contrôle reconstruit les 4 894 phrases et régénère les [alertes](alertes-10k.tsv). Les alertes servent à orienter la relecture. Aucun score ne valide le sens d’un exemple. Conserver les sources à jour et ne pas réutiliser les anciens générateurs de brouillons qui écraseraient les corrections.
 
@@ -127,5 +155,5 @@ Demander l'accord du propriétaire, puis lancer `git push`. Après la publicatio
 - Un rédacteur a inventé « irrisoire » : vérifier que chaque mot existe vraiment.
 - Doublons de forme (« blottir » contre « se blottir ») : `dedup.py` les attrape, pas `valider_lot.py`.
 - Verbe à contresens (« moucher une remarque » : on mouche quelqu'un).
-- Mots d'une même famille (« épatant » quand « épater » existe, « dérobé »/« dérober ») : `dedup.py` ne les voit pas, les retirer à la relecture.
+- Mots d'une même famille (« épatant » quand « épater » existe, « dérobé »/« dérober ») : `dedup.py` ne les voit pas, vérifier leur sens avant toute décision, sans supprimer une acception distincte.
 - Éviter les mots à connotation ethnique (« chinoiserie »).

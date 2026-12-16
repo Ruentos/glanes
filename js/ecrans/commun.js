@@ -1,5 +1,16 @@
 // Petits outils partagés par les écrans.
 
+import { sensDuMot } from "../logique/bluff.js";
+
+export function autresSens(entree) {
+  const sens = sensDuMot(entree).autres;
+  if (!sens?.length) return null;
+  return el("div", { class: "autres-sens" },
+    el("p", { class: "titre" }, sens.length === 1 ? "Autre sens" : "Autres sens"),
+    el("ul", {}, sens.map(s => el("li", {}, s.definition,
+      s.exemple ? el("p", { class: "exemple" }, "« " + s.exemple + " »") : null))));
+}
+
 export function el(tag, attrs = {}, ...enfants) {
   const n = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs || {})) {

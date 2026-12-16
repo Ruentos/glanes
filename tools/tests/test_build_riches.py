@@ -46,9 +46,9 @@ class TestValider(unittest.TestCase):
     def test_bluffs_exactement_deux(self):
         self.assertTrue(erreurs_sur(variante(bluffs=["seul"]), "bluffs"))
 
-    def test_exemples_2_a_8(self):
+    def test_exemples_sans_plafond(self):
         self.assertTrue(erreurs_sur(variante(exemples=["un"]), "exemples"))
-        self.assertTrue(erreurs_sur(variante(exemples=list("abcdefghi")), "exemples"))
+        self.assertFalse(erreurs_sur(variante(exemples=list("abcdefghijkl")), "exemples"))
 
     def test_voisins_2_a_4(self):
         self.assertTrue(erreurs_sur(variante(voisins=[{"mot": "las", "nuance": "x"}]), "voisins"))

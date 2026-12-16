@@ -23,11 +23,11 @@ export function dessiner(app) {
     tuileRituel = el("div", { class: "tuile" }, el("span", { class: "emoji" }, "🌙"),
       el("div", {}, el("div", { class: "t" }, "Rien de neuf aujourd'hui"), el("div", { class: "s" }, "Tous tes mots sont à jour. Le mode libre t'attend.")));
   } else {
-    const reste = rituel.etapes.length - rituel.index;
+    const reste = new Set(rituel.etapes.slice(rituel.index).map(e => e.mot)).size;
     tuileRituel = el("button", { class: "tuile principale", onclick: () => app.aller("rituel") },
       el("span", { class: "emoji" }, "☀️"),
       el("div", {}, el("div", { class: "t" }, rituel.index ? "Reprendre le rituel" : "Rituel du jour"),
-        el("div", { class: "s" }, `${pluriel(reste, "carte")} · 3 à 5 minutes`)));
+        el("div", { class: "s" }, `${pluriel(reste, "mot")} · 3 à 5 minutes`)));
   }
 
   const tuiles = [tuileRituel];
@@ -41,13 +41,13 @@ export function dessiner(app) {
   }
   tuiles.push(
     el("button", { class: "tuile", onclick: () => app.aller("libre") }, el("span", { class: "emoji" }, "🎭"),
-      el("div", {}, el("div", { class: "t" }, "Mode libre"), el("div", { class: "s" }, `Bluff à volonté parmi ${donnees.lexique.length.toLocaleString("fr-FR")} mots`))),
+      el("div", {}, el("div", { class: "t" }, "Mode libre"), el("div", { class: "s" }, `Bluff à volonté parmi ${donnees.nbLibres.toLocaleString("fr-FR")} mots`))),
     el("button", { class: "tuile", onclick: () => app.aller("herbier") }, el("span", { class: "emoji" }, "🌿"),
       el("div", {}, el("div", { class: "t" }, "Herbier"), el("div", { class: "s" }, n.total ? `${pluriel(n.total, "mot")} · ${n.or} en or` : "Encore vide"))),
   );
   const verts = donnees.riches.filter(estVert).length;
   if (verts && etat.reglages.afficherVerte) tuiles.push(el("button", { class: "tuile", onclick: () => app.aller("verte") }, el("span", { class: "emoji" }, "🤬"),
-    el("div", {}, el("div", { class: "t" }, "Langue verte"), el("div", { class: "s" }, `${pluriel(verts, "mot")} et expressions`))));
+    el("div", {}, el("div", { class: "t" }, "Langue verte"), el("div", { class: "s" }, `Jeu et dictionnaire · ${pluriel(verts, "mot")} et expressions`))));
 
   return el("div", {},
     el("div", { class: "entete" },

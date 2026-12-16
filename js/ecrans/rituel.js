@@ -1,7 +1,7 @@
 // Écrans du rituel : Bluff, mot juste, rappel, fin, défi d'écriture, tour bonus.
-import { el, hash, pluriel } from "./commun.js";
+import { el, hash, pluriel, autresSens } from "./commun.js";
 import { rituelDuJour, repondre, validerDefi, repondreBonus, marquerJourVide } from "../logique/rituel.js";
-import { creerRng, bluffRiche, bluffSimple, motJuste, indiceSepare } from "../logique/bluff.js";
+import { placer, positions, creerRng, bluffRiche, bluffSimple, motJuste, indiceSepare, sensDuMot } from "../logique/bluff.js";
 import { contientMot } from "../logique/texte.js";
 import { serieAffichee } from "../logique/serie.js";
 
@@ -19,7 +19,8 @@ export function dessiner(app, params = {}) {
   }
   if (r.fini) return fin(app, r, jour);
   const etape = r.etapes[r.index];
-  const progression = { index: r.index, total: r.etapes.length };
+  const places = positions(creerRng(hash(jour + "|rituel")));
+  const progression = { index: r.index, total: r.etapes.length, place: places[r.index] };
   if (etape.type === "motjuste") return carteMotJuste(app, etape.mot, jour, progression);
   return carteBluff(app, {
     mot: etape.mot, jour, progression,
@@ -48,7 +49,7 @@ function verdict(reussi) {
 }
 
 // Affiche des options ; au toucher, marque la bonne et la mauvaise, puis appelle surChoix(reussi).
-function options(liste, bonne, surChoix) {
+export function options(liste, bonne, surChoix) {
   const boutons = liste.map((texte, i) => el("button", { class: "option", onclick: () => choisir(i) }, texte));
   function choisir(i) {
     boutons.forEach((b, j) => {
@@ -75,7 +76,7 @@ function carteBluff(app, { mot, jour, progression, libelle, repondre: calculer, 
     return el("div", {}, haut(app, libelle), el("p", { class: "vide" }, `Le mot « ${mot} » n'est plus dans le lexique.`),
       el("button", { class: "bouton", onclick: () => { app.maj(calculer(true)); } }, suivant));
   }
-  const b = riche ? bluffRiche(riche, rng) : bluffSimple(entree, index, rng);
+  const b = placer(riche ? bluffRiche(riche, rng) : bluffSimple(entree, index, rng), progression?.place);
   const nature = riche ? `${riche.nature} · ${riche.registre}` : entree.nature;
 
   const opts = options(b.options, b.bonne, reussi => {
@@ -83,10 +84,13 @@ function carteBluff(app, { mot, jour, progression, libelle, repondre: calculer, 
     if (nouvel === app.etat) { app.aller("accueil"); return; }   // le jour a changé entre-temps
     app.maj(nouvel, { redessiner: false });
     const panneau = el("div", { class: "panneau" }, verdict(reussi),
-      el("p", {}, el("span", { class: "titre" }, mot), " : ", riche ? riche.definition : entree.definition));
+      el("p", {}, el("span", { class: "titre" }, mot), " : ", b.options[b.bonne]));
     if (riche) {
-      panneau.append(el("p", { class: "doux" }, riche.etymologie), el("p", { class: "exemple" }, `« ${riche.exemples[indiceSepare(riche) ? 1 : 0]} »`));
+      const exemple = indiceSepare(riche) && sensDuMot(riche).nombre === 1 ? 1 : 0;
+      panneau.append(el("p", { class: "doux" }, riche.etymologie), el("p", { class: "exemple" }, `« ${riche.exemples[exemple]} »`));
     }
+    const complement = autresSens(riche || entree);
+    if (complement) panneau.append(complement);
     zone.replaceChildren(panneau, el("div", { class: "actions" },
       el("button", { class: "bouton", onclick: () => app.redessiner() }, suivant), extra || null));
   });
@@ -105,7 +109,7 @@ function carteBluff(app, { mot, jour, progression, libelle, repondre: calculer, 
 function carteMotJuste(app, mot, jour, progression) {
   const riche = app.donnees.richesParMot.get(mot);
   if (!riche) return el("div", {}, el("button", { class: "bouton", onclick: () => app.maj(repondre(app.etat, jour, true)) }, "Suivant"));
-  const m = motJuste(riche, 0, creerRng(hash(`${jour}|${mot}|motjuste`)));
+  const m = placer(motJuste(riche, 0, creerRng(hash(`${jour}|${mot}|motjuste`))), progression.place);
   const avecIndice = indiceSepare(riche);
   const zone = el("div");
   const opts = options(m.options, m.bonne, reussi => {
@@ -114,6 +118,7 @@ function carteMotJuste(app, mot, jour, progression) {
     app.maj(nouvel, { redessiner: false });
     zone.replaceChildren(
       el("div", { class: "panneau" }, verdict(reussi), el("p", {}, avecIndice ? m.avant + m.options[m.bonne] + m.apres : m.explication),
+        autresSens(riche),
         el("p", { class: "titre" }, avecIndice ? "À comparer" : "Les voisins"),
         el("ul", {}, riche.voisins.map(v => el("li", {}, el("strong", {}, v.mot), " : ", v.nuance)))),
       el("div", { class: "actions" }, el("button", { class: "bouton", onclick: () => app.redessiner() }, "Suivant")));
@@ -122,7 +127,7 @@ function carteMotJuste(app, mot, jour, progression) {
     haut(app, ""),
     el("div", { class: "libelle" }, "Le mot juste"),
     el("p", { class: "phrase" }, m.avant, el("span", { class: "plat" }, avecIndice ? "____" : m.plat), m.apres),
-    el("p", { class: "doux", style: "margin:0 0 12px" }, avecIndice ? "Indice · " + riche.definition : "Quel mot remplace le mieux l'expression surlignée ?"),
+    el("p", { class: "doux", style: "margin:0 0 12px" }, avecIndice ? "Indice · " + sensDuMot(riche).principal : "Quel mot remplace le mieux l'expression surlignée ?"),
     opts, zone, bas(progression));
 }
 
@@ -146,11 +151,13 @@ function fin(app, r, jour) {
     el("div", { class: "centre" },
       el("div", { class: "grand" }, "🎉"),
       el("h2", {}, "Rituel terminé"),
+      el("p", {}, `Bonnes réponses · ${r.etapes.filter(e => e.reussi).length} / ${r.etapes.length}`),
       el("p", { class: "doux" }, `🔥 ${pluriel(serie, "jour")} d'affilée`)),
     el("ul", { class: "resume" }, mots.map(m => {
       const c = app.etat.cartes[m];
       return el("li", {}, el("span", { class: "m" }, m), c ? el("span", { class: `pastille ${c.niveau}` }, NIVEAUX[c.niveau]) : null);
     })),
+    el("p", { class: "doux" }, "Bronze dès la découverte, argent après un rappel ou un Mot juste réussi, or après un défi d’écriture validé."),
   ];
   if (r.defi.mot && !r.defi.fait) blocs.push(defi(app, r.defi.mot, jour));
   else if (r.defi.mot) blocs.push(el("p", { class: "doux centre" }, "✍️ Défi d'écriture relevé."));

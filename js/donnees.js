@@ -1,5 +1,5 @@
 // Chargement des données : lexique (étage simple) et mots riches.
-import { indexerLexique } from "./logique/bluff.js";
+import { indexerLexique, vivierLibre } from "./logique/bluff.js";
 
 export function parserLexique(tsv) {
   const l = [];
@@ -17,5 +17,7 @@ export async function chargerDonnees() {
     fetch("data/riches.json").then(r => { if (!r.ok) throw new Error("riches"); return r.json(); }),
   ]);
   const lexique = parserLexique(tsv);
-  return { lexique, index: indexerLexique(lexique), riches, richesParMot: new Map(riches.map(r => [r.mot, r])) };
+  const richesParMot = new Map(riches.map(r => [r.mot, r]));
+  const nbLibres = new Set(vivierLibre(lexique, richesParMot).map(e => e.mot)).size;
+  return { lexique, index: indexerLexique(lexique), riches, richesParMot, nbLibres };
 }

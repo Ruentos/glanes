@@ -112,3 +112,21 @@ test("tirerMotLibre se rabat sur n'importe quel mot non exclu", () => {
   const lx = [{ mot: "a", nature: "nom", zipf: 6, definition: "d" }, { mot: "b", nature: "nom", zipf: 2, definition: "d" }];
   assert.equal(tirerMotLibre(lx, new Set(["b"]), creerRng(1)).mot, "a");
 });
+
+import { positions, placer } from "../js/logique/bluff.js";
+
+test("positions équilibrées et réponse conservée, y compris entre deux séries", () => {
+  let prev = [];
+  for (let n = 0; n < 1000; n++) {
+    const p = positions(creerRng(n), prev);
+    assert.deepEqual([...p].sort(), [0, 0, 1, 1, 2, 2]);
+    for (const [i, x] of [...prev, ...p].entries()) {
+      const t = [...prev, ...p];
+      assert.ok(x !== t[i-1] || x !== t[i-2]);
+      const b = placer({ options: ["a", "b", "c"], bonne: 1 }, x);
+      assert.equal(b.options[x], "b");
+      assert.equal(b.bonne, x);
+    }
+    prev = p;
+  }
+});

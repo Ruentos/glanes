@@ -1,6 +1,6 @@
 // Fiche d'un mot de l'herbier.
-import { el, pluriel } from "./commun.js";
-import { indiceSepare } from "../logique/bluff.js";
+import { el, pluriel, autresSens } from "./commun.js";
+import { indiceSepare, sensDuMot } from "../logique/bluff.js";
 import { ecartJours } from "../logique/dates.js";
 
 const NIVEAUX = { bronze: "Bronze", argent: "Argent", or: "Or" };
@@ -29,12 +29,15 @@ export function dessiner(app, { mot, depuis } = {}) {
 }
 
 function corpsRiche(riche, statut) {
+  const sens = sensDuMot(riche);
+  const exemples = riche.exemples.filter((_, i) => i === 0 || i >= sens.nombre);
   return [
     el("h1", { class: "mot", style: "margin-top:16px" }, riche.mot),
     el("div", { class: "nature" }, `${riche.nature} · ${riche.registre}`), statut,
-    el("div", { class: "panneau" }, el("p", {}, riche.definition), el("p", { class: "doux" }, riche.etymologie)),
-    el("div", { class: "panneau" }, el("p", { class: "titre" }, "Exemples"),
-      el("ul", {}, riche.exemples.map(x => el("li", { class: "exemple" }, x)))),
+    el("div", { class: "panneau" }, el("p", {}, sens.principal), el("p", { class: "doux" }, riche.etymologie)),
+    el("div", { class: "panneau" }, el("p", { class: "titre" }, exemples.length === 1 ? "Exemple" : "Exemples"),
+      el("ul", {}, exemples.map(x => el("li", { class: "exemple" }, x)))),
+    sens.autres.length ? el("div", { class: "panneau" }, autresSens(riche)) : null,
     el("div", { class: "panneau" }, el("p", { class: "titre" }, indiceSepare(riche) ? "À comparer" : "Les voisins"),
       el("ul", {}, riche.voisins.map(v => el("li", {}, el("strong", {}, v.mot), " : ", v.nuance)))),
     riche.piege ? el("div", { class: "panneau" }, el("p", { class: "titre" }, "⚠️ Piège"), el("p", {}, riche.piege)) : null];

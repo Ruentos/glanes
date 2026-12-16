@@ -19,34 +19,34 @@ function etatAvecDus(d, typeSimple = false) {
 const types = r => r.etapes.map(x => x.type);
 const compte = (r, t) => r.etapes.filter(x => x.type === t).length;
 
-test("D=0 : 3 bluffs + 1 mot juste", () => {
+test("D=0 : 5 bluffs + 1 mot juste", () => {
   const r = composerRituel(etatAvecDus(0), RICHES, J);
-  assert.deepEqual(types(r), ["bluff", "bluff", "bluff", "motjuste"]);
-  assert.deepEqual(r.etapes.map(x => x.mot), ["r1", "r2", "r3", "r1"]);
+  assert.deepEqual(types(r), ["bluff", "bluff", "bluff", "bluff", "bluff", "motjuste"]);
+  assert.deepEqual(r.etapes.map(x => x.mot), ["r1", "r2", "r3", "r4", "r5", "r1"]);
   assert.equal(r.jour, J); assert.equal(r.index, 0); assert.equal(r.fini, false); assert.deepEqual(r.bonus, []);
   assert.ok(r.etapes.every(x => x.fait === false && x.reussi === null));
 });
-test("D=1 : 3 + mot juste + 1 rappel", () => assert.deepEqual(types(composerRituel(etatAvecDus(1), RICHES, J)),
-  ["bluff", "bluff", "bluff", "motjuste", "rappel"]));
-test("D=2 : 2 + 1 + 2", () => {
+test("D=1 : 4 + mot juste + 1 rappel", () => assert.deepEqual(types(composerRituel(etatAvecDus(1), RICHES, J)),
+  ["bluff", "bluff", "bluff", "bluff", "motjuste", "rappel"]));
+test("D=2 : 3 + 1 + 2", () => {
   const r = composerRituel(etatAvecDus(2), RICHES, J);
-  assert.deepEqual([compte(r, "bluff"), compte(r, "motjuste"), compte(r, "rappel")], [2, 1, 2]);
+  assert.deepEqual([compte(r, "bluff"), compte(r, "motjuste"), compte(r, "rappel")], [3, 1, 2]);
 });
-test("D=3 : 1 + 1 + 3", () => {
+test("D=3 : 2 + 1 + 3", () => {
   const r = composerRituel(etatAvecDus(3), RICHES, J);
-  assert.deepEqual([compte(r, "bluff"), compte(r, "motjuste"), compte(r, "rappel")], [1, 1, 3]);
+  assert.deepEqual([compte(r, "bluff"), compte(r, "motjuste"), compte(r, "rappel")], [2, 1, 3]);
 });
-test("D=6 : 1 bluff + 4 rappels, le reste en bonus", () => {
+test("D=6 : 1 bluff + mot juste + 4 rappels, le reste en bonus", () => {
   const r = composerRituel(etatAvecDus(6), RICHES, J);
-  assert.deepEqual(types(r), ["bluff", "rappel", "rappel", "rappel", "rappel"]);
-  assert.deepEqual(r.etapes.slice(1).map(x => x.mot), ["v0", "v1", "v2", "v3"]);
+  assert.deepEqual(types(r), ["bluff", "motjuste", "rappel", "rappel", "rappel", "rappel"]);
+  assert.deepEqual(r.etapes.slice(2).map(x => x.mot), ["v0", "v1", "v2", "v3"]);
   assert.deepEqual(r.bonus, ["v4", "v5"]);
 });
 test("les mots nouveaux sont les premiers riches inédits", () => {
   const e = etatInitial();
   e.cartes.r1 = { ...nouvelleCarte("r1", "riche", true, J), du: "2027-01-01" };
   const r = composerRituel(e, RICHES, J);
-  assert.deepEqual(r.etapes.filter(x => x.type === "bluff").map(x => x.mot), ["r2", "r3", "r4"]);
+  assert.deepEqual(r.etapes.filter(x => x.type === "bluff").map(x => x.mot), ["r2", "r3", "r4", "r5"]);
 });
 test("plus de mots inédits : seulement des rappels", () => {
   const e = etatAvecDus(2);
@@ -82,7 +82,7 @@ test("repondre sur un bluff nouveau crée une carte bronze", () => {
 test("mot juste réussi : argent sans changer la date", () => {
   let e = etatInitial();
   e.rituel = composerRituel(e, RICHES, J);
-  for (let i = 0; i < 3; i++) e = repondre(e, J, true);
+  for (let i = 0; i < 5; i++) e = repondre(e, J, true);
   const du = e.cartes.r1.du;
   const e2 = repondre(e, J, true);
   assert.equal(e2.cartes.r1.niveau, "argent"); assert.equal(e2.cartes.r1.du, du);
@@ -92,14 +92,14 @@ test("mot juste réussi : argent sans changer la date", () => {
 test("repondre sur un rappel révise la carte", () => {
   let e = etatAvecDus(1);
   e.rituel = composerRituel(e, RICHES, J);
-  for (let i = 0; i < 4; i++) e = repondre(e, J, true);
+  for (let i = 0; i < 5; i++) e = repondre(e, J, true);
   e = repondre(e, J, true);
   assert.equal(e.cartes.v0.etape, 2); assert.equal(e.cartes.v0.du, "2026-12-20");
 });
 test("après la dernière carte : fini et série +1", () => {
   let e = etatInitial();
   e.rituel = composerRituel(e, RICHES, J);
-  for (let i = 0; i < 4; i++) {
+  for (let i = 0; i < 6; i++) {
     assert.equal(e.rituel.fini, false);
     e = repondre(e, J, true);
   }
@@ -160,4 +160,14 @@ test("une réponse donnée après le changement de jour est ignorée", () => {
   e.rituel = composerRituel(e, RICHES, "2026-12-12");
   assert.equal(repondre(e, J, true), e);
   assert.equal(validerDefi(e, J, true), e);
+});
+
+test("cinq mots distincts même quand il ne reste que des rappels", () => {
+  for (let d = 0; d <= 6; d++) {
+    const r = composerRituel(etatAvecDus(d), RICHES, J);
+    assert.equal(new Set(r.etapes.map(e => e.mot)).size, 5);
+  }
+  const r = composerRituel(etatAvecDus(6), [], J);
+  assert.equal(r.etapes.length, 5);
+  assert.deepEqual(r.bonus, ["v5"]);
 });
