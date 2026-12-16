@@ -10,19 +10,19 @@ Glanes est une PWA de vocabulaire français, sans framework (modules ES), instal
 4. **Aucune limite de niveau.** Les mots courants mais imagés (*malice*, *bruine*), les mots soutenus, littéraires, rarissimes (*callipyge*, *nycthémère*) ou vulgaires sont tous les bienvenus : on étend le vocabulaire, on ne le limite pas. On écarte un mot seulement s'il est employé à contresens, s'il est en double ou s'il est blessant envers un groupe.
 5. Après chaque lot, `npm test` doit afficher `ℹ fail 0` et `python -m unittest discover tools/tests` doit afficher `OK`.
 
-## Où en est le projet (15/12/2026)
+## Où en est le projet (16/12/2026)
 
-- **Mots riches :** 3 443, dont 2 943 dans le vocabulaire général et 500 dans Langue verte, répartis entre `contenu/riches/lot-002.json` et `lot-089.json`. Le build les rassemble dans `data/riches.json`.
-- **Cache :** la version actuelle est `glanes-v96`, indiquée dans `sw.js`. Chaque lot la fait monter de 1, automatiquement.
-- **Langue verte :** 500 entrées uniques. Les lots 83 à 89 apportent 280 fiches et les lots précédents en fournissent 220, sans doublons ni changement de registre.
-  - Dictionnaire visible par défaut, apprentissage désactivé par défaut. Les deux réglages sont indépendants.
-  - Une découverte sur dix environ si activé. La désactivation retire aussi les rappels, défis et bonus concernés sans effacer les cartes.
-  - Pour chaque nouvelle entrée de Langue verte, même familière, compléter les catégories dans `js/logique/verte.js`.
+- **Objectif : 5 000 mots minimum.** Actuellement **4 200** (dont 500 en Langue verte, complète : plus de mots vulgaires).
+- Lots commités jusqu'au **110** (lot-090 à lot-107 et lot-110). **Lots 108, 109, 111, 112, 113 à refaire** (rédacteurs coupés par la limite) :
+  108 = initiales A-B, 109 = C-D, 111 = I à M, 112 = N à Q, 113 = R à Z. Puis 114 et suivants jusqu'à 5 000 (~20 lots).
+- **Cache :** `glanes-v115` dans `sw.js` (monte de 1 par lot, automatiquement).
+- **Choix des mots (demande du propriétaire) :** moitié mots communs mais riches (*chipoter*, *sibyllin*), moitié mots rares mais utilisables (*atrabilaire*, *vergogne*). Pas de niche (jargon technique, archaïsmes morts). Consigne complète : **`tools/lots/brief_5k.md`**.
+- Rien n'est poussé depuis v83 : demander l'accord avant `git push`.
 
 ## Comment produire un lot
 
 1. Rédiger `brouillons/lotNN.json` en suivant **`tools/lots/consigne.md`**, qui fixe le format exact d'une entrée et prend `contenu/riches/lot-011.json` comme modèle. Le dossier `brouillons/` n'est pas versionné.
-2. Lancer `PYTHONIOENCODING=utf-8 python tools/lots/valider_lot.py brouillons/lotNN.json`. Le script :
+2. Lancer `python tools/lots/dedup.py brouillons/lotNN.json` (retire les doublons, y compris « se X » / « X »), puis `PYTHONIOENCODING=utf-8 python tools/lots/valider_lot.py brouillons/lotNN.json`. Le script :
    - vérifie le format de chaque entrée ;
    - signale les mots déjà présents dans un lot ;
    - affiche chaque phrase à trou une fois remplie.
@@ -50,3 +50,9 @@ Mélanger mots rares, mots soutenus, mots courants mais imagés et mots vulgaire
 
 ### 4. Avant de publier
 Demander l'accord du propriétaire, puis lancer `git push`. Après la publication, vérifier que `https://ruentos.github.io/glanes/sw.js` affiche la nouvelle version du cache.
+
+## Pièges vus pendant les lots 90 à 110
+- Un rédacteur a inventé « irrisoire » : vérifier que chaque mot existe vraiment.
+- Doublons de forme (« blottir » contre « se blottir ») : `dedup.py` les attrape, pas `valider_lot.py`.
+- Verbe à contresens (« moucher une remarque » : on mouche quelqu'un).
+- Après `commit_lot.sh`, ajouter la ligne `Co-Authored-By` si ton outil en met une ; le script n'en ajoute pas.
