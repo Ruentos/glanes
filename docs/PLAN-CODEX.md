@@ -16,7 +16,7 @@ Glanes est une PWA de vocabulaire français, sans framework (modules ES), instal
 
 **Priorité immédiate — reprendre la relecture au lot 144, mot « accidenté ».** 313 fiches sur 2 851 corrigées, 2 538 restantes.
 
-**Prochain lot à rédiger — 255.** Dernier lot validé localement — 254. Palier de 10 000 atteint. Il reste 5 000 fiches pour atteindre 15 000.
+**Prochain lot à rédiger — 261.** Dernier lot validé et commité — 260 (lots 255 à 260 rédigés par Claude/Sonnet, tests OK). Total local : 10226 fiches ; il en reste environ 4 800 pour atteindre 15 000. Les lots 256 à 260 ont des tailles variables (29 à 40) : dedup.py retire les doublons entre brouillons parallèles, lancer dedup après chaque commit.
 
 Avant de reprendre, vérifier `git status -sb`, les lots de `contenu/riches/`, les brouillons locaux et le compteur de `data/riches.json`. Si un lot existe déjà, vérifier son intégration avant de poursuivre. Le lot 129 et les suivants restent locaux sans commit. Reprendre dans ce même dossier, les changements ne sont pas sur GitHub.
 
@@ -26,7 +26,7 @@ Avant de reprendre, vérifier `git status -sb`, les lots de `contenu/riches/`, l
 
 - **Phase 1 en relecture.** 10 000 mots riches, dont 9 500 en vocabulaire général et 500 en Langue verte.
 - Le lot 128 est commité. Les lots 129 à 254 sont intégrés localement. Les 88 tests JavaScript et les 31 tests Python passent.
-- **Cache** « glanes-v353 » après corrections du lot 143.
+- **Cache** « glanes-v359 » après corrections du lot 143.
 - **Choix des mots (demande du propriétaire) :** moitié mots communs mais riches (*chipoter*, *sibyllin*), moitié mots rares mais utilisables (*atrabilaire*, *vergogne*). Pas de niche (jargon technique, archaïsmes morts). Consigne complète : **`tools/lots/brief_5k.md`**.
 - Rien n'est poussé depuis v83 : demander l'accord avant `git push`.
 
