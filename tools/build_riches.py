@@ -51,8 +51,8 @@ def valider(e):
         err.append("piege : texte vide")
     if "registre" in e and e["registre"] not in REGISTRES:
         err.append(f"registre : doit être parmi {sorted(REGISTRES)}")
-    if "exemples" in e and not _liste_textes(e["exemples"], 2, 3):
-        err.append("exemples : 2 à 3 phrases")
+    if "exemples" in e and not _liste_textes(e["exemples"], 2, 8):
+        err.append("exemples : 2 à 8 phrases (un exemple par sens)")
     if "bluffs" in e:
         if not _liste_textes(e["bluffs"], 2, 2):
             err.append("bluffs : exactement 2 fausses définitions")

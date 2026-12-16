@@ -3,43 +3,52 @@
     "mot": "annuler",
     "nature": "verbe",
     "registre": "courant",
-    "definition": "Ostraciser une personne qui aurait eu un comportement contraire aux normes du groupe.",
-    "etymologie": "Aussi sous la forme anuler, emprunté au latin adnulare (« considérer comme nul, mépriser »).",
+    "definition": "1. Rendre nul, supprimer ce qui était prévu ou décidé ; 2. (familier, néologisme) Rejeter publiquement une personne dont le comportement choque son groupe.",
+    "etymologie": "Du bas latin annullare, de nullus (« nul »).",
     "exemples": [
-      "Je ne peux annuler cette réservation, j’ai versé un acompte.",
-      "La dernière modif a mis le binz, j’ai préféré annuler."
+      "Je dois annuler mon rendez-vous chez le dentiste.",
+      "Le préfet a annulé le concert à cause de la tempête.",
+      "Certains voulaient annuler cet humoriste après sa déclaration."
     ],
     "bluffs": [
-      "Réduire, ranger sous la puissance, sous l’autorité, mettre dans un état de dépendance.",
-      "Entraîner, arracher, enlever ou emmener avec effort, avec rapidité ou avec violence."
+      "Mettre en ordre des papiers pour les ranger dans un classeur.",
+      "Fixer solidement une chose en la liant avec des cordes."
     ],
     "voisins": [
       {
-        "mot": "comportement",
-        "nuance": "Manière de se comporter, attitude."
+        "mot": "supprimer",
+        "nuance": "Faire disparaître, plus large qu'annuler."
       },
       {
-        "mot": "contracter",
-        "nuance": "Conclure un contrat."
+        "mot": "résilier",
+        "nuance": "Mettre fin à un contrat."
+      },
+      {
+        "mot": "reporter",
+        "nuance": "Remettre à plus tard au lieu de supprimer."
+      },
+      {
+        "mot": "maintenir",
+        "nuance": "Le contraire : conserver ce qui était prévu."
       }
     ],
     "trous": [
       {
-        "phrase": "Je ne peux {ostraciser une personne qui aurait eu un comportement contraire aux normes du groupe} cette réservation, j’ai versé un acompte.",
+        "phrase": "Je dois {rendre sans effet} mon rendez-vous chez le dentiste.",
         "options": [
-          "allumer",
           "annuler",
-          "asseoir"
+          "archiver",
+          "avancer"
         ],
         "reponse": "annuler",
-        "explication": "Ostraciser une personne qui aurait eu un comportement contraire aux normes du groupe."
+        "explication": "« Annuler » un rendez-vous, c'est le supprimer."
       }
     ],
     "defi": {
-      "consigne": "Commence une anecdote en employant « annuler ».",
+      "consigne": "Raconte un imprévu en employant « annuler ».",
       "exemples": [
-        "La dernière modif a mis le binz, j’ai préféré annuler.",
-        "Je ne peux annuler cette réservation, j’ai versé un acompte."
+        "Le vol a été annulé à la dernière minute.",
+        "Je dois annuler mon rendez-vous chez le dentiste."
       ]
     }
   },
@@ -47,43 +56,48 @@
     "mot": "complément",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Ce qu’il faut ajouter pour compléter l’octave.",
-    "etymologie": "Du latin complementum, de complere.",
+    "definition": "1. Ce qu'on ajoute à une chose pour la rendre complète ; 2. (grammaire) mot ou groupe de mots qui complète le sens d'un verbe, d'un nom ou d'un adjectif ; 3. (au pluriel) supplément de vitamines ou de nutriments (compléments alimentaires).",
+    "etymologie": "Du latin complementum, de complere (« remplir »).",
     "exemples": [
-      "Le complément d’attribution désigne la personne ou la chose intéressée à l’action que fait le sujet.",
-      "Cet antiparasite est un complément nutritionnel virucide."
+      "Je vais vous donner un complément d'information avant la réunion.",
+      "Dans « Je mange une pomme », « une pomme » est le complément d'objet.",
+      "Elle prend un complément de vitamine D pendant l'hiver."
     ],
     "bluffs": [
-      "Bande d’identification qui se porte au poignet.",
-      "Action d’arranger ou résultat de cette action."
+      "Éloge exagéré pour plaire à quelqu'un.",
+      "Fait de tout recommencer depuis le début."
     ],
     "voisins": [
       {
-        "mot": "complexité",
-        "nuance": "Caractère de ce qui est complexe."
+        "mot": "supplément",
+        "nuance": "Ce qui s'ajoute en plus, sans forcément compléter."
       },
       {
-        "mot": "compléter",
-        "nuance": "Rendre plus complet."
+        "mot": "appoint",
+        "nuance": "Petite somme ou quantité qui complète."
+      },
+      {
+        "mot": "ajout",
+        "nuance": "Ce qu'on ajoute, simplement."
       }
     ],
     "trous": [
       {
-        "phrase": "{ce qu’il faut ajouter pour compléter l’octave} d’attribution désigne la personne ou la chose intéressée à l’action que fait le sujet.",
+        "phrase": "Je vous envoie {ce qu'il faut ajouter pour que le dossier soit complet} avant la réunion.",
         "options": [
-          "Le complément",
-          "Le remplaçant",
-          "Le chargement"
+          "le complément",
+          "le jugement",
+          "le reproche"
         ],
-        "reponse": "Le complément",
-        "explication": "Ce qu’il faut ajouter pour compléter l’octave."
+        "reponse": "le complément",
+        "explication": "Un « complément » s'ajoute pour que le tout soit complet."
       }
     ],
     "defi": {
-      "consigne": "Commence une anecdote en employant « complément ».",
+      "consigne": "Emploie « complément » dans une phrase sur une explication.",
       "exemples": [
-        "Cet antiparasite est un complément nutritionnel virucide.",
-        "Le complément d’attribution désigne la personne ou la chose intéressée à l’action que fait le sujet."
+        "Dans « Je mange une pomme », « une pomme » est le complément d'objet.",
+        "Je vais vous donner un complément d'information."
       ]
     }
   },
@@ -91,43 +105,52 @@
     "mot": "conversation",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Action pour deux ou plusieurs personnes de discuter ensemble dans une optique dénuée de confrontation.",
+    "definition": "1. Échange de paroles entre deux ou plusieurs personnes, sur un ton détendu ; 2. (par extension) art de bavarder (avoir de la conversation) ; 3. (informatique) fil de messages échangés entre deux correspondants.",
     "etymologie": "Du latin conversatio (« fréquentation »).",
     "exemples": [
-      "Il a l’oreille dure et perd une partie de ce qui se dit dans la conversation.",
-      "Il ne fut question de cette affaire que par manière de conversation."
+      "Nous avons eu une longue conversation au téléphone.",
+      "Il n'a aucune conversation : on s'ennuie avec lui.",
+      "Elle a gardé la conversation de la veille dans sa messagerie."
     ],
     "bluffs": [
-      "Tendance, acheminement à quelque chose de plus ou moins prochain, à une modification ou altération.",
-      "Construction abritant un âtre, où l’on fait du feu, et comportant un conduit pour donner issue à la fumée."
+      "Changement de religion ou de croyance.",
+      "Action de garder des aliments dans un endroit frais."
     ],
     "voisins": [
       {
         "mot": "discussion",
-        "nuance": "Action de discuter."
+        "nuance": "Échange d'idées, parfois plus vif ou argumenté."
       },
       {
-        "mot": "dialogue",
-        "nuance": "Entretien entre deux ou plusieurs personnes."
+        "mot": "entretien",
+        "nuance": "Conversation plus formelle, souvent sur un sujet précis."
+      },
+      {
+        "mot": "bavardage",
+        "nuance": "Conversation légère, sans importance."
+      },
+      {
+        "mot": "monologue",
+        "nuance": "Le contraire : une seule personne parle."
       }
     ],
     "trous": [
       {
-        "phrase": "Il a l’oreille dure et perd une partie de ce qui se dit dans {action pour deux ou plusieurs personnes de discuter ensemble dans une optique dénuée de confrontation}.",
+        "phrase": "Nous avons eu {un échange détendu de paroles} au téléphone.",
         "options": [
-          "la contribution",
-          "la surveillance",
-          "la conversation"
+          "une conversation",
+          "une conversion",
+          "une conservation"
         ],
-        "reponse": "la conversation",
-        "explication": "Action pour deux ou plusieurs personnes de discuter ensemble dans une optique dénuée de confrontation."
+        "reponse": "une conversation",
+        "explication": "Une « conversation » est un échange de paroles."
       }
     ],
     "defi": {
-      "consigne": "Emploie « conversation » dans un souvenir personnel.",
+      "consigne": "Raconte un échange mémorable avec « conversation ».",
       "exemples": [
-        "Il ne fut question de cette affaire que par manière de conversation.",
-        "Il a l’oreille dure et perd une partie de ce qui se dit dans la conversation."
+        "Nous avons eu une longue conversation au téléphone.",
+        "Il n'a aucune conversation : on s'ennuie avec lui."
       ]
     }
   },
@@ -135,43 +158,49 @@
     "mot": "crin",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Cheveu, poil de barbe, poil.",
+    "definition": "1. Poil long et rude de la crinière et de la queue du cheval ; 2. (par extension) matière de rembourrage faite de ces poils ou de fibres (matelas en crin) ; 3. (vieilli, littéraire) cheveu, poil.",
     "etymologie": "Du latin crinis (« cheveu »).",
     "exemples": [
-      "Rembourrer de crin une selle.",
-      "Dénatter les crins d’un cheval."
+      "Le vent faisait voler les crins du cheval au galop.",
+      "Ce vieux matelas est rembourré de crin.",
+      "Le violoniste a fait remplacer les crins de son archet.",
+      "Elle caressait du doigt les crins argentés de sa longue barbe."
     ],
     "bluffs": [
-      "Chair cuisinée de ce poisson.",
-      "Proportion, portion, quote-part."
+      "Petite crique rocheuse au bord de la mer.",
+      "Cri aigu et prolongé d'un animal."
     ],
     "voisins": [
       {
-        "mot": "frisotté",
-        "nuance": "Dont les cheveux ou le poil forment de petites boucles serrées et fines."
+        "mot": "crinière",
+        "nuance": "Ensemble des longs poils du cou du cheval ou du lion."
       },
       {
-        "mot": "chenu",
-        "nuance": "Blanchi par l'âge ; se dit des cheveux, d'une barbe, d'un vieillard."
+        "mot": "poil",
+        "nuance": "Terme général, moins rude que le crin."
+      },
+      {
+        "mot": "chevelure",
+        "nuance": "Les cheveux d'une personne."
       }
     ],
     "trous": [
       {
-        "phrase": "Rembourrer de {cheveu, poil de barbe, poil} une selle.",
+        "phrase": "Le vent faisait voler {les poils longs et rudes} du cheval au galop.",
         "options": [
-          "clin",
-          "clan",
-          "crin"
+          "les crins",
+          "les sabots",
+          "les harnais"
         ],
-        "reponse": "crin",
-        "explication": "Cheveu, poil de barbe, poil."
+        "reponse": "les crins",
+        "explication": "Les « crins » sont les longs poils du cheval."
       }
     ],
     "defi": {
-      "consigne": "Commence une anecdote en employant « crin ».",
+      "consigne": "Décris un cheval ou un objet avec « crin ».",
       "exemples": [
-        "Dénatter les crins d’un cheval.",
-        "Rembourrer de crin une selle."
+        "Ce vieux matelas est rembourré de crin.",
+        "Le vent faisait voler les crins du cheval au galop."
       ]
     }
   },
@@ -223,43 +252,52 @@
     "mot": "dommage",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Dégât matériel ou préjudice moral.",
-    "etymologie": "Évolution de l’ancien français damage, du latin damnum (détriment, dommage, tort, préjudice; perte de troupes à la guerre; amende, peine pécuniaire).",
+    "definition": "1. Dégât matériel ou préjudice moral subi ; 2. Regret, contrariété (« Quel dommage ! ») ; 3. (au pluriel, droit) réparation d'un préjudice (dommages et intérêts).",
+    "etymologie": "Évolution de l'ancien français damage, du latin damnum (« perte, tort »).",
     "exemples": [
-      "Il faut lui accorder quelque récompense pour le dommage qu’il a souffert.",
-      "Il est certains dommages ou délits dont on est pécuniairement responsable."
+      "La grêle a causé de gros dommages aux vignes.",
+      "C'est dommage que tu ne puisses pas venir.",
+      "Le tribunal lui a accordé des dommages et intérêts."
     ],
     "bluffs": [
-      "Arrêt volontaire ou forcé du travail.",
-      "Moulure en forme de gros cordage."
+      "Petite dette qu'on rembourse avec un cadeau.",
+      "Récompense donnée à celui qui a rendu un service."
     ],
     "voisins": [
       {
-        "mot": "dédommager",
-        "nuance": "Réparer un préjudice en donnant une compensation, souvent de l'argent."
+        "mot": "dégât",
+        "nuance": "Dommage matériel, surtout."
       },
       {
-        "mot": "moralité",
-        "nuance": "Sens moral que renferme un discours fabuleux ou allégorique."
+        "mot": "préjudice",
+        "nuance": "Tort subi, en droit."
+      },
+      {
+        "mot": "regret",
+        "nuance": "Ce qu'on éprouve en disant « dommage »."
+      },
+      {
+        "mot": "bienfait",
+        "nuance": "Le contraire : un avantage reçu."
       }
     ],
     "trous": [
       {
-        "phrase": "Il faut lui accorder quelque récompense pour {dégât matériel ou préjudice moral} qu’il a souffert.",
+        "phrase": "La grêle a causé {des pertes et des dégâts importants} aux vignes.",
         "options": [
-          "le dommage",
-          "le circuit",
-          "le magasin"
+          "de gros dommages",
+          "de gros bénéfices",
+          "de gros cadeaux"
         ],
-        "reponse": "le dommage",
-        "explication": "Dégât matériel ou préjudice moral."
+        "reponse": "de gros dommages",
+        "explication": "Des « dommages » sont des dégâts subis."
       }
     ],
     "defi": {
-      "consigne": "Commence une anecdote en employant « dommage ».",
+      "consigne": "Raconte un incident avec « dommage ».",
       "exemples": [
-        "Il est certains dommages ou délits dont on est pécuniairement responsable.",
-        "Il faut lui accorder quelque récompense pour le dommage qu’il a souffert."
+        "C'est dommage que tu ne puisses pas venir.",
+        "La tempête a fait beaucoup de dommages."
       ]
     }
   },
@@ -311,43 +349,53 @@
     "mot": "éjection",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Action ou fait d’éjecter ou d’être éjecté.",
-    "etymologie": "Du latin ejectio.",
+    "definition": "1. Action de rejeter ou de projeter violemment hors d'un lieu (siège éjectable) ; 2. (familier) renvoi brutal d'une personne ; 3. (physiologie) expulsion d'un liquide hors d'un organe (éjection du sang par le cœur ; éjection du sperme).",
+    "etymologie": "Du latin ejectio, de ejicere (« jeter dehors »).",
     "exemples": [
-      "L’éjection des gaz se fait par cette tuyère.",
-      "L’ocytocine est indispensable au réflexe d’éjection du placenta et à la sécrétion du lait."
+      "Le pilote a dû actionner l'éjection de son siège.",
+      "Son éjection de la réunion a surpris tout le monde.",
+      "Le cœur assure l'éjection du sang dans les artères.",
+      "Le médecin a parlé d'éjection précoce pour décrire son trouble."
     ],
     "bluffs": [
-      "Enfant qui a perdu son père et sa mère.",
-      "Composition instrumentale de musique classique."
+      "Fait d'enfermer quelqu'un dans une pièce.",
+      "Prière adressée brièvement au ciel."
     ],
     "voisins": [
       {
-        "mot": "objectif",
-        "nuance": "Qui concerne l’objet."
+        "mot": "expulsion",
+        "nuance": "Fait de chasser quelqu'un d'un lieu."
       },
       {
-        "mot": "abjection",
-        "nuance": "Bassesse profonde, état de ce qui est méprisable et dégradant."
+        "mot": "renvoi",
+        "nuance": "Fait de congédier."
+      },
+      {
+        "mot": "rejet",
+        "nuance": "Fait de repousser."
+      },
+      {
+        "mot": "admission",
+        "nuance": "Le contraire : l'entrée accordée."
       }
     ],
     "trous": [
       {
-        "phrase": "{action ou fait d’éjecter ou d’être éjecté} des gaz se fait par cette tuyère.",
+        "phrase": "Le pilote a dû actionner {la projection hors de l'avion} de son siège.",
         "options": [
-          "L’échappée",
-          "L’éjection",
-          "L’éraflure"
+          "l'éjection",
+          "l'inspection",
+          "l'injection"
         ],
-        "reponse": "L’éjection",
-        "explication": "Action ou fait d’éjecter ou d’être éjecté."
+        "reponse": "l'éjection",
+        "explication": "L'« éjection » est une projection hors de l'appareil."
       }
     ],
     "defi": {
-      "consigne": "Emploie « éjection » dans un souvenir personnel.",
+      "consigne": "Emploie « éjection » dans une scène d'action.",
       "exemples": [
-        "L’ocytocine est indispensable au réflexe d’éjection du placenta et à la sécrétion du lait.",
-        "L’éjection des gaz se fait par cette tuyère."
+        "Son éjection de la réunion a surpris tout le monde.",
+        "Le pilote a dû actionner l'éjection de son siège."
       ]
     }
   },
@@ -355,43 +403,52 @@
     "mot": "escroquerie",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Action d’escroquer.",
-    "etymologie": "Dérivé d’escroquer, avec le suffixe -ie.",
+    "definition": "1. Fait de tromper quelqu'un pour lui soutirer de l'argent ou un bien ; 2. (familier) prix ou service jugé scandaleusement trop cher ou trompeur.",
+    "etymologie": "Dérivé d'escroquer, avec le suffixe -erie.",
     "exemples": [
-      "C’ est un entubage de première classe, une escroquerie de premier ordre.",
-      "Ils ont du mouron à se faire, les plaintes pour escroquerie pleuvent !"
+      "Il a été condamné pour escroquerie à l'assurance.",
+      "Quinze euros pour un café, c'est de l'escroquerie !",
+      "Cette fausse association caritative était une escroquerie."
     ],
     "bluffs": [
-      "Les eaux débordées.",
-      "Les premiers temps."
+      "Petite faute d'étourderie sans conséquence.",
+      "Collection de plantes séchées dans un livre."
     ],
     "voisins": [
       {
-        "mot": "escroquer",
-        "nuance": "Obtenir de l'argent ou un bien par ruse et tromperie."
+        "mot": "arnaque",
+        "nuance": "Familier, tromperie pour de l'argent."
       },
       {
-        "mot": "croquer",
-        "nuance": "Manger avec ce bruit certains aliments."
+        "mot": "fraude",
+        "nuance": "Tromperie contraire à la loi."
+      },
+      {
+        "mot": "tromperie",
+        "nuance": "Fait d'induire en erreur, plus général."
+      },
+      {
+        "mot": "honnêteté",
+        "nuance": "Le contraire."
       }
     ],
     "trous": [
       {
-        "phrase": "C’ est un entubage de première classe, {action d’escroquer} de premier ordre.",
+        "phrase": "Quinze euros pour un café, c'est {de la tromperie pour soutirer de l'argent} !",
         "options": [
-          "une escroquerie",
-          "une explication",
-          "une inclinaison"
+          "de l'escroquerie",
+          "de l'économie",
+          "de la politesse"
         ],
-        "reponse": "une escroquerie",
-        "explication": "Action d’escroquer."
+        "reponse": "de l'escroquerie",
+        "explication": "Une « escroquerie » est une tromperie pour de l'argent."
       }
     ],
     "defi": {
-      "consigne": "Emploie « escroquerie » dans une lettre à un ami.",
+      "consigne": "Dénonce un prix abusif avec « escroquerie ».",
       "exemples": [
-        "Ils ont du mouron à se faire, les plaintes pour escroquerie pleuvent !",
-        "C’ est un entubage de première classe, une escroquerie de premier ordre."
+        "Quinze euros pour un café, c'est de l'escroquerie !",
+        "Il a été condamné pour escroquerie à l'assurance."
       ]
     }
   },
@@ -399,43 +456,52 @@
     "mot": "exprès",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Qui est énoncé d’une manière formelle et impérative.",
-    "etymologie": "De l’adverbe latin expresse, issu de l’adjectif participial expressus.",
+    "definition": "1. (adjectif) Qui est énoncé de manière formelle et impérative (ordre exprès) ; 2. (adverbe) À dessein, volontairement (je l'ai fait exprès) ; 3. (nom masculin) Courrier ou messager remis en main propre, rapidement.",
+    "etymologie": "De l'adverbe latin expresse, issu de l'adjectif participial expressus.",
     "exemples": [
-      "Je viens de recevoir un exprès dans ma boîte postale.",
-      "C’est un fait exprès."
+      "Il m'a donné l'ordre exprès de ne pas bouger.",
+      "Tu l'as fait exprès, avoue !",
+      "J'ai envoyé la lettre en exprès pour qu'elle arrive demain."
     ],
     "bluffs": [
-      "Qui a rapport aux électeurs, composé d’électeurs.",
-      "Qui indique l’utilisation de technique, de technicité."
+      "Rapide et sans arrêt intermédiaire, en parlant d'un train.",
+      "Qui s'exprime avec beaucoup d'éloquence."
     ],
     "voisins": [
       {
-        "mot": "formellement",
-        "nuance": "D’une manière formelle, d’une manière expresse."
+        "mot": "formel",
+        "nuance": "Sans ambiguïté, catégorique."
       },
       {
-        "mot": "stipuler",
-        "nuance": "Énoncer expressément comme condition, notamment dans un contrat ; préciser formellement."
+        "mot": "délibérément",
+        "nuance": "À dessein, adverbe."
+      },
+      {
+        "mot": "involontairement",
+        "nuance": "Le contraire : sans le vouloir."
+      },
+      {
+        "mot": "précis",
+        "nuance": "Net, sans flou."
       }
     ],
     "trous": [
       {
-        "phrase": "Je viens de recevoir un {qui est énoncé d’une manière formelle et impérative} dans ma boîte postale.",
+        "phrase": "Il m'a donné l'ordre {formel et impératif} de ne pas bouger.",
         "options": [
-          "enclos",
-          "expert",
-          "exprès"
+          "exprès",
+          "excessif",
+          "expéditif"
         ],
         "reponse": "exprès",
-        "explication": "Qui est énoncé d’une manière formelle et impérative."
+        "explication": "Un ordre « exprès » est un ordre formel."
       }
     ],
     "defi": {
-      "consigne": "Emploie « exprès » dans un souvenir personnel.",
+      "consigne": "Emploie « exprès » dans une dispute.",
       "exemples": [
-        "C’est un fait exprès.",
-        "Je viens de recevoir un exprès dans ma boîte postale."
+        "Tu l'as fait exprès, avoue !",
+        "Il m'a donné l'ordre exprès de ne pas bouger."
       ]
     }
   },
@@ -487,43 +553,54 @@
     "mot": "franchise",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Droit d’asile attaché à certains lieux.",
+    "definition": "1. Qualité de qui dit ce qu'il pense sans détour, sincérité ; 2. Exemption de taxes ou de droits (franchise douanière) ; 3. Somme qui reste à la charge de l'assuré ; 4. Contrat par lequel une marque autorise un commerçant à exploiter son enseigne ; 5. (histoire) droit d'asile attaché à certains lieux.",
     "etymologie": "Mot composé de franc, franche et -ise (« liberté, privilège, immunité »).",
     "exemples": [
-      "Les hôtels des ambassadeurs sont lieux de franchise.",
-      "Cet homme m’a séduit par la franchise de son langage."
+      "Cet homme m'a séduit par la franchise de son langage.",
+      "Dans mon contrat, la franchise est de deux cents euros.",
+      "Il a ouvert un restaurant en franchise d'une grande enseigne.",
+      "Les voyageurs ont droit à une franchise douanière sur leurs achats.",
+      "Autrefois, les églises jouissaient du droit de franchise : nul n'y pouvait être arrêté."
     ],
     "bluffs": [
-      "Finesse, ruse qui a pour objet de nuire.",
-      "Bord mince, de faible épaisseur, d’un objet."
+      "Petite fortune cachée dans une cachette sûre.",
+      "Grande politesse affectée envers les puissants."
     ],
     "voisins": [
       {
-        "mot": "attachant",
-        "nuance": "Auquel on a tendance à s’attacher."
+        "mot": "sincérité",
+        "nuance": "Accord entre ce qu'on dit et ce qu'on pense."
       },
       {
-        "mot": "attachée",
-        "nuance": "Femme ayant une fonction d’attaché."
+        "mot": "candeur",
+        "nuance": "Franchise naïve, innocente."
+      },
+      {
+        "mot": "hypocrisie",
+        "nuance": "Le contraire."
+      },
+      {
+        "mot": "exemption",
+        "nuance": "Dispense d'une taxe ou d'une charge."
       }
     ],
     "trous": [
       {
-        "phrase": "Les hôtels des ambassadeurs sont lieux de {droit d’asile attaché à certains lieux}.",
+        "phrase": "Cet homme m'a séduit par {la sincérité sans détour} de son langage.",
         "options": [
-          "ressource",
-          "tolérance",
-          "franchise"
+          "la franchise",
+          "la prudence",
+          "la fortune"
         ],
-        "reponse": "franchise",
-        "explication": "Droit d’asile attaché à certains lieux."
+        "reponse": "la franchise",
+        "explication": "La « franchise » est la sincérité sans détour."
       }
     ],
     "defi": {
-      "consigne": "Emploie « franchise » dans une lettre à un ami.",
+      "consigne": "Fais l'éloge de quelqu'un avec « franchise ».",
       "exemples": [
-        "Cet homme m’a séduit par la franchise de son langage.",
-        "Les hôtels des ambassadeurs sont lieux de franchise."
+        "Cet homme m'a séduit par la franchise de son langage.",
+        "Dans mon contrat, la franchise est de deux cents euros."
       ]
     }
   },
@@ -575,43 +652,52 @@
     "mot": "honorablement",
     "nature": "adverbe",
     "registre": "courant",
-    "definition": "D’une manière honorable.",
+    "definition": "1. D'une manière qui mérite l'estime, avec honneur ; 2. De façon correcte, sans plus (s'en tirer honorablement).",
     "etymologie": "Dérivé de honorable avec le suffixe -ment.",
     "exemples": [
-      "On ne put les forcer dans le poste où ils s’étaient retranchés et ils obtinrent de capituler honorablement.",
-      "Tout l’obsèque fut persévéré honorablement et grandement, selon l’usage du lieu."
+      "Il a toujours vécu honorablement de son travail.",
+      "Notre équipe a terminé honorablement la saison, à la sixième place.",
+      "Ils ont capitulé honorablement, drapeau en tête."
     ],
     "bluffs": [
-      "D’une manière familière.",
-      "Par connexité, par suite."
+      "Avec une grande lenteur et beaucoup de bruit.",
+      "D'une façon cachée, en évitant d'être vu."
     ],
     "voisins": [
       {
-        "mot": "honnêtement",
-        "nuance": "D’une manière honnête, honorable."
+        "mot": "dignement",
+        "nuance": "Avec noblesse et tenue."
       },
       {
-        "mot": "honorable",
-        "nuance": "Qui fait honneur, qui attire de l’honneur et du respect."
+        "mot": "convenablement",
+        "nuance": "De façon correcte, acceptable."
+      },
+      {
+        "mot": "honteusement",
+        "nuance": "Le contraire : avec honte."
+      },
+      {
+        "mot": "passablement",
+        "nuance": "Moyennement, sans éclat."
       }
     ],
     "trous": [
       {
-        "phrase": "On ne put les forcer dans le poste où ils s’étaient retranchés et ils obtinrent de capituler {d’une manière honorable}.",
+        "phrase": "Notre équipe a terminé {d'une façon qui lui fait honneur} la saison, à la sixième place.",
         "options": [
-          "horriblement",
           "honorablement",
-          "honteusement"
+          "honteusement",
+          "hâtivement"
         ],
         "reponse": "honorablement",
-        "explication": "D’une manière honorable."
+        "explication": "« Honorablement » : d'une manière qui fait honneur."
       }
     ],
     "defi": {
-      "consigne": "Glisse « honorablement » dans le récit d’une journée mouvementée.",
+      "consigne": "Raconte un résultat modeste avec « honorablement ».",
       "exemples": [
-        "Tout l’obsèque fut persévéré honorablement et grandement, selon l’usage du lieu.",
-        "On ne put les forcer dans le poste où ils s’étaient retranchés et ils obtinrent de capituler honorablement."
+        "Il a toujours vécu honorablement de son travail.",
+        "Notre équipe a terminé honorablement la saison."
       ]
     }
   },
@@ -619,43 +705,52 @@
     "mot": "impalpable",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Qui est si ténu, si fin, si délié, qu’il ne fait aucune impression sensible au toucher.",
+    "definition": "1. Qui est si ténu, si fin qu'on ne le sent pas au toucher (poussière impalpable) ; 2. (figuré) Qui échappe aux sens ou à l'analyse, difficile à saisir (une menace impalpable).",
     "etymologie": "Dérivé de palpable, avec le préfixe im-.",
     "exemples": [
-      "Je saupoudre mes gaufres de sucre impalpable.",
-      "Raffiner encor l’impalpable Paroxyser le suraigu Tel fut le cauchemar vécu De ce miraculeux coupable."
+      "Une poussière impalpable recouvrait les meubles.",
+      "Il y avait dans l'air une tension impalpable.",
+      "Je saupoudre mes gaufres de sucre impalpable."
     ],
     "bluffs": [
-      "Qui est exact, régulier, qui fait à point nommé ce qu’il doit faire, ce qu’il a promis.",
-      "Qualifie un trou qui ne traverse pas son substrat, qui ne présente qu’un seul orifice."
+      "Qui ne bouge jamais, immobile et figé.",
+      "Qui n'a aucun goût, fade."
     ],
     "voisins": [
       {
-        "mot": "sensibilité",
-        "nuance": "Qualité par laquelle un sujet est sensible aux impressions physiques."
+        "mot": "intangible",
+        "nuance": "Qu'on ne peut toucher ; aussi inviolable."
       },
       {
-        "mot": "impressionner",
-        "nuance": "Causer des impressions, émouvoir."
+        "mot": "subtil",
+        "nuance": "Très fin, délicat."
+      },
+      {
+        "mot": "insaisissable",
+        "nuance": "Qui échappe à la prise."
+      },
+      {
+        "mot": "palpable",
+        "nuance": "Le contraire : qu'on peut toucher."
       }
     ],
     "trous": [
       {
-        "phrase": "Je saupoudre mes gaufres de sucre {qui est si ténu, si fin, si délié, qu’il ne fait aucune impression sensible au toucher}.",
+        "phrase": "Il y avait dans l'air une tension {qu'on ne peut ni toucher ni saisir}.",
         "options": [
-          "inconstant",
           "impalpable",
-          "inexpliqué"
+          "inévitable",
+          "inépuisable"
         ],
         "reponse": "impalpable",
-        "explication": "Qui est si ténu, si fin, si délié, qu’il ne fait aucune impression sensible au toucher."
+        "explication": "« Impalpable » : qu'on ne peut toucher ou saisir."
       }
     ],
     "defi": {
-      "consigne": "Emploie « impalpable » dans un souvenir personnel.",
+      "consigne": "Décris une atmosphère avec « impalpable ».",
       "exemples": [
-        "Raffiner encor l’impalpable Paroxyser le suraigu Tel fut le cauchemar vécu De ce miraculeux coupable.",
-        "Je saupoudre mes gaufres de sucre impalpable."
+        "Il y avait dans l'air une tension impalpable.",
+        "Une poussière impalpable recouvrait les meubles."
       ]
     }
   },
@@ -707,43 +802,52 @@
     "mot": "intrigue",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Pratique secrète qu’on emploie pour faire réussir ou pour faire manquer une affaire.",
-    "etymologie": "De l’italien intrigo.",
+    "definition": "1. Manœuvre secrète pour réussir ou faire échouer une affaire ; 2. Enchaînement des événements d'un récit, d'une pièce ou d'un film ; 3. (vieilli) liaison amoureuse passagère.",
+    "etymologie": "De l'italien intrigo, de intrigare (« embrouiller »).",
     "exemples": [
-      "L’intrigue polardeuse de cette série lui a valu le prix du meilleur scénario.",
-      "C’est une femme facile et qui a déjà eu plusieurs intrigues."
+      "Il s'est hissé au pouvoir à force d'intrigues de couloir.",
+      "L'intrigue de ce roman policier est très bien construite.",
+      "Il a eu plusieurs intrigues avant de se marier."
     ],
     "bluffs": [
-      "Système de redistribution de ressources nationales vers une partie de la population.",
-      "Action de coordonner qui permet, facilite et ordonne à des entités à travailler ensemble."
+      "Régime de répartition des richesses vers une partie de la population.",
+      "Action de coordonner des services pour qu'ils travaillent ensemble."
     ],
     "voisins": [
       {
-        "mot": "pratiquement",
-        "nuance": "Dans la pratique."
+        "mot": "machination",
+        "nuance": "Manœuvre secrète et malveillante."
       },
       {
-        "mot": "tactique",
-        "nuance": "Qui se rapporte à la marche qu’on suit, aux moyens qu’on emploie pour réussir dans quelque affaire."
+        "mot": "scénario",
+        "nuance": "Déroulement d'une œuvre."
+      },
+      {
+        "mot": "complot",
+        "nuance": "Plan secret contre quelqu'un."
+      },
+      {
+        "mot": "aventure",
+        "nuance": "Liaison amoureuse brève."
       }
     ],
     "trous": [
       {
-        "phrase": "{pratique secrète qu’on emploie pour faire réussir ou pour faire manquer une affaire} polardeuse de cette série lui a valu le prix du meilleur scénario.",
+        "phrase": "Dans ce roman policier, {l'enchaînement des événements} est très bien construit.",
         "options": [
-          "L’illusion",
-          "L’intrigue",
-          "L’insomnie"
+          "l'intrigue",
+          "l'illusion",
+          "l'insomnie"
         ],
-        "reponse": "L’intrigue",
-        "explication": "Pratique secrète qu’on emploie pour faire réussir ou pour faire manquer une affaire."
+        "reponse": "l'intrigue",
+        "explication": "L'« intrigue » est l'enchaînement des événements d'un récit."
       }
     ],
     "defi": {
-      "consigne": "Imagine un titre de presse contenant « intrigue ».",
+      "consigne": "Résume un film avec « intrigue ».",
       "exemples": [
-        "C’est une femme facile et qui a déjà eu plusieurs intrigues.",
-        "L’intrigue polardeuse de cette série lui a valu le prix du meilleur scénario."
+        "L'intrigue de ce roman policier est très bien construite.",
+        "Il s'est hissé au pouvoir à force d'intrigues de couloir."
       ]
     }
   },
@@ -795,43 +899,52 @@
     "mot": "myopie",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Incapacité de bien distinguer une situation, un problème, une perspective.",
-    "etymologie": "Du grec ancien μυωπία.",
+    "definition": "1. Défaut de la vue qui empêche de voir nettement de loin ; 2. (figuré) Incapacité à voir au-delà du court terme ou de ses propres intérêts.",
+    "etymologie": "Du grec ancien muôpía, de muôps (« qui cligne des yeux »).",
     "exemples": [
-      "On évalue en dioptries le degré de myopie ou de presbytie.",
-      "La freination de la myopie."
+      "Sa myopie l'oblige à porter des lunettes pour conduire.",
+      "La myopie des dirigeants a mené l'entreprise à la faillite.",
+      "Ma myopie a empiré depuis l'an dernier."
     ],
     "bluffs": [
-      "Celle qui provoque de la répugnance, du dégout, qui cause de la déception.",
-      "Accord de deux sons entendus simultanément et dont l’union plaît à l’oreille."
+      "Mauvais fonctionnement de l'oreille interne.",
+      "Peur excessive des espaces ouverts."
     ],
     "voisins": [
       {
-        "mot": "incapacité",
-        "nuance": "État de celui qui est incapable de quelque chose."
+        "mot": "presbytie",
+        "nuance": "Défaut inverse : on voit mal de près."
       },
       {
-        "mot": "distinctement",
-        "nuance": "D’une manière distincte, qui fait discerner ou entendre."
+        "mot": "étroitesse d'esprit",
+        "nuance": "Manque de vues larges (sens figuré)."
+      },
+      {
+        "mot": "clairvoyance",
+        "nuance": "Le contraire au sens figuré : vue juste."
+      },
+      {
+        "mot": "vue basse",
+        "nuance": "Autre nom de la myopie."
       }
     ],
     "trous": [
       {
-        "phrase": "On évalue en dioptries le degré de {incapacité de bien distinguer une situation, un problème, une perspective} ou de presbytie.",
+        "phrase": "Sa {mauvaise vision de loin} l'oblige à porter des lunettes pour conduire.",
         "options": [
-          "mairie",
           "myopie",
-          "moulée"
+          "hâte",
+          "fierté"
         ],
         "reponse": "myopie",
-        "explication": "Incapacité de bien distinguer une situation, un problème, une perspective."
+        "explication": "La « myopie » est une mauvaise vision de loin."
       }
     ],
     "defi": {
-      "consigne": "Utilise « myopie » dans la description d’une scène inattendue.",
+      "consigne": "Parle de lunettes ou d'aveuglement avec « myopie ».",
       "exemples": [
-        "La freination de la myopie.",
-        "On évalue en dioptries le degré de myopie ou de presbytie."
+        "Ma myopie a empiré depuis l'an dernier.",
+        "La myopie des dirigeants a mené l'entreprise à la faillite."
       ]
     }
   },
@@ -839,43 +952,53 @@
     "mot": "nominé",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Candidat présélectionné pour un concours de cinéma, de télévision, ou par un parti politique.",
-    "etymologie": "Du participe passé du verbe nominer, néologisme issu de la francisation de l’anglais nominee (« proposé ») issu du latin nominare.",
+    "definition": "1. (adjectif ou nom) Sélectionné pour concourir à un prix (cinéma, musique, télévision) ; 2. (télé-réalité, familier) candidat désigné pour une possible élimination.",
+    "etymologie": "Participe passé de nominer, néologisme issu de l'anglais nominee (« proposé »), lui-même du latin nominare.",
     "exemples": [
-      "Un nominé à la cérémonie des Oscars.",
-      "Cet acteur a été nominé deux fois pour le César du meilleur second rôle."
+      "Ce film est nominé aux Césars dans six catégories.",
+      "Les nominés de la semaine attendent le verdict du public.",
+      "Elle est nominée pour la deuxième fois consécutive.",
+      "Ce candidat est nominé cette semaine : il risque l'élimination."
     ],
     "bluffs": [
-      "La plus favorable des options, le choix le plus favorable étant donné les circonstances.",
-      "Liaison, ajustage de parties séparées ou dissemblables, ou qui faisaient disparate."
+      "Qui porte un nom de famille très ancien.",
+      "Personne désignée pour hériter d'un titre."
     ],
     "voisins": [
       {
-        "mot": "télévisé",
-        "nuance": "Retransmis à la télévision."
+        "mot": "finaliste",
+        "nuance": "Qui participe à la dernière épreuve."
       },
       {
-        "mot": "télévision",
-        "nuance": "Centre de production et d’émission de programmes télévisés."
+        "mot": "sélectionné",
+        "nuance": "Retenu parmi d'autres."
+      },
+      {
+        "mot": "lauréat",
+        "nuance": "Celui qui a gagné le prix."
+      },
+      {
+        "mot": "candidat",
+        "nuance": "Personne qui postule."
       }
     ],
     "trous": [
       {
-        "phrase": "{candidat présélectionné pour un concours de cinéma, de télévision, ou par un parti politique} à la cérémonie des Oscars.",
+        "phrase": "Ce film est {retenu pour concourir} aux Césars dans six catégories.",
         "options": [
-          "Un gramme",
-          "Un ravage",
-          "Un nominé"
+          "nominé",
+          "condamné",
+          "dispensé"
         ],
-        "reponse": "Un nominé",
-        "explication": "Candidat présélectionné pour un concours de cinéma, de télévision, ou par un parti politique."
+        "reponse": "nominé",
+        "explication": "« Nominé » : retenu pour concourir à un prix."
       }
     ],
     "defi": {
-      "consigne": "Commence une anecdote en employant « nominé ».",
+      "consigne": "Commente une cérémonie de récompenses avec « nominé ».",
       "exemples": [
-        "Cet acteur a été nominé deux fois pour le César du meilleur second rôle.",
-        "Un nominé à la cérémonie des Oscars."
+        "Ce film est nominé aux Césars dans six catégories.",
+        "Les nominés de la semaine attendent le verdict."
       ]
     }
   },
@@ -883,43 +1006,48 @@
     "mot": "parloir",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Funérarium, chambre funéraire.",
-    "etymologie": "Dérivé de parler.",
+    "definition": "Pièce où l'on reçoit les visiteurs dans une prison, un couvent, un pensionnat ou un hôpital.",
+    "etymologie": "Dérivé de parler, avec le suffixe -oir.",
     "exemples": [
-      "La sœur écoute va vous accompagner au parloir.",
-      "Il y a double grille à ce parloir."
+      "Chaque dimanche, il rend visite à son frère au parloir de la prison.",
+      "Les religieuses ont reçu ses parents au parloir du couvent.",
+      "Les élèves attendent leur famille au parloir."
     ],
     "bluffs": [
-      "Vin blanc issu de ce cépage.",
-      "Proportion, portion, quote-part."
+      "Salle où l'on garde les morts avant l'enterrement.",
+      "Petit bruit de voix étouffées derrière une porte."
     ],
     "voisins": [
       {
-        "mot": "funèbre",
-        "nuance": "Qui a rapport aux funérailles."
+        "mot": "salon",
+        "nuance": "Pièce de réception, plus mondaine."
       },
       {
-        "mot": "mausolée",
-        "nuance": "Monument funéraire de grande taille, tombeau somptueux."
+        "mot": "cellule",
+        "nuance": "La pièce où l'on enferme."
+      },
+      {
+        "mot": "guichet",
+        "nuance": "Ouverture pour parler à travers une séparation."
       }
     ],
     "trous": [
       {
-        "phrase": "La sœur écoute va vous accompagner {funérarium, chambre funéraire}.",
+        "phrase": "Chaque dimanche, il rend visite à son frère {dans la salle de visite} de la prison.",
         "options": [
           "au parloir",
-          "au broyeur",
-          "au placage"
+          "au pressoir",
+          "au fumoir"
         ],
         "reponse": "au parloir",
-        "explication": "Funérarium, chambre funéraire."
+        "explication": "Le « parloir » est la salle de visite d'une prison."
       }
     ],
     "defi": {
-      "consigne": "Emploie « parloir » dans un souvenir personnel.",
+      "consigne": "Raconte une visite avec « parloir ».",
       "exemples": [
-        "Il y a double grille à ce parloir.",
-        "La sœur écoute va vous accompagner au parloir."
+        "Chaque dimanche, il rend visite à son frère au parloir de la prison.",
+        "Les religieuses ont reçu ses parents au parloir."
       ]
     }
   },
@@ -1015,43 +1143,52 @@
     "mot": "photographie",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Processus de fabrication d’images sur une surface sensible.",
-    "etymologie": "Du grec ancien φῶς, φωτός, phôs, phôtós (« lumière ») et γράφω, gráphô (« écrire »), littéralement : « écrire avec la lumière ».",
+    "definition": "1. Technique ou art de fixer des images sur une surface sensible à la lumière ; 2. Image obtenue par ce procédé (une photographie de famille) ; 3. (figuré) Description précise d'une situation à un moment donné.",
+    "etymologie": "Du grec ancien phôs, phôtós (« lumière ») et gráphô (« écrire ») : « écrire avec la lumière ».",
     "exemples": [
-      "On distingue sur cette photographie aérienne les tenants et aboutissants du domaine.",
-      "T’as pas besoin d’un flash quand tu photographies un lapin qui a déjà les yeux rouges."
+      "Elle étudie la photographie dans une école d'art.",
+      "Il garde dans son portefeuille une photographie de ses enfants.",
+      "Ce sondage donne une photographie de l'opinion à la veille du vote."
     ],
     "bluffs": [
-      "Réponse à un besoin de sorte qu’il ne soit plus nécessaire.",
-      "Organisation des constituants d’un système, architecture."
+      "Reproduction écrite d'un texte à la main.",
+      "Étude de la lumière produite par les étoiles."
     ],
     "voisins": [
       {
-        "mot": "sensibilité",
-        "nuance": "Qualité par laquelle un sujet est sensible aux impressions physiques."
+        "mot": "cliché",
+        "nuance": "Image photographique, ou idée banale."
       },
       {
-        "mot": "sensiblement",
-        "nuance": "D’une manière sensible, perceptible ou appréciable."
+        "mot": "instantané",
+        "nuance": "Photo prise sur le vif."
+      },
+      {
+        "mot": "portrait",
+        "nuance": "Photo ou peinture d'une personne."
+      },
+      {
+        "mot": "image",
+        "nuance": "Mot plus général."
       }
     ],
     "trous": [
       {
-        "phrase": "On distingue sur {processus de fabrication d’images sur une surface sensible} aérienne les tenants et aboutissants du domaine.",
+        "phrase": "Il garde dans son portefeuille {une image fixée par la lumière} de ses enfants.",
         "options": [
-          "cette plaisanterie",
-          "cette photographie",
-          "cette modification"
+          "une photographie",
+          "une calligraphie",
+          "une biographie"
         ],
-        "reponse": "cette photographie",
-        "explication": "Processus de fabrication d’images sur une surface sensible."
+        "reponse": "une photographie",
+        "explication": "Une « photographie » est une image obtenue par la lumière."
       }
     ],
     "defi": {
-      "consigne": "Glisse « photographie » dans le récit d’une journée mouvementée.",
+      "consigne": "Évoque un souvenir avec « photographie ».",
       "exemples": [
-        "T’as pas besoin d’un flash quand tu photographies un lapin qui a déjà les yeux rouges.",
-        "On distingue sur cette photographie aérienne les tenants et aboutissants du domaine."
+        "Il garde dans son portefeuille une photographie de ses enfants.",
+        "Elle étudie la photographie dans une école d'art."
       ]
     }
   },
@@ -1103,43 +1240,53 @@
     "mot": "poutre",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Pièce de bois de forme allongée, servant dans les constructions à supporter une charpente ou un parquet.",
+    "definition": "1. Pièce longue de bois, de métal ou de béton qui soutient un plafond ou un toit ; 2. (gymnastique) Appareil étroit et surélevé sur lequel évolue la gymnaste (poutre d'équilibre) ; 3. (familier) Personne très robuste ou très grande.",
     "etymologie": "Du moyen français poultre.",
     "exemples": [
-      "Une charge trop forte a courbé cette pièce de bois, cette poutre.",
-      "Le plafond est en poutres apparentes."
+      "Les vieilles poutres apparentes donnent du charme à la maison.",
+      "Elle a chuté de la poutre lors de la finale.",
+      "Cette poutre porte tout le poids du plancher.",
+      "Ce déménageur est une vraie poutre : il porte l'armoire seul."
     ],
     "bluffs": [
-      "Utilisation clandestine des machines d’une usine à des fins personnelles, désigne l’action, comme l’objet réalisé.",
-      "Mouvement par lequel on est porté, sollicité à des choses qui sont d’elles-mêmes indifférentes."
+      "Fruit rond dont la peau est rugueuse.",
+      "Outil du menuisier pour polir le bois."
     ],
     "voisins": [
       {
-        "mot": "charpenterie",
-        "nuance": "Art de travailler et d’assembler les gros bois destinés à former des charpentes."
+        "mot": "solive",
+        "nuance": "Petite poutre qui soutient un plancher."
       },
       {
-        "mot": "allonge",
-        "nuance": "Ce qu’on ajoute à un vêtement, à un meuble pour l’allonger."
+        "mot": "madrier",
+        "nuance": "Grosse pièce de bois épaisse."
+      },
+      {
+        "mot": "chevron",
+        "nuance": "Pièce de bois sur laquelle on fixe le toit."
+      },
+      {
+        "mot": "pilier",
+        "nuance": "Support vertical, contrairement à la poutre."
       }
     ],
     "trous": [
       {
-        "phrase": "Une charge trop forte a courbé cette pièce de bois, {pièce de bois de forme allongée, servant dans les constructions à supporter une charpente ou un parquet}.",
+        "phrase": "Les vieilles {grosses pièces de bois qui soutiennent le plafond} apparentes donnent du charme à la maison.",
         "options": [
-          "cette patère",
-          "cette poutre",
-          "cette pédale"
+          "poutres",
+          "poulies",
+          "poupées"
         ],
-        "reponse": "cette poutre",
-        "explication": "Pièce de bois de forme allongée, servant dans les constructions à supporter une charpente ou un parquet."
+        "reponse": "poutres",
+        "explication": "Les « poutres » soutiennent le plafond."
       }
     ],
     "defi": {
-      "consigne": "Glisse « poutre » dans le récit d’une journée mouvementée.",
+      "consigne": "Décris une vieille maison avec « poutre ».",
       "exemples": [
-        "Le plafond est en poutres apparentes.",
-        "Une charge trop forte a courbé cette pièce de bois, cette poutre."
+        "Les vieilles poutres apparentes donnent du charme à la maison.",
+        "Elle a chuté de la poutre lors de la finale."
       ]
     }
   },
@@ -1147,43 +1294,52 @@
     "mot": "précepte",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Règle, leçon, enseignement.",
-    "etymologie": "Emprunté au latin praeceptum.",
+    "definition": "Règle de conduite, enseignement donné pour bien agir.",
+    "etymologie": "Emprunté au latin praeceptum (« enseignement, commandement »).",
     "exemples": [
-      "Boileau était un peu adonné à la théorie et au précepte, un peu régentin.",
-      "Les préceptes sont d’obligation étroite, les conseils sont de surérogation."
+      "Il suit à la lettre les préceptes de sa grand-mère.",
+      "Le précepte « connais-toi toi-même » vient de la Grèce antique.",
+      "Ce précepte de prudence m'a souvent sauvé."
     ],
     "bluffs": [
-      "Aiguille d’un enregistreur.",
-      "Ce qui pratique le vol à voile."
+      "Établissement où l'on instruit les jeunes enfants.",
+      "Personne chargée d'éduquer les enfants d'une famille."
     ],
     "voisins": [
       {
-        "mot": "enseignant",
-        "nuance": "Celui qui est chargé d’enseigner aux autres."
+        "mot": "maxime",
+        "nuance": "Phrase brève qui exprime une règle de conduite."
       },
       {
-        "mot": "précepteur",
-        "nuance": "Celui qui est chargé de l’instruction et de l’éducation d’un enfant, d’un jeune homme."
+        "mot": "commandement",
+        "nuance": "Ordre qu'on doit respecter."
+      },
+      {
+        "mot": "principe",
+        "nuance": "Règle fondamentale."
+      },
+      {
+        "mot": "exemple",
+        "nuance": "L'enseignement par l'action plutôt que par la règle."
       }
     ],
     "trous": [
       {
-        "phrase": "Boileau était un peu adonné à la théorie et {règle, leçon, enseignement}, un peu régentin.",
+        "phrase": "Il suit à la lettre {les règles de conduite} de sa grand-mère.",
         "options": [
-          "au classeur",
-          "au stigmate",
-          "au précepte"
+          "les préceptes",
+          "les prétextes",
+          "les préjugés"
         ],
-        "reponse": "au précepte",
-        "explication": "Règle, leçon, enseignement."
+        "reponse": "les préceptes",
+        "explication": "Un « précepte » est une règle de conduite."
       }
     ],
     "defi": {
-      "consigne": "Utilise « précepte » dans la description d’une scène inattendue.",
+      "consigne": "Transmets un conseil avec « précepte ».",
       "exemples": [
-        "Les préceptes sont d’obligation étroite, les conseils sont de surérogation.",
-        "Boileau était un peu adonné à la théorie et au précepte, un peu régentin."
+        "Il suit à la lettre les préceptes de sa grand-mère.",
+        "Ce précepte de prudence m'a souvent sauvé."
       ]
     }
   },
@@ -1191,43 +1347,52 @@
     "mot": "prélèvement",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Action de prélever.",
-    "etymologie": "Mot dérivé de prélever, avec le suffixe -ment.",
+    "definition": "1. Fait de prélever une somme sur un total (prélèvement automatique, prélèvement fiscal) ; 2. Fait de prendre un échantillon pour l'analyser (prélèvement de sang).",
+    "etymologie": "Dérivé de prélever, avec le suffixe -ement.",
     "exemples": [
-      "Un prélèvement par grattage permet d’éviter une biopsie plus effractive.",
-      "La multiplicité des modes de prélèvements sanguins."
+      "Le prélèvement de mon loyer a lieu le cinq de chaque mois.",
+      "L'infirmière a fait un prélèvement de sang à jeun.",
+      "Un prélèvement d'eau a été analysé au laboratoire."
     ],
     "bluffs": [
-      "Action d’enlever.",
-      "Action de reprocher."
+      "Rendez-vous fixé à l'avance entre deux personnes.",
+      "Action de couper une partie d'un fruit pour le goûter."
     ],
     "voisins": [
       {
-        "mot": "prélever",
-        "nuance": "Lever préalablement une certaine portion sur le total."
+        "mot": "ponction",
+        "nuance": "Retrait de liquide ou d'argent."
       },
       {
-        "mot": "entrecôte",
-        "nuance": "Morceau de viande prélevé dans le même morceau que la côte de bœuf, mais désossé et coupé dans la tranche pour en réduire l’épaisseur."
+        "mot": "retenue",
+        "nuance": "Somme gardée sur un paiement."
+      },
+      {
+        "mot": "échantillon",
+        "nuance": "Petite quantité prise pour analyse."
+      },
+      {
+        "mot": "versement",
+        "nuance": "Le contraire : somme qu'on apporte."
       }
     ],
     "trous": [
       {
-        "phrase": "{action de prélever} par grattage permet d’éviter une biopsie plus effractive.",
+        "phrase": "{La somme retirée automatiquement} de mon loyer a lieu le cinq de chaque mois.",
         "options": [
-          "Un prélèvement",
-          "Un pourcentage",
-          "Un travailleur"
+          "Le prélèvement",
+          "Le prétexte",
+          "Le prénom"
         ],
-        "reponse": "Un prélèvement",
-        "explication": "Action de prélever."
+        "reponse": "Le prélèvement",
+        "explication": "Un « prélèvement » est une somme retirée d'un compte."
       }
     ],
     "defi": {
-      "consigne": "Écris une réplique avec « prélèvement » qui en fasse deviner le sens.",
+      "consigne": "Parle d'un compte ou d'une analyse avec « prélèvement ».",
       "exemples": [
-        "La multiplicité des modes de prélèvements sanguins.",
-        "Un prélèvement par grattage permet d’éviter une biopsie plus effractive."
+        "L'infirmière a fait un prélèvement de sang à jeun.",
+        "Le prélèvement de mon loyer a lieu le cinq de chaque mois."
       ]
     }
   },
@@ -1235,43 +1400,53 @@
     "mot": "projection",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Action de projeter de la lumière ou des images lumineuses.",
-    "etymologie": "Du latin projectio (« jet en avant, projection »).",
+    "definition": "1. Fait de lancer avec force (projection de cendres) ; 2. Fait de diffuser des images sur un écran (séance de cinéma) ; 3. Estimation de l'avenir (projection de ventes) ; 4. (psychologie) fait d'attribuer à autrui ses propres sentiments.",
+    "etymologie": "Du latin projectio (« jet en avant »).",
     "exemples": [
-      "La projection du film commence dans un quart d’heure.",
-      "Une jointure est un produit cartésien, suivi d’une sélection et d’une projection."
+      "Le volcan a provoqué une projection de cendres sur la ville.",
+      "La projection du film commence à vingt heures.",
+      "Selon nos projections, le chiffre d'affaires doublera.",
+      "Il m'accuse de jalousie, mais c'est de la projection : c'est lui qui est jaloux."
     ],
     "bluffs": [
-      "Action de migrer d’un pays dans un autre pour s’y établir.",
-      "Exposé sommaire, recueil d’indications, instruction succincte."
+      "Action de dessiner un plan à grande échelle.",
+      "Fait de proposer une idée à un comité."
     ],
     "voisins": [
       {
-        "mot": "projecteur",
-        "nuance": "Appareil qui projette un faisceau de rayons lumineux."
+        "mot": "jet",
+        "nuance": "Action de lancer, de faire jaillir."
       },
       {
-        "mot": "luminosité",
-        "nuance": "Qualité de ce qui est lumineux ; quantité de lumière d'un lieu ou d'un écran."
+        "mot": "diffusion",
+        "nuance": "Fait de montrer des images."
+      },
+      {
+        "mot": "prévision",
+        "nuance": "Estimation de ce qui va arriver."
+      },
+      {
+        "mot": "séance",
+        "nuance": "Moment où l'on regarde un film."
       }
     ],
     "trous": [
       {
-        "phrase": "{action de projeter de la lumière ou des images lumineuses} du film commence dans un quart d’heure.",
+        "phrase": "{La séance de diffusion d'un film sur écran} commence à vingt heures.",
         "options": [
           "La projection",
-          "La plasticité",
-          "La précaution"
+          "La protection",
+          "La production"
         ],
         "reponse": "La projection",
-        "explication": "Action de projeter de la lumière ou des images lumineuses."
+        "explication": "Une « projection » est une séance où l'on diffuse un film."
       }
     ],
     "defi": {
-      "consigne": "Écris une phrase avec « projection » dans un contexte différent des exemples.",
+      "consigne": "Annonce une soirée avec « projection ».",
       "exemples": [
-        "Une jointure est un produit cartésien, suivi d’une sélection et d’une projection.",
-        "La projection du film commence dans un quart d’heure."
+        "La projection du film commence à vingt heures.",
+        "Selon nos projections, le chiffre d'affaires doublera."
       ]
     }
   },
@@ -1279,43 +1454,53 @@
     "mot": "punir",
     "nature": "verbe",
     "registre": "courant",
-    "definition": "Infliger une correction à quelqu’un.",
-    "etymologie": "Du latin punio.",
+    "definition": "1. Infliger une peine ou une sanction à quelqu'un pour une faute (punir un crime, un enfant) ; 2. (par extension) Faire subir une conséquence fâcheuse à qui a mal agi (puni par où l'on a péché).",
+    "etymologie": "Du latin punire, de poena (« peine »).",
     "exemples": [
-      "Punir un enfant pour une faute légère.",
-      "Il est pénible d’avoir à punir de pareilles fautes."
+      "Le professeur a puni les bavards en leur donnant une retenue.",
+      "Il a été puni pour son retard.",
+      "Cet État punit sévèrement la fraude.",
+      "Le gourmand a été puni de sa gourmandise : il a passé la nuit malade."
     ],
     "bluffs": [
-      "Dresser, exercer, accoutumer, plier.",
-      "Rejoindre ce qui est désuni, séparé."
+      "Récompenser celui qui a bien travaillé.",
+      "Rattraper une faute par des excuses."
     ],
     "voisins": [
       {
-        "mot": "correctement",
-        "nuance": "D’une manière correcte, sans faute."
+        "mot": "sanctionner",
+        "nuance": "Infliger une sanction."
       },
       {
-        "mot": "avanie",
-        "nuance": "Affront humiliant, traitement méprisant infligé publiquement."
+        "mot": "châtier",
+        "nuance": "Punir sévèrement, style soutenu."
+      },
+      {
+        "mot": "gronder",
+        "nuance": "Réprimander, sans véritable peine."
+      },
+      {
+        "mot": "récompenser",
+        "nuance": "Le contraire."
       }
     ],
     "trous": [
       {
-        "phrase": "{infliger une correction à quelqu’un} un enfant pour une faute légère.",
+        "phrase": "Le professeur a {sanctionné} les bavards en leur donnant une retenue.",
         "options": [
-          "Nager",
-          "Punir",
-          "Loger"
+          "puni",
+          "poli",
+          "remercié"
         ],
-        "reponse": "Punir",
-        "explication": "Infliger une correction à quelqu’un."
+        "reponse": "puni",
+        "explication": "« Punir » : infliger une sanction."
       }
     ],
     "defi": {
-      "consigne": "Imagine un titre de presse contenant « punir ».",
+      "consigne": "Raconte une sanction avec « punir ».",
       "exemples": [
-        "Il est pénible d’avoir à punir de pareilles fautes.",
-        "Punir un enfant pour une faute légère."
+        "Il a été puni pour son retard.",
+        "Cet État punit sévèrement la fraude."
       ]
     }
   },
@@ -1323,43 +1508,52 @@
     "mot": "remboursement",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Action de rembourser, paiement qui se fait pour rendre une somme que l’on doit.",
-    "etymologie": "Dérivé de rembourser, avec le suffixe -ment.",
+    "definition": "1. Action de rendre une somme due ; 2. Somme rendue à quelqu'un (remboursement d'un achat) ; 3. Prise en charge de frais par l'assurance maladie.",
+    "etymologie": "Dérivé de rembourser, avec le suffixe -ement.",
     "exemples": [
-      "On assigna son remboursement, sa pension, ses appointements sur le Trésor public.",
-      "Empruntons une image aux railways, ne fût-ce que par façon de remboursement des emprunts qu’ils nous font."
+      "Le remboursement du prêt s'étale sur dix ans.",
+      "J'ai demandé le remboursement de ce billet de train annulé.",
+      "La mutuelle assure le remboursement des lunettes."
     ],
     "bluffs": [
-      "Celui qui est témoin oculaire d’un événement, d’une action, de quoi que ce soit.",
-      "Tout être vivant qui se nourrit de matière organique et qui n’est pas un animal."
+      "Réparation d'un siège avec du crin.",
+      "Retour d'un voyageur à son point de départ."
     ],
     "voisins": [
       {
-        "mot": "remboursable",
-        "nuance": "Qui doit être remboursé, qui est susceptible d’être remboursé."
+        "mot": "restitution",
+        "nuance": "Fait de rendre ce qu'on a pris."
       },
       {
-        "mot": "rembourrage",
-        "nuance": "Action de rembourrer."
+        "mot": "règlement",
+        "nuance": "Paiement d'une somme due."
+      },
+      {
+        "mot": "dédommagement",
+        "nuance": "Réparation d'un préjudice."
+      },
+      {
+        "mot": "emprunt",
+        "nuance": "Le contraire : somme reçue qu'il faudra rendre."
       }
     ],
     "trous": [
       {
-        "phrase": "On assigna {action de rembourser, paiement qui se fait pour rendre une somme que l’on doit}, sa pension, ses appointements sur le Trésor public.",
+        "phrase": "J'ai demandé {la restitution de la somme payée} pour ce billet de train annulé.",
         "options": [
-          "son représentant",
-          "son remboursement",
-          "son rassemblement"
+          "le remboursement",
+          "le recrutement",
+          "le renouvellement"
         ],
-        "reponse": "son remboursement",
-        "explication": "Action de rembourser, paiement qui se fait pour rendre une somme que l’on doit."
+        "reponse": "le remboursement",
+        "explication": "Un « remboursement » rend la somme payée."
       }
     ],
     "defi": {
-      "consigne": "Utilise « remboursement » dans la description d’une scène inattendue.",
+      "consigne": "Réclame ton dû avec « remboursement ».",
       "exemples": [
-        "Empruntons une image aux railways, ne fût-ce que par façon de remboursement des emprunts qu’ils nous font.",
-        "On assigna son remboursement, sa pension, ses appointements sur le Trésor public."
+        "J'ai demandé le remboursement de ce billet de train annulé.",
+        "Le remboursement du prêt s'étale sur dix ans."
       ]
     }
   },
@@ -1455,43 +1649,52 @@
     "mot": "signification",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Ce que signifie une chose, sens attaché à une chose.",
-    "etymologie": "Du latin significatio, issu du verbe significare, « signifier ».",
+    "definition": "1. Ce que veut dire un mot, un signe, un geste ; sens ; 2. Importance, portée d'un fait ; 3. (droit) notification officielle d'un acte par huissier.",
+    "etymologie": "Du latin significatio, issu de significare (« signifier »).",
     "exemples": [
-      "Cette allocation de signification est considérée comme une sémiose.",
-      "On restreint aujourd’hui l’usage de ce mot à telle signification."
+      "Quelle est la signification de ce mot ?",
+      "Ce vote a une grande signification politique.",
+      "La signification du jugement a été faite par huissier."
     ],
     "bluffs": [
-      "Caractère de ce qui est sans apprêt, sans recherche.",
-      "Méthode d’enseignement, d’éducation et de direction."
+      "Manière de signer un document avec un nom d'emprunt.",
+      "Fait de donner de l'importance excessive à une fête."
     ],
     "voisins": [
       {
-        "mot": "attachant",
-        "nuance": "Auquel on a tendance à s’attacher."
+        "mot": "sens",
+        "nuance": "Ce qu'un mot veut dire."
       },
       {
-        "mot": "attachée",
-        "nuance": "Femme ayant une fonction d’attaché."
+        "mot": "portée",
+        "nuance": "Importance et conséquences d'un acte."
+      },
+      {
+        "mot": "acception",
+        "nuance": "Sens particulier d'un mot."
+      },
+      {
+        "mot": "notification",
+        "nuance": "Fait de porter un acte à la connaissance de quelqu'un."
       }
     ],
     "trous": [
       {
-        "phrase": "Cette allocation de {ce que signifie une chose, sens attaché à une chose} est considérée comme une sémiose.",
+        "phrase": "Peux-tu m'expliquer {le sens de} ce mot ?",
         "options": [
-          "décomposition",
-          "bienveillance",
-          "signification"
+          "la signification de",
+          "la signalisation de",
+          "la signature de"
         ],
-        "reponse": "signification",
-        "explication": "Ce que signifie une chose, sens attaché à une chose."
+        "reponse": "la signification de",
+        "explication": "La « signification » d'un mot est ce qu'il veut dire."
       }
     ],
     "defi": {
-      "consigne": "Utilise « signification » dans la description d’une scène inattendue.",
+      "consigne": "Explique un mot avec « signification ».",
       "exemples": [
-        "On restreint aujourd’hui l’usage de ce mot à telle signification.",
-        "Cette allocation de signification est considérée comme une sémiose."
+        "Quelle est la signification de ce mot ?",
+        "Ce vote a une grande signification politique."
       ]
     }
   },
@@ -1499,43 +1702,52 @@
     "mot": "soif",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Désir, envie ou besoin de boire.",
+    "definition": "1. Besoin de boire, sensation de bouche sèche ; 2. (figuré) Désir ardent de quelque chose (soif de justice, de pouvoir).",
     "etymologie": "Du latin sitis.",
     "exemples": [
-      "La soif du pouvoir et des richesses fait de grands ravages dans les états.",
-      "Les petits esprits ont besoin de despotisme pour le jeu de leurs nerfs, comme les grandes âmes ont soif d’égalité pour l’action du cœur."
+      "Après la randonnée, j'avais une soif terrible.",
+      "Il a une soif de reconnaissance insatiable.",
+      "Ces conquérants étaient assoiffés de pouvoir."
     ],
     "bluffs": [
-      "Action d’une personne qui trahit.",
-      "Caractère de ce qui est pauvre."
+      "Petit repas pris avant de dormir.",
+      "Odeur forte qui reste dans une pièce fermée."
     ],
     "voisins": [
       {
         "mot": "faim",
-        "nuance": "Sensation qui révèle l’envie ou le besoin de manger."
+        "nuance": "Besoin de manger, pas de boire."
       },
       {
-        "mot": "chope",
-        "nuance": "Grand récipient cylindrique à anse pour boire de la bière."
+        "mot": "désir",
+        "nuance": "Envie vive, plus général."
+      },
+      {
+        "mot": "avidité",
+        "nuance": "Désir excessif."
+      },
+      {
+        "mot": "satiété",
+        "nuance": "Le contraire : être comblé."
       }
     ],
     "trous": [
       {
-        "phrase": "{désir, envie ou besoin de boire} du pouvoir et des richesses fait de grands ravages dans les états.",
+        "phrase": "Après la randonnée, j'avais {très envie de boire}.",
         "options": [
-          "La gêne",
-          "La soif",
-          "La roue"
+          "une soif terrible",
+          "une faim terrible",
+          "une peur terrible"
         ],
-        "reponse": "La soif",
-        "explication": "Désir, envie ou besoin de boire."
+        "reponse": "une soif terrible",
+        "explication": "La « soif » est le besoin de boire."
       }
     ],
     "defi": {
-      "consigne": "Glisse « soif » dans le récit d’une journée mouvementée.",
+      "consigne": "Évoque un effort avec « soif ».",
       "exemples": [
-        "Les petits esprits ont besoin de despotisme pour le jeu de leurs nerfs, comme les grandes âmes ont soif d’égalité pour l’action du cœur.",
-        "La soif du pouvoir et des richesses fait de grands ravages dans les états."
+        "Après la randonnée, j'avais une soif terrible.",
+        "Il a une soif de reconnaissance insatiable."
       ]
     }
   },
@@ -1587,43 +1799,52 @@
     "mot": "sympathie",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Concordance ou correspondance de certaines choses entre elles.",
-    "etymologie": "Du latin sympathia, lui-même du grec ancien συμπάθεια, sympátheia.",
+    "definition": "1. Penchant spontané qui rapproche d'une personne, attirance agréable ; 2. Témoignage de compassion (toutes mes sympathies) ; 3. (vieilli) concordance entre des choses qui s'accordent.",
+    "etymologie": "Du latin sympathia, lui-même du grec ancien sympátheia (« communauté de sentiments »).",
     "exemples": [
-      "Je n’ai jamais eu aucune sympathie pour ces gens sournois et cafardeurs.",
-      "La sympathie les a liés autant que l’intérêt."
+      "J'ai tout de suite éprouvé de la sympathie pour elle.",
+      "Il m'a exprimé toutes ses sympathies après le décès de mon père.",
+      "Il y a entre ces deux couleurs une sympathie évidente."
     ],
     "bluffs": [
-      "Manière dont on arrange les cheveux selon le pays et la mode.",
-      "Élément permettant de relier diverses fonctions logistiques."
+      "Concert donné par un grand orchestre.",
+      "Maladie dont les symptômes se déclarent en même temps."
     ],
     "voisins": [
       {
-        "mot": "concorder",
-        "nuance": "Être en concordance."
+        "mot": "affinité",
+        "nuance": "Attirance entre deux personnes."
       },
       {
-        "mot": "correspondant",
-        "nuance": "Qui correspond à quelque chose."
+        "mot": "amitié",
+        "nuance": "Lien plus profond et durable."
+      },
+      {
+        "mot": "compassion",
+        "nuance": "Pitié pour la peine d'autrui."
+      },
+      {
+        "mot": "antipathie",
+        "nuance": "Le contraire : répulsion."
       }
     ],
     "trous": [
       {
-        "phrase": "Je n’ai jamais eu {concordance ou correspondance de certaines choses entre elles} pour ces gens sournois et cafardeurs.",
+        "phrase": "J'ai tout de suite éprouvé {de l'attirance spontanée} pour elle.",
         "options": [
-          "aucune sculpture",
-          "aucune sympathie",
-          "aucune symphonie"
+          "de la sympathie",
+          "de la colère",
+          "de la honte"
         ],
-        "reponse": "aucune sympathie",
-        "explication": "Concordance ou correspondance de certaines choses entre elles."
+        "reponse": "de la sympathie",
+        "explication": "La « sympathie » est une attirance spontanée."
       }
     ],
     "defi": {
-      "consigne": "Utilise « sympathie » dans la description d’une scène inattendue.",
+      "consigne": "Parle d'une rencontre avec « sympathie ».",
       "exemples": [
-        "La sympathie les a liés autant que l’intérêt.",
-        "Je n’ai jamais eu aucune sympathie pour ces gens sournois et cafardeurs."
+        "J'ai tout de suite éprouvé de la sympathie pour elle.",
+        "Il m'a exprimé toutes ses sympathies."
       ]
     }
   },
