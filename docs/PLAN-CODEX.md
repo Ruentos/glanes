@@ -14,17 +14,24 @@ Glanes est une PWA de vocabulaire français, sans framework (modules ES), instal
 
 **Objectif approuvé de 20 000 fiches au total, dont 500 de Langue verte.** Paliers successifs de 10 000, 15 000 et 20 000. Les trois paliers sont atteints localement. Les objectifs incluent les 500 fiches de Langue verte.
 
-**Priorité immédiate — reprendre la relecture au lot 150, mot « anisotrope ».** 450 fiches sur 2 851 corrigées, 2 401 restantes.
+**Priorité immédiate — reprendre la relecture au lot 154, mot « appendice ».** 549 fiches sur 2 851 corrigées, 2 302 restantes.
 
 **20 000 fiches intégrées localement.** Lots 255 à 505 terminés. Les deux paliers ont été atteints. Prochain travail — relecture éditoriale. Ne pas ajouter de lot 506 sans nouvel objectif.
 
-Avant de reprendre, vérifier `git status -sb`, les lots de `contenu/riches/`, les brouillons locaux et le compteur de `data/riches.json`. Si un lot existe déjà, vérifier son intégration avant de poursuivre. Les lots jusqu’au 272 sont commités localement. Vérifier les suivants avec git status et git log. Reprendre dans ce même dossier, les changements ne sont pas sur GitHub.
+Avant de reprendre, vérifier `git status -sb`, les lots de `contenu/riches/`, les brouillons locaux et le compteur de `data/riches.json`. Si un lot existe déjà, vérifier son intégration avant de poursuivre. Les lots jusqu’au 505 sont enregistrés localement dans f0d8bd1. Vérifier les relectures ultérieures avec git status et git log. Reprendre dans ce même dossier, les changements ne sont pas sur GitHub.
 
 **Après chaque lot validé et avant toute limite de session**, actualiser ici le dernier lot, le prochain numéro, le total, le reste à produire et le cache. Si un lot reste inachevé, indiquer son chemin et les contrôles restants. Ne compter que les fiches intégrées.
 
+## Sens multiples — consigne du propriétaire
+
+Conserver les autres sens attestés dans le champ facultatif `autresSens` (liste de textes avec domaine ou registre). Une seule entrée par mot. Garder un sens clair pour la question et ses exemples. Aucun autre sens valable ne doit servir de réponse fausse. Afficher les sens complémentaires après la réponse au Bluff et au Mot juste, ainsi que dans l’Herbier. Avant une réécriture, comparer la fiche antérieure et conserver les acceptions pertinentes. Distinguer les homonymes et leurs origines si nécessaire.
+
+Première passe sur les lots 146 à 152 — 169 sens complémentaires sur 115 fiches. Couverture partielle. Reprendre cette vérification dans chaque lot suivant et revenir ensuite sur les lots antérieurs à 146. Les 14 259 exemples externes restent à vérifier séparément.
+
+Suivi global des sens complémentaires — 194 sens sur 130 fiches. Dernier lot revu 153.
 ## Contrôle des lots automatisés
 
-Dernière passe du 16 décembre — 11 fiches reprises avec l’Académie, dont 6 remplacements. Voir data/sources-20k.txt. Les 88 tests JavaScript et 31 tests Python passent. Sur 9 140 fiches préparées automatiquement, 8 354 ont au moins un exemple externe dont le sens reste à contrôler, dont 5 905 avec deux exemples externes (14 259 exemples à contrôler). Ce suivi est distinct des 2 401 priorités du premier palier.
+Dernière passe du 16 décembre — 11 fiches reprises avec l’Académie, dont 6 remplacements. Voir data/sources-20k.txt. Les 88 tests JavaScript et 31 tests Python passent. Sur 9 140 fiches préparées automatiquement, 8 354 ont au moins un exemple externe dont le sens reste à contrôler, dont 5 905 avec deux exemples externes (14 259 exemples à contrôler). Ce suivi est distinct des 2 302 priorités du premier palier.
 
 20 000 fiches reconstruites depuis les lots. 15 corrections supplémentaires après sondage, dont un remplacement et quatre consultations ciblées de l’Académie (air, canette, retraiter, prothèse). Les références de cette passe figurent dans data/sources-20k.txt.
 
@@ -38,11 +45,15 @@ Les brouillons locaux sont dans `brouillons/reprise/` avec les journaux de tests
 
 - **Palier de 20 000 atteint, relecture en cours.** 20 000 mots riches, dont 19 500 en vocabulaire général et 500 en Langue verte.
 - Lot 266 remplacé par sa version complète. Le compteur de data/riches.json prime sur le nombre théorique de mots par lot.
-- **Cache** « glanes-v614 » après corrections du lot 149.
+- **Cache** « glanes-v619 » après corrections du lot 153.
 - **Choix des mots (demande du propriétaire) :** moitié mots communs mais riches (*chipoter*, *sibyllin*), moitié mots rares mais utilisables (*atrabilaire*, *vergogne*). Pas de niche (jargon technique, archaïsmes morts). Consigne complète : **`tools/lots/brief_5k.md`**.
 - Rien n'est poussé depuis v83 : demander l'accord avant `git push`.
 
 ## Suivi des lots 132 à 254
+- Lot 153 — 22 fiches prioritaires corrigées et testées. 4 articles de l’Académie consultés.
+- Lot 152 — 25 fiches prioritaires corrigées et testées. 5 articles de l’Académie consultés.
+- Lot 151 — 26 fiches prioritaires corrigées et testées. 6 articles de l’Académie consultés.
+- Lot 150 — 26 fiches prioritaires corrigées et testées. 5 articles de l’Académie consultés.
 - Lot 149 — 25 fiches prioritaires corrigées et testées. 7 articles de l’Académie consultés.
 - Lot 148 — 28 fiches prioritaires corrigées et testées. 7 articles de l’Académie consultés.
 - Lot 147 — 17 fiches prioritaires corrigées et testées. 5 articles de l’Académie consultés.
@@ -63,7 +74,7 @@ Les brouillons locaux sont dans `brouillons/reprise/` avec les journaux de tests
 
 122 lots de 40 et un lot de 14 ont ajouté 4 894 fiches. Les fichiers de référence sont dans `contenu/riches/`. Brouillons et journaux des tests par lot dans `brouillons/phase10/` en local. Ne pas relancer l’intégration des lots terminés.
 
-Le fichier [relecture-10k.tsv](relecture-10k.tsv) contient les 2 401 fiches restant à contrôler sur 2 851. Reprendre au mot **anisotrope**, lot 150. Voir les références par mot dans [sources-10k.txt](../data/sources-10k.txt).
+Le fichier [relecture-10k.tsv](relecture-10k.tsv) contient les 2 302 fiches restant à contrôler sur 2 851. Reprendre au mot **appendice**, lot 154. Voir les références par mot dans [sources-10k.txt](../data/sources-10k.txt).
 
 Les exercices qui reprennent la définition entière affichent un blanc et un indice séparé. Le contrôle final reconstruit les 4 894 phrases à partir des bonnes réponses. Les 500 fiches de Langue verte restent inchangées.
 
@@ -71,9 +82,9 @@ Les fiches sont adaptées automatiquement du Wiktionnaire via Kaikki. Les contr�
 
 ## Prochaine séance
 
-Reprendre au lot 150 dans [le suivi prioritaire](relecture-10k.tsv). Le [tableau des 10 000 ajouts](candidats-20k.tsv) correspond aux lots intégrés de 255 à 505. En cas de remplacement, synchroniser le tableau, les sources et les exercices puis reconstruire data/riches.json.
+Reprendre au lot 154 dans [le suivi prioritaire](relecture-10k.tsv). Le [tableau des 10 000 ajouts](candidats-20k.tsv) correspond aux lots intégrés de 255 à 505. En cas de remplacement, synchroniser le tableau, les sources et les exercices puis reconstruire data/riches.json.
 
-Pour la relecture, consulter les articles individuellement selon les difficultés. Les [conditions du site de l’Académie](https://www.dictionnaire-academie.fr/CGU) excluent l’extraction automatisée. Les 88 consultations directes sont référencées dans data/sources-10k.txt. Les autres corrections reposent sur une réécriture en français courant. Le nom technique « déclenche » a été remplacé par le verbe « déclencher » dans le lot 133, encore inédit.
+Pour la relecture, consulter les articles individuellement selon les difficultés. Les [conditions du site de l’Académie](https://www.dictionnaire-academie.fr/CGU) excluent l’extraction automatisée. Les 109 consultations directes sont référencées dans data/sources-10k.txt. Les autres corrections reposent sur une réécriture en français courant. Le nom technique « déclenche » a été remplacé par le verbe « déclencher » dans le lot 133, encore inédit.
 
 Après chaque série, retirer uniquement les lignes corrigées du TSV de relecture et exécuter `python tools/lots/controler_relecture.py`. Ce contrôle reconstruit les 4 894 phrases et régénère les [alertes](alertes-10k.tsv). Les alertes servent à orienter la relecture. Aucun score ne valide le sens d’un exemple. Conserver les sources à jour et ne pas réutiliser les anciens générateurs de brouillons qui écraseraient les corrections.
 
