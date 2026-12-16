@@ -12,10 +12,9 @@ Glanes est une PWA de vocabulaire français, sans framework (modules ES), instal
 
 ## Où en est le projet (16/12/2026)
 
-- **Objectif : 5 000 mots minimum.** Actuellement **4 200** (dont 500 en Langue verte, complète : plus de mots vulgaires).
-- Lots commités jusqu'au **110** (lot-090 à lot-107 et lot-110). **Lots 108, 109, 111, 112, 113 à refaire** (rédacteurs coupés par la limite) :
-  108 = initiales A-B, 109 = C-D, 111 = I à M, 112 = N à Q, 113 = R à Z. Puis 114 et suivants jusqu'à 5 000 (~20 lots).
-- **Cache :** `glanes-v115` dans `sw.js` (monte de 1 par lot, automatiquement).
+- **Objectif : 5 000 mots minimum.** Actuellement **4 320** (dont 500 en Langue verte, complète : plus de mots vulgaires).
+- Lots commités : lot-090 à lot-111. **En cours chez Claude (si absents de contenu/riches/, à faire)** : 112 = N à Q, 113 = R à Z, 114 = A-C, 115 = D-F, 116 = G-J, 117 = L-O, 118 = P-R, 119 = S-V. Ensuite 120 et suivants jusqu'à 5 000 (~10 lots de plus). Avant de commencer un numéro, vérifier qu'il n'existe pas déjà dans contenu/riches/ ni dans brouillons/.
+- **Cache :** `glanes-v118` dans `sw.js` (monte de 1 par lot, automatiquement).
 - **Choix des mots (demande du propriétaire) :** moitié mots communs mais riches (*chipoter*, *sibyllin*), moitié mots rares mais utilisables (*atrabilaire*, *vergogne*). Pas de niche (jargon technique, archaïsmes morts). Consigne complète : **`tools/lots/brief_5k.md`**.
 - Rien n'est poussé depuis v83 : demander l'accord avant `git push`.
 
