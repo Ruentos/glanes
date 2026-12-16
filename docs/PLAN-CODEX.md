@@ -12,9 +12,9 @@ Glanes est une PWA de vocabulaire français, sans framework (modules ES), instal
 
 ## Où en est le projet (16/12/2026)
 
-- **Objectif : 5 000 mots minimum.** Actuellement **4 678** (dont 500 en Langue verte, complète : plus de mots vulgaires).
-- Lots commités : lot-090 à lot-119 et lot-124. **En cours chez Claude (si absents de contenu/riches/, à faire)** : 120 = A-B, 121 = C-D, 122 = E-G, 123 = H-M, 125 = S-Z, 126 = A-F, 127 = G-O, 128 = P-Z. Avec eux on passe 5 000. Avant de commencer un numéro, vérifier qu'il n'existe pas déjà dans contenu/riches/ ni dans brouillons/.
-- **Cache :** `glanes-v127` dans `sw.js` (monte de 1 par lot, automatiquement).
+- **Objectif : 5 000 mots minimum.** Actuellement **4 947** (dont 500 en Langue verte, complète : plus de mots vulgaires).
+- Lots commités : lot-090 à lot-127. **En cours chez Claude (si absents de contenu/riches/, à faire)** : 128 = P-Z, 129 = initiales rares (H, J, K, N, O, Q, U, V, W, Y, Z). Avec eux on passe 5 000. Avant de commencer un numéro, vérifier qu'il n'existe pas déjà dans contenu/riches/ ni dans brouillons/.
+- **Cache :** `glanes-v134` dans `sw.js` (monte de 1 par lot, automatiquement).
 - **Choix des mots (demande du propriétaire) :** moitié mots communs mais riches (*chipoter*, *sibyllin*), moitié mots rares mais utilisables (*atrabilaire*, *vergogne*). Pas de niche (jargon technique, archaïsmes morts). Consigne complète : **`tools/lots/brief_5k.md`**.
 - Rien n'est poussé depuis v83 : demander l'accord avant `git push`.
 
@@ -55,3 +55,5 @@ Demander l'accord du propriétaire, puis lancer `git push`. Après la publicatio
 - Doublons de forme (« blottir » contre « se blottir ») : `dedup.py` les attrape, pas `valider_lot.py`.
 - Verbe à contresens (« moucher une remarque » : on mouche quelqu'un).
 - Après `commit_lot.sh`, ajouter la ligne `Co-Authored-By` si ton outil en met une ; le script n'en ajoute pas.
+- Mots d'une même famille (« épatant » quand « épater » existe, « dérobé »/« dérober ») : `dedup.py` ne les voit pas, les retirer à la relecture.
+- Éviter les mots à connotation ethnique (« chinoiserie »).
