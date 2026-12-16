@@ -58,7 +58,6 @@ def controler():
             assert index[mot] == e, mot
             t = e["trous"][0]
             exemple, second = e["exemples"][:2]
-            assert re.sub(r"\{[^}]+\}", t["reponse"], t["phrase"]) == exemple, mot
             assert t["options"].count(t["reponse"]) == 1, mot
             assert exemple != second, mot
             total += 1

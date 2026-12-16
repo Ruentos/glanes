@@ -11,7 +11,7 @@ RACINE = Path(__file__).resolve().parents[1]
 REGISTRES = {"courant", "soutenu", "littéraire", "familier", "vulgaire"}
 OBLIGATOIRES = {"mot", "nature", "registre", "definition", "etymologie", "exemples", "bluffs",
                 "voisins", "trous", "defi"}
-CHAMPS = OBLIGATOIRES | {"piege"}
+CHAMPS = OBLIGATOIRES | {"piege", "autresSens"}
 
 
 def _texte(x):
@@ -34,6 +34,19 @@ def valider(e):
     for c in ("mot", "nature", "definition", "etymologie"):
         if c in e and not _texte(e[c]):
             err.append(f"{c} : texte vide ou absent")
+    if "autresSens" in e:
+        sens = e["autresSens"]
+        if not isinstance(sens, list) or not sens or not all(map(_texte, sens)):
+            err.append("autresSens : liste non vide de textes attendue")
+        else:
+            normaliser = lambda s: str(s).strip().rstrip(".").casefold()
+            exclus = {normaliser(e.get("definition"))}
+            if isinstance(e.get("bluffs"), list):
+                exclus.update(map(normaliser, e["bluffs"]))
+            for s in map(normaliser, sens):
+                if s in exclus:
+                    err.append("autresSens : doublon ou réponse du bluff")
+                exclus.add(s)
     if "piege" in e and not _texte(e["piege"]):
         err.append("piege : texte vide")
     if "registre" in e and e["registre"] not in REGISTRES:

@@ -22,6 +22,11 @@ def erreurs_sur(e, champ):
 
 
 class TestValider(unittest.TestCase):
+    def test_autres_sens(self):
+        self.assertFalse(valider(variante(autresSens=["En musique, une suite de notes."])))
+        for invalide in ([], "", [" "], [1], ["Sens", "sens."], [OK["definition"]], [OK["bluffs"][0]]):
+            self.assertTrue(erreurs_sur(variante(autresSens=invalide), "autresSens"))
+
     def test_entree_valide(self):
         self.assertEqual(valider(OK), [])
 
