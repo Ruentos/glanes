@@ -41,9 +41,9 @@ Les lots 132 à 254 sont relus et commités. La file docs/relecture-10k.tsv est 
 3. Chaque agent écrit `brouillons/sources-lotNN.txt` ; ajouter ces lignes à data/sources-20k.txt.
 4. Puis `python tools/build_riches.py`, `npm test` (fail 0), `python -m unittest discover tools/tests` (OK), retirer les lignes du lot de docs/relecture-20k.tsv, commit avec chemins explicites (jamais `commit -a`).
 
-**État :** lots 273, 277, 279 à 284 relus avec l'Académie et commités (les lots 274 à 276 et 278 sont de Claude, déjà soignés). Prochain : lot 285 et suivants, par vagues de 8. 8 480 fiches restent dans le tableau.
+**État :** lots 273, 277 et 279 à 292 relus avec l’Académie et commités (les lots 274 à 276 et 278 sont de Claude, déjà soignés). Prochain : lot 293, par vagues de 8 (une vague en cours : 293 à 300). 8 460 fiches restent dans le tableau. Le brief n’a plus de plafond d’exemples : un exemple par sens, aucun regroupement.
 
-**À reprendre plus tard :** mots écrits de mémoire (absents de l'Académie ou articles longs tronqués avant la correction de l'outil), notamment « former », « volée », « intérêt », « libération », « qualification », « logique », « représenter », « total » ; sens douteux marqués « rare » : collage (heure de colle), douche (personne bête), dual (nombre grammatical), planète (vannerie).
+**À reprendre plus tard :** fiches dont des sens marginaux n’ont pas d’exemple à cause de l’ancien plafond de 8 (carré, nœud, fixe, train, tourner, volant, coupe, couvert, volée, intérieur, raison) ; mots écrits de mémoire (absents de l'Académie ou articles longs tronqués avant la correction de l'outil), notamment « former », « volée », « intérêt », « libération », « qualification », « logique », « représenter », « total » ; sens douteux marqués « rare » : collage (heure de colle), douche (personne bête), dual (nombre grammatical), planète (vannerie).
 
 ## Sens multiples — consigne du propriétaire
 
