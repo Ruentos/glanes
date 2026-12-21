@@ -17,7 +17,7 @@ def article(mot):
         return None
     except urllib.error.HTTPError as e:
         loc = e.headers.get("Location") or ""
-    m = re.search(r"article/(A9\w+)", loc)
+    m = re.search(r"article/((?:A9|B0)\w+)", loc)
     return m.group(1) if m else None
 
 def texte(ref):
@@ -36,4 +36,4 @@ if __name__ == "__main__":
         if not ref:
             print(f"## {mot} : introuvable\n")
             continue
-        print(f"## {mot} — {BASE}article/{ref}\n{texte(ref)[:2500]}\n")
+        print(f"## {mot} — {BASE}article/{ref}\n{texte(ref)[:14000]}\n")
