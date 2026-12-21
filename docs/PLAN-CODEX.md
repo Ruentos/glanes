@@ -31,9 +31,19 @@ Avant de reprendre, vérifier `git status -sb`, les lots de `contenu/riches/`, l
 
 ## Reprise du 22 décembre 2026 (Claude, Sonnet 5.5)
 
-Les lots 132 à 254 sont relus et commités (ece3789, 20 000 fiches, cache glanes-v706). La file docs/relecture-10k.tsv est vide.
+Les lots 132 à 254 sont relus et commités. La file docs/relecture-10k.tsv est vide.
 
-**Palier suivant — relecture des lots 273 et suivants** (9 140 fiches préparées automatiquement, tableau docs/relecture-20k.tsv). Procédure : `brouillons/brief_relecture20.md` (local, non suivi), un agent Sonnet par lot, puis `python tools/build_riches.py`, `npm test`, tests Python, retrait des lignes traitées de docs/relecture-20k.tsv, commit avec chemins explicites. Vague en cours : lots 273, 277, 279, 280, 281, 282, 283, 284. Vérifier `git status` avant de reprendre : un lot modifié et non commité est soit fini soit interrompu.
+**Palier en cours — relecture des lots 273 et suivants** (fiches préparées automatiquement depuis Kaikki ; échantillon de 14 fiches : 13 avaient une définition fausse ou mal ordonnée, des voisins sans rapport et des bluffs absurdes, donc réécriture complète, pas un simple sondage). Tableau de suivi : docs/relecture-20k.tsv, une ligne retirée par fiche traitée.
+
+**Méthode (consigne du propriétaire : faire comme Codex, avec l'Académie, tous les sens, sens principal d'abord, aucun bridage) :**
+1. Brief des agents : `tools/lots/brief_relecture20.md` (remplacer NN par le numéro de lot ; section « PASSE ACADÉMIE »). Un agent Sonnet par lot, jusqu'à 8 en parallèle.
+2. Outil : `PYTHONIOENCODING=utf-8 python tools/lots/academie.py mot1 mot2 …` affiche l'article de l'Académie (9e éd., ou 10e `B0…` pour certaines lettres) avec tous les sens et l'étymologie. Introuvable : essayer l'infinitif, le masculin ou la forme apparentée.
+3. Chaque agent écrit `brouillons/sources-lotNN.txt` ; ajouter ces lignes à data/sources-20k.txt.
+4. Puis `python tools/build_riches.py`, `npm test` (fail 0), `python -m unittest discover tools/tests` (OK), retirer les lignes du lot de docs/relecture-20k.tsv, commit avec chemins explicites (jamais `commit -a`).
+
+**État :** lots 273, 277, 279 à 284 relus avec l'Académie et commités (les lots 274 à 276 et 278 sont de Claude, déjà soignés). Prochain : lot 285 et suivants, par vagues de 8. 8 480 fiches restent dans le tableau.
+
+**À reprendre plus tard :** mots écrits de mémoire (absents de l'Académie ou articles longs tronqués avant la correction de l'outil), notamment « former », « volée », « intérêt », « libération », « qualification », « logique », « représenter », « total » ; sens douteux marqués « rare » : collage (heure de colle), douche (personne bête), dual (nombre grammatical), planète (vannerie).
 
 ## Sens multiples — consigne du propriétaire
 
