@@ -10,7 +10,7 @@ FORMAT de chaque objet (aucun autre champ) :
 - mot ; nature (« adjectif », « nom masculin », « nom féminin », « verbe », « adverbe »…) ; registre : exactement « courant », « soutenu », « littéraire », « familier » ou « vulgaire »
 - definition : sens moderne, claire, une phrase
 - etymologie : courte et exacte (ne rien inventer ; si incertaine, écrire « origine incertaine »)
-- exemples : 2 à 8 phrases (un par sens)
+- exemples : au moins 2 phrases, sans plafond (un par sens)
 - bluffs : exactement 2 fausses définitions plausibles (jeu de bluff), distinctes entre elles et de la vraie
 - voisins : 2 à 4 objets {mot, nuance} ; jamais le mot lui-même ; souvent un contraire avec la nuance « Le contraire. »
 - trous : 1 objet {phrase, options, reponse, explication}. La phrase contient exactement UNE zone {…} contenant une paraphrase simple du sens. options : 3 ou 4 choix distincts dont la reponse (pièges : contraire, paronyme). RÈGLE CAPITALE : en remplaçant {…} par reponse, la phrase doit être parfaitement grammaticale (élision : pas de « d'{…} » devant une consonne ; accords ; si c'est un nom, mettre l'article DANS la réponse, ex. « une chimère », et toutes les options doivent s'insérer correctement).
