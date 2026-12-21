@@ -29,6 +29,12 @@ Avant de reprendre, vérifier `git status -sb`, les lots de `contenu/riches/`, l
 
 **Après chaque lot validé et avant toute limite de session**, actualiser ici le dernier lot, le prochain numéro, le total, le reste à produire et le cache. Si un lot reste inachevé, indiquer son chemin et les contrôles restants. Ne compter que les fiches intégrées.
 
+## Reprise du 22 décembre 2026 (Claude, Sonnet 5.5)
+
+Les lots 132 à 254 sont relus et commités (ece3789, 20 000 fiches, cache glanes-v706). La file docs/relecture-10k.tsv est vide.
+
+**Palier suivant — relecture des lots 273 et suivants** (9 140 fiches préparées automatiquement, tableau docs/relecture-20k.tsv). Procédure : `brouillons/brief_relecture20.md` (local, non suivi), un agent Sonnet par lot, puis `python tools/build_riches.py`, `npm test`, tests Python, retrait des lignes traitées de docs/relecture-20k.tsv, commit avec chemins explicites. Vague en cours : lots 273, 277, 279, 280, 281, 282, 283, 284. Vérifier `git status` avant de reprendre : un lot modifié et non commité est soit fini soit interrompu.
+
 ## Sens multiples — consigne du propriétaire
 
 Ne jamais éliminer une acception attestée au profit du seul sens courant. Conserver les nuances et les homonymes avec leurs origines. Pour chaque sens, indiquer le contexte et rédiger un exemple naturel. Vérifier les sens antérieurs avant de réécrire. Un sens réel ne doit jamais servir de fausse réponse.
