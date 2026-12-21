@@ -2,7 +2,7 @@
 
 Glanes est une PWA de vocabulaire français, sans framework (modules ES), installée hors connexion. Elle est en ligne sur https://ruentos.github.io/glanes/ ; le dépôt est `Ruentos/glanes`. La branche locale `master` suit `origin/main`.
 
-Le 17 décembre, pause avant le lot 190. Le rituel propose cinq mots distincts si disponibles, rappels compris, et un Mot juste en cas de découverte. Les sessions déjà créées sont conservées. Le bilan distingue score et maîtrise. Le mode libre affiche les 24 760 mots distincts accessibles au tirage actuel.
+Reprise du 17 décembre après la publication de la version glanes-v640. Le rituel propose cinq mots distincts si disponibles, rappels compris, et un Mot juste en cas de découverte. Les sessions déjà créées sont conservées. Le bilan distingue score et maîtrise. Le mode libre affiche les 24 760 mots distincts accessibles au tirage actuel.
 
 Langue verte propose désormais un Bluff indépendant de cinq mots et le dictionnaire. Positions équilibrées sur six cartes en rituel et en mode libre. Guigne et boudoir corrigés pour ne plus présenter un sens réel comme faux.
 
@@ -18,7 +18,10 @@ Langue verte propose désormais un Bluff indépendant de cinq mots et le diction
 
 **Objectif approuvé de 20 000 fiches au total, dont 500 de Langue verte.** Paliers successifs de 10 000, 15 000 et 20 000. Les trois paliers sont atteints localement. Les objectifs incluent les 500 fiches de Langue verte.
 
-**Priorité immédiate — reprendre au lot 190, mot « aura ».** 1 387 fiches prioritaires traitées sur 2 851, 1 464 restantes. Consulter docs/relecture-10k.tsv. Les lots déjà intégrés peuvent se trouver après le prochain lot à traiter.
+**Priorité immédiate — exemples du lot 273, mot « bronzer », deuxième exemple.** Les 2 851 fiches prioritaires sont traitées. Les 14 259 exemples marqués « contexte externe » dans [relecture-20k.tsv](relecture-20k.tsv) restent à contrôler sur 8 354 fiches.
+
+Pause demandée le 17 décembre 2026. Reprise automatique suspendue. Dernier lot validé — 254, cache glanes-v706. Les cinq fiches signalées du lot 273 ont été examinées, sans modification ni validation enregistrée. Repartir du deuxième exemple de « bronzer » (nom de maquillage et verbe à distinguer). Vérifier la file réelle avant de modifier les lots et éviter deux révisions simultanées. La file prioritaire est vide depuis le lot 254. Ne pas relancer les anciens scripts de révision. L’inventaire local brouillons/sens-glanes.json aide à repérer les sens secondaires. Contrôler chaque sens en contexte. Au second palier, vérifier séparément chaque exemple signalé dans docs/relecture-20k.tsv et actualiser les chiffres après chaque lot. Aucune publication automatique.
+
 
 **20 000 fiches intégrées localement.** Lots 255 à 505 terminés. Les deux paliers ont été atteints. Prochain travail — relecture éditoriale. Ne pas ajouter de lot 506 sans nouvel objectif.
 
@@ -32,11 +35,11 @@ Ne jamais éliminer une acception attestée au profit du seul sens courant. Cons
 
 Format des nouvelles révisions — définition numérotée « 1. … 2. … » et exemples dans le même ordre, sans plafond. Garder au moins deux exemples par fiche. Le champ defi.exemples conserve deux ou trois exemples. Le champ historique autresSens reste pris en charge. Le Bluff propose le premier sens, les résultats des deux jeux et l’Herbier affichent les autres sens avec leurs exemples disponibles.
 
-État de la couverture — 799 définitions numérotées et 130 fiches avec autresSens. Ces chiffres ne garantissent pas l’exhaustivité. Reprendre aussi les anciennes fiches pour illustrer chaque sens, en particulier les lots 146 à 153.
+État de la couverture — 2220 définitions numérotées et 130 fiches avec autresSens. Ces chiffres ne garantissent pas l’exhaustivité. Reprendre aussi les anciennes fiches pour illustrer chaque sens, en particulier les lots 146 à 153.
 
 ## Contrôle des lots automatisés
 
-Dernière passe du 16 décembre — 11 fiches reprises avec l’Académie, dont 6 remplacements. Voir data/sources-20k.txt. Les 92 tests JavaScript et 32 tests Python passent. Sur 9 140 fiches préparées automatiquement, 8 354 ont au moins un exemple externe dont le sens reste à contrôler, dont 5 905 avec deux exemples externes (14 259 exemples à contrôler). Ce suivi est distinct des 1 464 priorités du premier palier.
+Dernière passe du 16 décembre — 11 fiches reprises avec l’Académie, dont 6 remplacements. Voir data/sources-20k.txt. Les 93 tests JavaScript et 32 tests Python passent. Sur 9 140 fiches préparées automatiquement, 8 354 ont au moins un exemple externe dont le sens reste à contrôler, dont 5 905 avec deux exemples externes (14 259 exemples à contrôler). Ce second suivi compte uniquement les cellules « contexte externe » des deux colonnes d’exemples.
 
 20 000 fiches reconstruites depuis les lots. 15 corrections supplémentaires après sondage, dont un remplacement et quatre consultations ciblées de l’Académie (air, canette, retraiter, prothèse). Les références de cette passe figurent dans data/sources-20k.txt.
 
@@ -50,15 +53,82 @@ Les brouillons locaux sont dans `brouillons/reprise/` avec les journaux de tests
 
 - **Palier de 20 000 atteint, relecture en cours.** 20 000 mots riches, dont 19 500 en vocabulaire général et 500 en Langue verte.
 - Lot 266 remplacé par sa version complète. Le compteur de data/riches.json prime sur le nombre théorique de mots par lot.
-- **Cache** « glanes-v640 ».
+- **Cache** « glanes-v706 ».
 - **Choix des mots (demande du propriétaire) :** moitié mots communs mais riches (*chipoter*, *sibyllin*), moitié mots rares mais utilisables (*atrabilaire*, *vergogne*). Pas de niche (jargon technique, archaïsmes morts). Consigne complète : **`tools/lots/brief_5k.md`**.
 - Rien n'est poussé depuis v83 : demander l'accord avant `git push`.
 
 ## Vérification de l’affichage
 
-Le contrôle sur les 20 000 entrées reconnaît 2 892 sens complémentaires. Aucun doublon textuel exact entre un sens complémentaire et un choix du Bluff dans la même fiche. Les tests de rendu simulé couvrent « moucheron » et les 23 emplois de « prendre », jusqu’au dernier exemple. Ce contrôle ne garantit ni l’exhaustivité des acceptions ni l’absence de faux choix synonymes.
+Depuis le lot 203, la lecture des sens numérotés ne confond plus le numéro atomique 78 en fin de phrase avec une nouvelle définition de « platine ». Test de régression dans tests/sens.test.js.
+
+Le contrôle sur les 20 000 entrées reconnaît 9 965 sens complémentaires. Aucun doublon textuel exact entre un sens complémentaire et un choix du Bluff dans la même fiche. Les tests de rendu simulé couvrent « moucheron » et les 23 emplois de « prendre », jusqu’au dernier exemple. Ce contrôle ne garantit ni l’exhaustivité des acceptions ni l’absence de faux choix synonymes.
 
 ## Suivi des lots 132 à 254
+- Lot 254 — 6 fiches révisées avec exemples par sens. 6 articles de l’Académie consultés.
+- Lot 253 — 27 fiches révisées avec exemples par sens. 7 articles de l’Académie consultés.
+- Lot 252 — 23 fiches révisées avec exemples par sens. 5 articles de l’Académie consultés.
+- Lot 251 — 20 fiches révisées avec exemples par sens. Défi « pack » ajusté au singulier. 5 articles de l’Académie consultés.
+- Lot 250 — 21 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
+- Lot 249 — 21 fiches révisées avec exemples par sens. 5 articles de l’Académie consultés.
+- Lot 248 — 26 fiches révisées avec exemples par sens. 5 articles de l’Académie consultés.
+- Lot 247 — 26 fiches révisées avec exemples par sens. 4 articles de l’Académie consultés.
+- Lot 246 — 29 fiches révisées avec exemples par sens. 4 articles de l’Académie consultés.
+- Lot 245 — 27 fiches révisées avec exemples par sens. 4 articles de l’Académie consultés.
+- Lot 244 — 22 fiches révisées avec exemples par sens. 7 articles de l’Académie consultés.
+- Lot 243 — 23 fiches révisées avec exemples par sens. 5 articles de l’Académie consultés.
+- Lot 242 — 19 fiches révisées avec exemples par sens. 6 articles de l’Académie consultés.
+- Lot 241 — 30 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
+- Lot 240 — 24 fiches révisées avec exemples par sens. 6 articles de l’Académie consultés.
+- Lot 239 — 25 fiches révisées avec exemples par sens. 7 articles de l’Académie consultés.
+- Lot 238 — 24 fiches révisées avec exemples par sens. 10 articles de l’Académie consultés, dont un pour le défi « clin » du lot 237.
+- Lot 237 — 24 fiches révisées avec exemples par sens. 6 articles de l’Académie consultés.
+- Lot 236 — 20 fiches révisées avec exemples par sens. 10 articles de l’Académie consultés.
+- Lot 235 — 19 fiches révisées avec exemples par sens. 10 articles de l’Académie consultés. Défis de luth et stuc ajustés et six liens vers la 9e édition réparés.
+- Lot 234 — 23 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
+- Lot 233 — 25 fiches révisées avec exemples par sens. 7 articles de l’Académie consultés.
+- Lot 232 — Défi « venir » contrôlé après reformulation. 30 fiches révisées avec exemples par sens. 9 articles de l’Académie consultés.
+- Lot 231 — 24 fiches révisées avec exemples par sens. 6 articles de l’Académie consultés.
+- Lot 230 — 25 fiches révisées avec exemples par sens. 7 articles de l’Académie consultés.
+- Lot 229 — 21 fiches révisées avec exemples par sens. 7 articles de l’Académie consultés.
+- Lot 228 — 21 fiches révisées avec exemples par sens. 6 articles de l’Académie consultés.
+- Lot 227 — 24 fiches révisées avec exemples par sens. 7 articles de l’Académie consultés.
+- Lot 226 — 21 fiches révisées avec exemples par sens. 7 articles de l’Académie consultés.
+- Lot 225 — 24 fiches révisées avec exemples par sens. 7 articles de l’Académie consultés.
+- Lot 224 — 25 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
+- Lot 223 — 22 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
+- Lot 222 — 18 fiches révisées avec exemples par sens. 7 articles de l’Académie consultés.
+- Lot 221 — 18 fiches révisées avec exemples par sens. 6 articles de l’Académie consultés.
+- Lot 220 — 22 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
+- Lot 219 — Défi « inné » adapté au contrôle des mots courts. 27 fiches révisées avec exemples par sens. 9 articles de l’Académie consultés.
+- Lot 218 — 18 fiches révisées avec exemples par sens. 10 articles de l’Académie consultés.
+- Lot 217 — 27 fiches révisées avec exemples par sens. 9 articles de l’Académie consultés.
+- Lot 216 — 25 fiches révisées avec exemples par sens. 7 articles de l’Académie consultés.
+- Lot 215 — 20 fiches révisées avec exemples par sens. 7 articles de l’Académie consultés.
+- Lot 214 — 27 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
+- Lot 213 — 16 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
+- Lot 212 — 25 fiches révisées avec exemples par sens. 6 articles de l’Académie consultés.
+- Lot 211 — 19 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
+- Lot 210 — 19 fiches révisées avec exemples par sens. 7 articles de l’Académie consultés.
+- Lot 209 — 26 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
+- Lot 208 — 16 fiches révisées avec exemples par sens. 9 articles de l’Académie consultés.
+- Lot 207 — 26 fiches révisées avec exemples par sens. 10 articles de l’Académie consultés.
+- Lot 206 — 26 fiches révisées avec exemples par sens. 11 articles de l’Académie consultés.
+- Lot 205 — 18 fiches révisées avec exemples par sens. 10 articles de l’Académie consultés.
+- Lot 204 — 18 fiches révisées avec exemples par sens. 7 articles de l’Académie consultés.
+- Lot 203 — 18 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
+- Lot 202 — 21 fiches révisées avec exemples par sens. 10 articles de l’Académie consultés.
+- Lot 201 — 28 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
+- Lot 200 — 23 fiches révisées avec exemples par sens. 9 articles de l’Académie consultés.
+- Lot 199 — 23 fiches révisées avec exemples par sens. 9 articles de l’Académie consultés.
+- Lot 198 — 21 fiches révisées avec exemples par sens. 7 articles de l’Académie consultés.
+- Lot 197 — 21 fiches révisées avec exemples par sens. 9 articles de l’Académie consultés.
+- Lot 196 — 19 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
+- Lot 195 — 26 fiches révisées avec exemples par sens. 11 articles de l’Académie consultés.
+- Lot 194 — 20 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
+- Lot 193 — 13 fiches révisées avec exemples par sens. 7 articles de l’Académie consultés.
+- Lot 192 — 25 fiches révisées avec exemples par sens. 9 articles de l’Académie consultés.
+- Lot 191 — 29 fiches révisées avec exemples par sens. 9 articles de l’Académie consultés.
+- Lot 190 — 25 fiches révisées avec exemples par sens. 8 articles de l’Académie consultés.
 - Lot 189 — 26 fiches révisées avec exemples par sens. 10 articles de l’Académie consultés.
 - Lot 188 — 24 fiches révisées avec exemples par sens. 11 articles de l’Académie consultés.
 - Lot 187 — 21 fiches révisées avec exemples par sens. 9 articles de l’Académie consultés.
@@ -102,7 +172,7 @@ Le contrôle sur les 20 000 entrées reconnaît 2 892 sens complémentaires. Auc
 
 122 lots de 40 et un lot de 14 ont ajouté 4 894 fiches. Les fichiers de référence sont dans `contenu/riches/`. Brouillons et journaux des tests par lot dans `brouillons/phase10/` en local. Ne pas relancer l’intégration des lots terminés.
 
-Le fichier [relecture-10k.tsv](relecture-10k.tsv) contient les 1 464 fiches restant à contrôler sur 2 851. Reprendre au mot **aura**, lot 190. Voir les références par mot dans [sources-10k.txt](../data/sources-10k.txt).
+Le fichier [relecture-10k.tsv](relecture-10k.tsv) ne contient plus que son en-tête. Les 2 851 fiches prioritaires ont été traitées jusqu’au lot 254 inclus. Voir les références par mot dans [sources-10k.txt](../data/sources-10k.txt).
 
 Les exercices qui reprennent la définition entière affichent un blanc et un indice séparé. Le contrôle final reconstruit les 4 894 phrases à partir des bonnes réponses. Les 500 fiches de Langue verte restent inchangées.
 
@@ -110,7 +180,7 @@ Les fiches sont adaptées automatiquement du Wiktionnaire via Kaikki. Les contr�
 
 ## Prochaine séance
 
-Reprendre au lot 190 dans [le suivi prioritaire](relecture-10k.tsv). Le [tableau des 10 000 ajouts](candidats-20k.tsv) correspond aux lots intégrés de 255 à 505. En cas de remplacement, synchroniser le tableau, les sources et les exercices puis reconstruire data/riches.json.
+Reprendre au lot 273 dans [le suivi des exemples](relecture-20k.tsv), deuxième exemple de **bronzer**. Ne compter que les exemples réellement relus et conserver les lignes du tableau pour le suivi. Le [tableau des 10 000 ajouts](candidats-20k.tsv) correspond aux lots intégrés de 255 à 505. En cas de remplacement, synchroniser le tableau, les sources et les exercices puis reconstruire data/riches.json.
 
 Pour la relecture, consulter les articles individuellement selon les difficultés. Les [conditions du site de l’Académie](https://www.dictionnaire-academie.fr/CGU) excluent l’extraction automatisée. Les consultations directes sont référencées dans data/sources-10k.txt. Les autres corrections reposent sur une réécriture en français courant. Le nom technique « déclenche » a été remplacé par le verbe « déclencher » dans le lot 133, encore inédit.
 

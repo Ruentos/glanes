@@ -38,9 +38,12 @@ function presenter(mot, vraie, leurres, rng) {
 // Certains lots numérotent les acceptions, d’autres ont un champ autresSens.
 export function sensDuMot(riche) {
   const texte = riche.definition;
-  const numeros = [...texte.matchAll(/(?:^|\s)(\d+)\.\s+/gu)];
-  const numerote = numeros.length > 1 && numeros[0].index === 0 &&
-    numeros.every((m, i) => Number(m[1]) === i + 1);
+  const numeros = [];
+  // Un nombre en fin de phrase (par exemple le numéro atomique 78) peut précéder le sens suivant.
+  for (const m of texte.matchAll(/(?:^|\s)(\d+)\.(?=\s)/gu)) {
+    if (Number(m[1]) === numeros.length + 1) numeros.push(m);
+  }
+  const numerote = numeros.length > 1 && numeros[0].index === 0;
   const sens = numerote ? numeros.map((m, i) => {
     const s = texte.slice(m.index + m[0].length, numeros[i + 1]?.index).trim().replace(/\s*;$/, "");
     return /[.!?…]$/.test(s) ? s : s + ".";

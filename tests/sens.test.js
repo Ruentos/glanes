@@ -19,6 +19,16 @@ test("Tous les sens numérotés restent associés à leur exemple sans dévoiler
   assert.equal(sensDuMot({ definition: "1. Un. 2. Deux." }).autres[0].definition, "Deux.");
 });
 
+test("Un nombre terminant une définition ne masque pas les sens suivants", () => {
+  const fiche = { definition: "1. Support. 2. Élément de numéro atomique 78. 3. Métal.", exemples: ["A", "B", "C"] };
+  const sens = sensDuMot(fiche);
+  assert.equal(sens.principal, "Support.");
+  assert.deepEqual(sens.autres, [
+    { definition: "Élément de numéro atomique 78.", exemple: "B" },
+    { definition: "Métal.", exemple: "C" },
+  ]);
+});
+
 const mot = "moucheron";
 const riche = JSON.parse(readFileSync(new URL("../contenu/riches/lot-152.json", import.meta.url))).find(e => e.mot === mot);
 const jour = "2026-12-16";
