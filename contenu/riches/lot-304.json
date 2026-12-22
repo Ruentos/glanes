@@ -3,43 +3,47 @@
     "mot": "alpage",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Période estivale passée par un troupeau à pâturer en altitude.",
-    "etymologie": "Dérivé d’alper, régionalisme signifiant « mener le bétail dans les hauts pâturages », avec le suffixe -age.",
+    "definition": "1. Pâturage de haute montagne, que l’on appelle aussi alpe ; 2. Séjour que les troupeaux y font en été, ou saison durant laquelle ils y paissent (la saison de l’alpage).",
+    "etymologie": "xviie siècle, arpaige. Dérivé d’alper, mot des Alpes de Suisse romande signifiant « conduire le bétail dans les pâturages d’altitude », avec le suffixe -age.",
     "exemples": [
-      "En octobre, après l’alpage, les génisses redescendent dans la vallée.",
-      "Est-ce que tu aimes le fromage d’alpage ?"
+      "Les vaches broutent l’herbe grasse de l’alpage jusqu’à plus de deux mille mètres.",
+      "Les bergers redescendent avant la fin de l’alpage, dès que les premières neiges menacent."
     ],
     "bluffs": [
-      "Action qui consiste à faire un trou à l’aide d’une carotteuse afin de faire passer des gaines ou autres.",
-      "Aéronef qui se maintient en altitude grâce à de l’air chaud ou d’autres gaz plus légers que l’air."
+      "Alliage léger d’aluminium employé dans la fabrication des skis.",
+      "Chemin muletier taillé dans la roche pour relier deux vallées."
     ],
     "voisins": [
       {
-        "mot": "aiguillage",
-        "nuance": "Action de faire passer un convoi sur une autre voie."
+        "mot": "estive",
+        "nuance": "Pâturage de montagne où l’on mène les troupeaux l’été, surtout dans les Pyrénées."
       },
       {
-        "mot": "artiste",
-        "nuance": "Personne qui crée de l’art, comme profession ou comme passe-temps."
+        "mot": "transhumance",
+        "nuance": "Déplacement saisonnier des troupeaux vers la montagne, puis de retour vers la plaine."
+      },
+      {
+        "mot": "alpe",
+        "nuance": "Autre nom du pâturage d’altitude lui-même."
       }
     ],
     "trous": [
       {
-        "phrase": "En octobre, après {période estivale passée par un troupeau à pâturer en altitude}, les génisses redescendent dans la vallée.",
+        "phrase": "Les bergers redescendent avant la fin de {séjour estival des troupeaux dans les pâturages de haute montagne}, dès que les premières neiges menacent.",
         "options": [
-          "l’aiguillage",
           "l’alpage",
-          "l’artiste"
+          "la transhumance",
+          "l’avalanche"
         ],
         "reponse": "l’alpage",
-        "explication": "Période estivale passée par un troupeau à pâturer en altitude."
+        "explication": "L’alpage est le séjour des troupeaux en été dans les pâturages d’altitude."
       }
     ],
     "defi": {
       "consigne": "Emploie « alpage » dans un titre de presse.",
       "exemples": [
-        "Est-ce que tu aimes le fromage d’alpage ?",
-        "En octobre, après l’alpage, les génisses redescendent dans la vallée."
+        "Les vaches broutent l’herbe grasse de l’alpage jusqu’à plus de deux mille mètres.",
+        "Les bergers redescendent avant la fin de l’alpage, dès que les premières neiges menacent."
       ]
     }
   },
@@ -47,43 +51,51 @@
     "mot": "amiable",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Qui agit ou qui se fait par les voies de la douceur et de la conciliation.",
-    "etymologie": "Du latin amicabilis (amical).",
+    "definition": "1. Qui se fait ou se règle par la conciliation, sans procès (accord, partage, transaction amiable) ; 2. Constat amiable : formulaire rempli d’un commun accord par les conducteurs après un accident ; 3. Amiable compositeur : arbitre à qui les parties ont donné le droit de trancher en équité ; 4. À l’amiable (locution adverbiale) : de gré à gré, par entente mutuelle ; 5. Vieilli : aimable, agréable.",
+    "etymologie": "xie siècle, au sens d’« agréable, aimable ». Du bas latin amicabilis, dérivé du latin classique amicus (« ami »).",
     "exemples": [
-      "Vente, partage, transaction amiable.",
-      "Je suis heureux que cette affaire se soit réglée à l’amiable."
+      "Les deux voisins ont réglé leur litige par un accord amiable.",
+      "Après l’accrochage, les conducteurs ont rempli un constat amiable sur le bord de la route.",
+      "Les parties ont désigné un amiable compositeur, qui jugera en équité plutôt qu’en droit strict.",
+      "Ils se sont séparés à l’amiable, sans avocat ni tribunal.",
+      "Dans les romans anciens, on vantait un visage amiable pour dire un visage avenant."
     ],
     "bluffs": [
-      "Qui émane d’un concile.",
-      "Se dit d’un lieu, d’un endroit où l’on ne peut demeurer commodément."
+      "Qui fait l’objet d’un jugement rendu publiquement par un tribunal.",
+      "Qui peut être payé en plusieurs fois sans frais supplémentaires."
     ],
     "voisins": [
       {
-        "mot": "amyotrophique",
-        "nuance": "Caractérisé par une dégénérescence des muscles."
+        "mot": "consensuel",
+        "nuance": "Qui repose sur l’accord des parties, sans contrainte."
       },
       {
-        "mot": "arctique",
-        "nuance": "Relatif aux régions polaires du nord."
+        "mot": "contentieux",
+        "nuance": "Contraire d’amiable : qui fait l’objet d’un litige porté en justice."
+      },
+      {
+        "mot": "amical",
+        "nuance": "Qui relève de l’amitié, sans idée de règlement juridique."
       }
     ],
     "trous": [
       {
-        "phrase": "Vente, partage, transaction {qui agit ou qui se fait par les voies de la douceur et de la conciliation}.",
+        "phrase": "Les deux voisins ont réglé leur litige par un accord {obtenu par la conciliation, sans procès}.",
         "options": [
-          "amyotrophique",
           "amiable",
-          "arctique"
+          "fiscal",
+          "unilatéral"
         ],
         "reponse": "amiable",
-        "explication": "Qui agit ou qui se fait par les voies de la douceur et de la conciliation."
+        "explication": "Amiable se dit d’un accord obtenu par conciliation, sans passer par un procès."
       }
     ],
     "defi": {
-      "consigne": "Glisse « amiable » dans une lettre à un ami.",
+      "consigne": "Raconte un règlement de conflit en employant « amiable ».",
       "exemples": [
-        "Je suis heureux que cette affaire se soit réglée à l’amiable.",
-        "Vente, partage, transaction amiable."
+        "Les deux voisins ont réglé leur litige par un accord amiable.",
+        "Après l’accrochage, les conducteurs ont rempli un constat amiable sur le bord de la route.",
+        "Les parties ont désigné un amiable compositeur, qui jugera en équité plutôt qu’en droit strict."
       ]
     }
   },
@@ -91,43 +103,49 @@
     "mot": "blanchisseur",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Personne qui blanchit du linge, des toiles, de la cire.",
-    "etymologie": "Dérivé de blanchir, avec le suffixe -eur.",
+    "definition": "1. Personne dont le métier est de laver le linge d’autrui, et éventuellement de le repasser (au féminin, blanchisseuse) ; 2. Personne qui effectue des opérations de blanchiment, par exemple de la cire ou des étoffes ; 3. Par extension, personne qui blanchit de l’argent sale, c’est-à-dire lui donne l’apparence d’une provenance légale.",
+    "etymologie": "xiiie siècle, blanquisseur ; xvie siècle, blanchisseur. Dérivé de blanchir.",
     "exemples": [
-      "Blanchisseur au mois, à l’année, à la pièce.",
-      "C’était le blanchisseur !"
+      "Pour mes chemises, je passe chez le blanchisseur, qui les repasse mieux que moi.",
+      "Autrefois, le blanchisseur de cire exposait de longues bandes au soleil pour les décolorer.",
+      "La police a démantelé un réseau de blanchisseurs qui recyclaient l’argent de la drogue."
     ],
     "bluffs": [
-      "Arbre à feuilles persistantes, à fleurs blanches et très odorantes, qui porte les oranges.",
-      "Étoffe de soie très mince et tissée comme de la toile."
+      "Ouvrier chargé de peindre les murs en blanc avant la pose d’un revêtement.",
+      "Personne qui prépare les blancs d’œuf et le sucre glace en pâtisserie."
     ],
     "voisins": [
       {
-        "mot": "tisserand",
-        "nuance": "Ouvrier ou artisan qui tisse de la toile."
+        "mot": "teinturier",
+        "nuance": "Professionnel qui nettoie et teint les vêtements, en particulier ceux qui ne se lavent pas à l’eau."
       },
       {
-        "mot": "transatlantique",
-        "nuance": "Fauteuil pliant à siège en toile, qu’on trouvait sur les ponts des paquebots transatlantiques."
+        "mot": "lavandière",
+        "nuance": "Femme qui lavait le linge à la main, souvent au lavoir ou à la rivière."
+      },
+      {
+        "mot": "receleur",
+        "nuance": "Personne qui détient des biens volés, sans les transformer comme le fait le blanchisseur d’argent."
       }
     ],
     "trous": [
       {
-        "phrase": "{personne qui blanchit du linge, des toiles, de la cire} au mois, à l’année, à la pièce.",
+        "phrase": "Pour mes chemises, je passe chez {personne qui lave et repasse le linge des clients}, qui les repasse mieux que moi.",
         "options": [
-          "Tisserand",
-          "Blanchisseur",
-          "Transatlantique"
+          "le blanchisseur",
+          "le cordonnier",
+          "le fleuriste"
         ],
-        "reponse": "Blanchisseur",
-        "explication": "Personne qui blanchit du linge, des toiles, de la cire."
+        "reponse": "le blanchisseur",
+        "explication": "Le blanchisseur est le professionnel qui lave et repasse le linge."
       }
     ],
     "defi": {
-      "consigne": "Glisse « blanchisseur » dans une lettre à un ami.",
+      "consigne": "Emploie « blanchisseur » dans une phrase sur un quartier.",
       "exemples": [
-        "C’était le blanchisseur !",
-        "Blanchisseur au mois, à l’année, à la pièce."
+        "Pour mes chemises, je passe chez le blanchisseur, qui les repasse mieux que moi.",
+        "Autrefois, le blanchisseur de cire exposait de longues bandes au soleil pour les décolorer.",
+        "La police a démantelé un réseau de blanchisseurs qui recyclaient l’argent de la drogue."
       ]
     }
   },
@@ -135,43 +153,61 @@
     "mot": "chanter",
     "nature": "verbe",
     "registre": "courant",
-    "definition": "Moduler sa voix sur plusieurs tons, suivre un morceau de musique vocale.",
-    "etymologie": "Du moyen français, de l’ancien français chanter, canter, du latin cantāre (« chanter »).",
+    "definition": "1. Produire avec la voix des sons variés et musicaux ; 2. Exécuter une pièce de musique vocale (chanter un air, une chanson) ; 3. Célébrer, glorifier, raconter en vers ou en paroles (chanter la gloire d’un héros) ; 4. En parlant d’un animal, pousser son cri (le coq, l’oiseau, la cigale chantent) ; 5. En parlant d’un instrument, exécuter la partie mélodique, par opposition à l’accompagnement ; 6. Par analogie, en parlant d’une chose, produire un son mélodieux (l’eau qui chante dans la bouilloire), ou, au figuré, avoir de l’éclat (des couleurs qui chantent) ; 7. Au théâtre, réciter d’une manière qui n’est pas naturelle et qui approche du chant ; 8. Faire chanter quelqu’un : exercer sur lui un chantage ; 9. Familier : plaire, convenir (si ça te chante) ; 10. Familier et ironique : dire, raconter (que me chantes-tu là ?) ; 11. Argot : avouer, dénoncer ses complices sous la pression.",
+    "etymologie": "xe siècle. Du latin classique cantare, « chanter ».",
     "exemples": [
-      "Aimez-vous écouter la musique ou chanter des chansons ?",
-      "Je n’ai jamais entendu Roy chanter une chanson en public."
+      "Elle chante juste, même sans accompagnement.",
+      "Les enfants ont chanté une vieille comptine en chœur.",
+      "Dans l’Iliade, Homère chante la colère d’Achille.",
+      "Dès l’aube, le coq chante dans la cour de la ferme.",
+      "Dans ce morceau, seul le violoncelle chante pendant que les autres instruments l’accompagnent.",
+      "Dans la cuisine, la bouilloire chante : l’eau va bientôt bouillir.",
+      "Ce vieux comédien chante ses alexandrins plus qu’il ne les dit.",
+      "Il menace de publier ses lettres pour la faire chanter.",
+      "On sort ce soir si ça te chante ; moi, je suis partant.",
+      "Qu’est-ce que tu me chantes là ? Je n’ai jamais dit ça !",
+      "Pris en flagrant délit, le receleur a chanté dès le premier interrogatoire."
     ],
     "bluffs": [
-      "Suivre de très près.",
-      "Suivre la loi de gravitation."
+      "Prononcer un discours à voix haute devant une assemblée pour la convaincre.",
+      "Faire résonner un instrument à cordes en le frottant avec un archet."
     ],
     "voisins": [
       {
-        "mot": "serpenter",
-        "nuance": "Suivre une direction sinueuse."
+        "mot": "fredonner",
+        "nuance": "Chanter à mi-voix, souvent sans prononcer les paroles."
       },
       {
-        "mot": "coordonner",
-        "nuance": "Unir plusieurs éléments d’une phrase par des conjonctions de coordination."
+        "mot": "entonner",
+        "nuance": "Commencer à chanter, donner le ton d’un chant."
+      },
+      {
+        "mot": "psalmodier",
+        "nuance": "Réciter sur un ton monotone, comme on chante un psaume."
+      },
+      {
+        "mot": "dénoncer",
+        "nuance": "Livrer quelqu’un aux autorités, comme le fait celui qui chante en argot."
       }
     ],
     "trous": [
       {
-        "phrase": "Aimez-vous écouter la musique ou {moduler sa voix sur plusieurs tons, suivre un morceau de musique vocale} des chansons ?",
+        "phrase": "Elle {produit avec la voix des sons musicaux} juste, même sans accompagnement.",
         "options": [
-          "serpenter",
-          "coordonner",
-          "chanter"
+          "chante",
+          "tolère",
+          "réclame"
         ],
-        "reponse": "chanter",
-        "explication": "Moduler sa voix sur plusieurs tons, suivre un morceau de musique vocale."
+        "reponse": "chante",
+        "explication": "Chanter, c’est produire avec la voix des sons musicaux."
       }
     ],
     "defi": {
-      "consigne": "Raconte une surprise en employant « chanter ».",
+      "consigne": "Emploie « chanter » dans deux sens différents.",
       "exemples": [
-        "Je n’ai jamais entendu Roy chanter une chanson en public.",
-        "Aimez-vous écouter la musique ou chanter des chansons ?"
+        "Elle chante juste, même sans accompagnement.",
+        "Dès l’aube, le coq chante dans la cour de la ferme.",
+        "On sort ce soir si ça te chante ; moi, je suis partant."
       ]
     }
   },
@@ -179,43 +215,47 @@
     "mot": "circoncire",
     "nature": "verbe",
     "registre": "courant",
-    "definition": "Couper le prépuce, pratiquer la circoncision.",
-    "etymologie": "Du latin circumcidere.",
+    "definition": "Soumettre à la circoncision, c’est-à-dire pratiquer l’ablation du prépuce, par rite religieux ou pour raison médicale. Le participe passé est circoncis.",
+    "etymologie": "xiie siècle. Emprunté du latin circumcidere, « couper autour ».",
     "exemples": [
-      "Je n’ai pas l’intention de faire circoncire mes enfants.",
-      "Mon mari et moi avons décidé de ne pas circoncire notre fils."
+      "Dans la tradition juive, on circoncit le garçon le huitième jour après sa naissance.",
+      "Le chirurgien a circoncis l’enfant pour traiter un phimosis."
     ],
     "bluffs": [
-      "Pratiquer le covoiturage, c’est-à-dire le partage de voiture pour s’entraider ou faire des économies.",
-      "Pratiquer le catch."
+      "Entourer un terrain d’une clôture afin d’en délimiter les frontières.",
+      "Pratiquer une incision dans le cuir chevelu pour examiner l’os du crâne."
     ],
     "voisins": [
       {
-        "mot": "recoudre",
-        "nuance": "Pratiquer une suture."
+        "mot": "exciser",
+        "nuance": "Retirer chirurgicalement une partie d’un organe ou d’un tissu, sans valeur de rite particulière."
       },
       {
-        "mot": "construire",
-        "nuance": "Disposer en suivant les règles et l’usage de la syntaxe."
+        "mot": "circonscrire",
+        "nuance": "Tracer une limite autour de quelque chose ; mot proche par la forme, mais sans rapport avec la chirurgie."
+      },
+      {
+        "mot": "baptiser",
+        "nuance": "Conférer le sacrement qui fait entrer dans la communauté chrétienne."
       }
     ],
     "trous": [
       {
-        "phrase": "Je n’ai pas l’intention de faire {couper le prépuce, pratiquer la circoncision} mes enfants.",
+        "phrase": "Dans la tradition juive, on {soumet à la circoncision} le garçon le huitième jour après sa naissance.",
         "options": [
-          "recoudre",
-          "construire",
-          "circoncire"
+          "circoncit",
+          "baptise",
+          "excise"
         ],
-        "reponse": "circoncire",
-        "explication": "Couper le prépuce, pratiquer la circoncision."
+        "reponse": "circoncit",
+        "explication": "Circoncire, c’est soumettre à la circoncision."
       }
     ],
     "defi": {
-      "consigne": "Glisse « circoncire » dans une lettre à un ami.",
+      "consigne": "Emploie « circoncire » dans un récit documentaire.",
       "exemples": [
-        "Mon mari et moi avons décidé de ne pas circoncire notre fils.",
-        "Je n’ai pas l’intention de faire circoncire mes enfants."
+        "Dans la tradition juive, on circoncit le garçon le huitième jour après sa naissance.",
+        "Le chirurgien a circoncis l’enfant pour traiter un phimosis."
       ]
     }
   },
@@ -223,43 +263,50 @@
     "mot": "détester",
     "nature": "verbe",
     "registre": "courant",
-    "definition": "Ne pas supporter, ne pas aimer, ne pas apprécier.",
-    "etymologie": "Du latin detestari.",
+    "definition": "1. Avoir en aversion, haïr (détester les flatteurs, détester l’hiver) ; 2. Par affaiblissement, familier : ne pouvoir endurer, supporter avec peine (je déteste attendre) ; 3. Soutenu et vieilli : maudire, réprouver avec horreur (détester ses fautes, ses péchés) ; 4. Par litote et ironie, ne pas détester quelque chose : l’apprécier beaucoup.",
+    "etymologie": "xve siècle, au sens 3. Emprunté du latin detestari, « écarter avec des imprécations en prenant les dieux à témoin, maudire », d’où « exécrer ».",
     "exemples": [
-      "Les rumeurs font détester les innocents et aimer les hypocrites.",
-      "L’acculturation consiste à détester sa propre culture."
+      "Ces deux frères se détestent depuis l’enfance.",
+      "Je déteste attendre sous la pluie.",
+      "Le condamné disait détester ses crimes et en demander pardon.",
+      "Il ne déteste pas les compliments, cela se voit."
     ],
     "bluffs": [
-      "Vérifier par des expériences, apprendre par expérience.",
-      "Découvrir un animal qu’on chasse en suivant ses traces."
+      "Faire connaître publiquement les défauts de quelqu’un pour le ridiculiser.",
+      "Refuser par principe de prendre part à une activité collective."
     ],
     "voisins": [
       {
-        "mot": "formater",
-        "nuance": "Structurer des données ou un support de données selon un format standard."
+        "mot": "haïr",
+        "nuance": "Éprouver une hostilité profonde et durable, plus forte que détester."
       },
       {
-        "mot": "déboiter",
-        "nuance": "Os qui se sépare de son articulation."
+        "mot": "exécrer",
+        "nuance": "Avoir en horreur, en termes très vifs."
+      },
+      {
+        "mot": "adorer",
+        "nuance": "Contraire de détester : aimer passionnément."
       }
     ],
     "trous": [
       {
-        "phrase": "Les rumeurs font {ne pas supporter, ne pas aimer, ne pas apprécier} les innocents et aimer les hypocrites.",
+        "phrase": "Elle {a en aversion} le bruit des tondeuses le dimanche matin.",
         "options": [
-          "formater",
-          "déboiter",
-          "détester"
+          "déteste",
+          "tolère",
+          "réclame"
         ],
-        "reponse": "détester",
-        "explication": "Ne pas supporter, ne pas aimer, ne pas apprécier."
+        "reponse": "déteste",
+        "explication": "Détester, c’est avoir en aversion."
       }
     ],
     "defi": {
-      "consigne": "Glisse « détester » dans une lettre à un ami.",
+      "consigne": "Emploie « détester » dans une phrase sur un goût personnel.",
       "exemples": [
-        "L’acculturation consiste à détester sa propre culture.",
-        "Les rumeurs font détester les innocents et aimer les hypocrites."
+        "Ces deux frères se détestent depuis l’enfance.",
+        "Je déteste attendre sous la pluie.",
+        "Le condamné disait détester ses crimes et en demander pardon."
       ]
     }
   },
@@ -267,43 +314,47 @@
     "mot": "diplômé",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Qui a obtenu un diplôme.",
-    "etymologie": "De diplômer ou de diplôme.",
+    "definition": "1. Qui est titulaire d’un diplôme (elle est diplômée d’une école d’ingénieurs) ; 2. Nom : personne qui a obtenu un diplôme à la fin d’un cycle d’études (les jeunes diplômés).",
+    "etymologie": "Participe passé de diplômer, dérivé de diplôme, emprunté du latin diploma, lui-même venu du grec diplôma (« feuille pliée en deux »).",
     "exemples": [
-      "Après que j’ai été diplômé de l’école, j’ai obtenu un poste dans l’entreprise de mon père.",
-      "Pourriez-vous me répéter de quelle école vous êtes diplômé ?"
+      "Elle est diplômée d’une école d’ingénieurs.",
+      "Les jeunes diplômés peinent parfois à décrocher leur premier emploi."
     ],
     "bluffs": [
-      "Obtenu par des moyens douteux.",
-      "Fondu et cuit jusqu’à obtenir une couleur rousse en cuisine."
+      "Qui a échoué à un examen et doit repasser l’épreuve.",
+      "Qui est chargé de délivrer les certificats officiels dans une administration."
     ],
     "voisins": [
       {
-        "mot": "discord",
-        "nuance": "Qualifie un instrument de musique qui est mal accordé."
+        "mot": "titulaire",
+        "nuance": "Qui détient officiellement un titre, un diplôme ou un poste."
       },
       {
-        "mot": "dictatorial",
-        "nuance": "Qui a rapport à la dictature, au dictateur."
+        "mot": "breveté",
+        "nuance": "Qui possède un brevet attestant sa qualification."
+      },
+      {
+        "mot": "autodidacte",
+        "nuance": "Contraire de diplômé : qui s’est formé seul, sans passer par un cursus officiel."
       }
     ],
     "trous": [
       {
-        "phrase": "Après que j’ai été {qui a obtenu un diplôme} de l’école, j’ai obtenu un poste dans l’entreprise de mon père.",
+        "phrase": "Elle est {titulaire d’un diplôme} d’une école d’ingénieurs.",
         "options": [
-          "diplômé",
-          "discord",
-          "dictatorial"
+          "diplômée",
+          "exclue",
+          "recalée"
         ],
-        "reponse": "diplômé",
-        "explication": "Qui a obtenu un diplôme."
+        "reponse": "diplômée",
+        "explication": "Être diplômée, c’est avoir obtenu un diplôme."
       }
     ],
     "defi": {
-      "consigne": "Pose une question qui contient « diplômé ».",
+      "consigne": "Emploie « diplômé » dans une phrase sur le monde du travail.",
       "exemples": [
-        "Pourriez-vous me répéter de quelle école vous êtes diplômé ?",
-        "Après que j’ai été diplômé de l’école, j’ai obtenu un poste dans l’entreprise de mon père."
+        "Elle est diplômée d’une école d’ingénieurs.",
+        "Les jeunes diplômés peinent parfois à décrocher leur premier emploi."
       ]
     }
   },
@@ -311,87 +362,101 @@
     "mot": "distraitement",
     "nature": "adverbe",
     "registre": "courant",
-    "definition": "D’une manière distraite.",
-    "etymologie": "Dérivé de distrait, par son féminin distraite, avec le suffixe -ment.",
+    "definition": "D’une manière distraite, sans prêter attention : écouter, regarder, répondre distraitement.",
+    "etymologie": "xixe siècle. Dérivé de distrait, avec le suffixe -ment.",
     "exemples": [
-      "Quoique sa tête fût inclinée, elle regardait fixement et distraitement devant elle.",
-      "Il tournait distraitement les pages d’un magazine."
+      "Il feuilletait distraitement un magazine en attendant son tour.",
+      "Elle a répondu distraitement, l’esprit déjà ailleurs."
     ],
     "bluffs": [
-      "Avec retenue, avec réserve.",
-      "D’une manière excessive."
+      "Avec une rigueur qui ne laisse passer aucune erreur.",
+      "À voix basse, en prenant soin de ne pas être entendu."
     ],
     "voisins": [
       {
-        "mot": "diagonalement",
-        "nuance": "D’une manière diagonale."
+        "mot": "machinalement",
+        "nuance": "Sans y penser, par pur automatisme."
       },
       {
-        "mot": "difficilement",
-        "nuance": "Avec difficulté, avec peine. D’une manière difficile."
+        "mot": "négligemment",
+        "nuance": "Avec nonchalance, sans soin."
+      },
+      {
+        "mot": "attentivement",
+        "nuance": "Contraire de distraitement : en concentrant son attention."
       }
     ],
     "trous": [
       {
-        "phrase": "Quoique sa tête fût inclinée, elle regardait fixement et {d’une manière distraite} devant elle.",
+        "phrase": "Il feuilletait {sans y prêter attention} un magazine en attendant son tour.",
         "options": [
-          "diagonalement",
           "distraitement",
-          "difficilement"
+          "attentivement",
+          "longuement"
         ],
         "reponse": "distraitement",
-        "explication": "D’une manière distraite."
+        "explication": "Distraitement signifie sans prêter attention."
       }
     ],
     "defi": {
-      "consigne": "Écris une phrase avec « distraitement » dans un contexte différent.",
+      "consigne": "Décris un geste anodin avec « distraitement ».",
       "exemples": [
-        "Il tournait distraitement les pages d’un magazine.",
-        "Quoique sa tête fût inclinée, elle regardait fixement et distraitement devant elle."
+        "Il feuilletait distraitement un magazine en attendant son tour.",
+        "Elle a répondu distraitement, l’esprit déjà ailleurs."
       ]
     }
   },
   {
     "mot": "enfuir",
-    "nature": "verbe",
+    "nature": "verbe pronominal",
     "registre": "courant",
-    "definition": "S’écouler d’un pot, d’un vase, en parlant d’une liqueur.",
-    "etymologie": "Verbe dérivé de fuir, avec le préfixe en-.",
+    "definition": "S’enfuir. 1. S’échapper en prenant la fuite, s’esquiver (s’enfuir de prison, s’enfuir à toutes jambes) ; 2. Au figuré et littéraire : passer, disparaître rapidement (les heures, les années s’enfuient) ; 3. Vieilli : s’échapper, s’écouler d’un récipient, en parlant d’un liquide.",
+    "etymologie": "xie siècle, s’enfuir. Composé de en et de fuir.",
     "exemples": [
-      "Il n’eut pas d’autre choix que de s’enfuir en courant.",
-      "Prenez garde, votre vin s’enfuit."
+      "Le prisonnier s’est enfui pendant la nuit en escaladant le mur.",
+      "Les belles années s’enfuient sans qu’on y prenne garde.",
+      "Le vin s’enfuyait par le fond du tonneau percé."
     ],
     "bluffs": [
-      "Fondre, se liquéfier par l’action de la chaleur.",
-      "Éjaculer en parlant d’un homme, mouiller en parlant d’une femme."
+      "Se cacher dans un endroit sûr en attendant la fin d’un danger.",
+      "Entrer dans un lieu clos en forçant l’accès."
     ],
     "voisins": [
       {
-        "mot": "envahir",
-        "nuance": "Occuper en nombre un espace que l’on s’approprie de fait."
+        "mot": "s’évader",
+        "nuance": "Quitter un lieu de détention malgré la surveillance."
       },
       {
-        "mot": "endormir",
-        "nuance": "Amuser quelqu’un, afin de le tromper et de l’empêcher d’agir."
+        "mot": "s’échapper",
+        "nuance": "Se soustraire à ce qui retenait, par ruse ou par force."
+      },
+      {
+        "mot": "déguerpir",
+        "nuance": "Familier : partir en toute hâte, sous la menace."
+      },
+      {
+        "mot": "rester",
+        "nuance": "Contraire de s’enfuir : demeurer à sa place."
       }
     ],
     "trous": [
       {
-        "phrase": "Il n’eut pas d’autre choix que de s’{s’écouler d’un pot, d’un vase, en parlant d’une liqueur} en courant.",
+        "phrase": "Le prisonnier {a pris la fuite} pendant la nuit en escaladant le mur.",
         "options": [
-          "envahir",
-          "enfuir",
-          "endormir"
+          "s’est enfui",
+          "s’est endormi",
+          "s’est enrichi"
         ],
-        "reponse": "enfuir",
-        "explication": "S’écouler d’un pot, d’un vase, en parlant d’une liqueur."
+        "reponse": "s’est enfui",
+        "explication": "S’enfuir, c’est s’échapper en prenant la fuite."
       }
     ],
     "defi": {
-      "consigne": "Emploie « enfuir » en racontant la fin d’une journée.",
+      "consigne": "Emploie « enfuir » dans une scène de poursuite.",
       "exemples": [
-        "Prenez garde, votre vin s’enfuit.",
-        "Il n’eut pas d’autre choix que de s’enfuir en courant."
+        "Le prisonnier s’est enfui pendant la nuit en escaladant le mur.",
+        "Les belles années s’enfuient sans qu’on y prenne garde.",
+        "Le vin s’enfuyait par le fond du tonneau percé."
       ]
     }
   },
@@ -399,87 +464,108 @@
     "mot": "enthousiasmer",
     "nature": "verbe",
     "registre": "courant",
-    "definition": "Remplir d’enthousiasme.",
-    "etymologie": "D’enthousiasme, avec le suffixe verbalisant -er.",
+    "definition": "1. Remplir d’enthousiasme, exciter l’admiration vive de quelqu’un ; 2. Pronominal : devenir enthousiaste, être gagné par l’enthousiasme (s’enthousiasmer pour une cause) ; 3. Vieilli : remplir d’une inspiration divine (sens du xvie siècle).",
+    "etymologie": "xvie siècle, enthousiasmer, « emplir de l’inspiration divine ». Dérivé d’enthousiasme.",
     "exemples": [
-      "Au départ, il ne pouvait pas s’enthousiasmer pour sa nouvelle maison.",
-      "Cela pourrait nous enthousiasmer."
+      "Ce projet de voyage a enthousiasmé toute la famille.",
+      "Elle s’enthousiasme pour tout ce qui touche à l’astronomie.",
+      "Les Anciens disaient que le dieu enthousiasmait la Pythie avant l’oracle."
     ],
     "bluffs": [
-      "Remplir, frapper d’une vive admiration, mêlée d’étonnement.",
-      "Remplir jusque par dessus les bords."
+      "Exagérer le récit d’un événement pour impressionner ses auditeurs.",
+      "Applaudir bruyamment un artiste à la fin d’un spectacle."
     ],
     "voisins": [
       {
-        "mot": "ensoleiller",
-        "nuance": "Remplir de lumière."
+        "mot": "emballer",
+        "nuance": "Familier : enthousiasmer vivement."
       },
       {
-        "mot": "embaumer",
-        "nuance": "Parfumer, remplir de bonne odeur."
+        "mot": "galvaniser",
+        "nuance": "Électriser, redonner une énergie soudaine à un groupe."
+      },
+      {
+        "mot": "passionner",
+        "nuance": "Éveiller un intérêt vif et durable."
+      },
+      {
+        "mot": "décourager",
+        "nuance": "Contraire d’enthousiasmer : ôter l’ardeur."
       }
     ],
     "trous": [
       {
-        "phrase": "Au départ, il ne pouvait pas s’{remplir d’enthousiasme} pour sa nouvelle maison.",
+        "phrase": "Ce projet de voyage a {rempli d’enthousiasme} toute la famille.",
         "options": [
-          "ensoleiller",
-          "enthousiasmer",
-          "embaumer"
+          "enthousiasmé",
+          "inquiété",
+          "ruiné"
         ],
-        "reponse": "enthousiasmer",
-        "explication": "Remplir d’enthousiasme."
+        "reponse": "enthousiasmé",
+        "explication": "Enthousiasmer, c’est remplir d’enthousiasme."
       }
     ],
     "defi": {
-      "consigne": "Écris une phrase avec « enthousiasmer » dans un contexte différent.",
+      "consigne": "Emploie « enthousiasmer » dans une phrase sur un projet.",
       "exemples": [
-        "Cela pourrait nous enthousiasmer.",
-        "Au départ, il ne pouvait pas s’enthousiasmer pour sa nouvelle maison."
+        "Ce projet de voyage a enthousiasmé toute la famille.",
+        "Elle s’enthousiasme pour tout ce qui touche à l’astronomie.",
+        "Les Anciens disaient que le dieu enthousiasmait la Pythie avant l’oracle."
       ]
     }
   },
   {
     "mot": "falloir",
-    "nature": "verbe",
+    "nature": "verbe impersonnel",
     "registre": "courant",
-    "definition": "Être de nécessité, de devoir, d’obligation, de bienséance.",
-    "etymologie": "Du latin fallere (« faillir ») d’après la troisième personne faut (latin fallit) sur le modèle de valoir, de valere.",
+    "definition": "1. Être nécessaire, indispensable (il me faut une semaine) ; 2. Être obligatoire (il faut un passeport pour entrer dans ce pays) ; 3. Exprimer une obligation morale ou un conseil (il faut respecter les autres) ; 4. Convenir, être approprié (ce n’est pas la tenue qu’il te faut ; comme il faut, correctement) ; 5. Introduire une supposition ou une exclamation, amusée, indignée ou apitoyée (faut-il être naïf !) ; 6. Encore faut-il que : formule qui ajoute une condition malgré tout nécessaire ; 7. Pronominal, s’en falloir de : indiquer une différence en moins, un manque (il s’en est fallu de peu ; peu s’en faut ; tant s’en faut) ; 8. Familier : il faut voir, formule de réserve pour dire qu’on ne peut juger d’avance.",
+    "etymologie": "xiie siècle. Réfection de faillir, pris au sens de « manquer », sur le modèle de valoir.",
     "exemples": [
-      "Il va falloir se coucher de bonne heure et se lever tôt.",
-      "Il va falloir que tu y ailles même si tu ne le veux pas."
+      "Il me faut une semaine pour finir ce tableau.",
+      "Pour entrer dans ce pays, il faut un passeport.",
+      "Il faut respecter ceux qui travaillent dur.",
+      "Ce n’est pas la tenue qu’il te faut pour un entretien d’embauche.",
+      "Faut-il être naïf pour croire une promesse pareille !",
+      "Je veux bien t’aider, encore faut-il que tu me dises ce que tu veux.",
+      "Il s’en est fallu de peu qu’il rate son train.",
+      "Tu crois qu’il tiendra parole ? Il faut voir."
     ],
     "bluffs": [
-      "Causer la perte des biens, de la fortune.",
-      "Nourrir, pourvoir des aliments nécessaires."
+      "Manquer de courage au moment d’agir, par crainte des conséquences.",
+      "Posséder en plus grande quantité que ce qui est nécessaire."
     ],
     "voisins": [
       {
-        "mot": "mouvoir",
-        "nuance": "Déplacer, faire aller d’un lieu à un autre, mettre en mouvement."
+        "mot": "devoir",
+        "nuance": "Être tenu de ; verbe personnel qui exprime l’obligation."
       },
       {
-        "mot": "rouvrir",
-        "nuance": "Ouvrir de nouveau, ouvrir ce qui avait été fermé."
+        "mot": "manquer",
+        "nuance": "Faire défaut ; c’est le sens d’origine de falloir."
+      },
+      {
+        "mot": "suffire",
+        "nuance": "Être en quantité assez grande, sans qu’il en faille davantage."
       }
     ],
     "trous": [
       {
-        "phrase": "Il va {être de nécessité, de devoir, d’obligation, de bienséance} se coucher de bonne heure et se lever tôt.",
+        "phrase": "Pour entrer dans ce pays, il {est obligatoire d’avoir} un passeport.",
         "options": [
-          "mouvoir",
-          "falloir",
-          "rouvrir"
+          "faut",
+          "reste",
+          "manque"
         ],
-        "reponse": "falloir",
-        "explication": "Être de nécessité, de devoir, d’obligation, de bienséance."
+        "reponse": "faut",
+        "explication": "Il faut un passeport : un passeport est obligatoire."
       }
     ],
     "defi": {
-      "consigne": "Utilise « falloir » dans le récit d’un souvenir.",
+      "consigne": "Écris trois phrases avec « falloir », une pour chaque nuance.",
       "exemples": [
-        "Il va falloir que tu y ailles même si tu ne le veux pas.",
-        "Il va falloir se coucher de bonne heure et se lever tôt."
+        "Pour entrer dans ce pays, il faut un passeport.",
+        "Il faut respecter ceux qui travaillent dur.",
+        "Il s’en est fallu de peu qu’il rate son train."
       ]
     }
   },
@@ -487,43 +573,47 @@
     "mot": "finette",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Étoffe de coton croisée pelucheuse sur une face, utilisée en bonneterie et en chemiserie.",
+    "definition": "1. Étoffe de coton croisée, légère, pelucheuse sur une face, utilisée en bonneterie et en chemiserie (chemise de nuit, doublure) ; 2. Par métonymie, vêtement ou doublure taillé dans cette étoffe.",
     "etymologie": "Substantivation du moyen français finet (« fin »), dérivé de fin avec le suffixe -et.",
     "exemples": [
-      "Chemise de nuit en finette.",
-      "Doublure de finette."
+      "Elle a cousu une doublure de finette dans le manteau pour l’hiver.",
+      "Cette vieille chemise de nuit en finette est restée douce après vingt lavages."
     ],
     "bluffs": [
-      "Étoffe légère et croisée, ordinairement faite de laine.",
-      "Étoffe de coton."
+      "Petit instrument de précision servant à tracer des lignes très fines sur le métal.",
+      "Variété de poire fondante, à la peau fine, que l’on cueille en septembre."
     ],
     "voisins": [
       {
-        "mot": "manique",
-        "nuance": "Gant ou pièce d’étoffe épaisse utilisé en cuisine pour manipuler les casseroles et plats brûlants."
+        "mot": "flanelle",
+        "nuance": "Étoffe de laine ou de coton à poil court, voisine de la finette."
       },
       {
-        "mot": "moleskine",
-        "nuance": "Étoffe de coton, lustrée, qui sert à doubler les vêtements."
+        "mot": "pilou",
+        "nuance": "Tissu de coton pelucheux utilisé pour les vêtements de nuit."
+      },
+      {
+        "mot": "popeline",
+        "nuance": "Tissu léger et serré, sans poil, souvent employé pour les chemises."
       }
     ],
     "trous": [
       {
-        "phrase": "Chemise de nuit en {étoffe de coton croisée pelucheuse sur une face, utilisée en bonneterie et en chemiserie}.",
+        "phrase": "Elle a cousu une doublure de {étoffe de coton pelucheuse} dans le manteau pour l’hiver.",
         "options": [
-          "manique",
           "finette",
-          "moleskine"
+          "granit",
+          "paille"
         ],
         "reponse": "finette",
-        "explication": "Étoffe de coton croisée pelucheuse sur une face, utilisée en bonneterie et en chemiserie."
+        "explication": "La finette est une étoffe de coton légèrement pelucheuse."
       }
     ],
     "defi": {
-      "consigne": "Fais deviner le sens de « finette » en l’employant dans une phrase.",
+      "consigne": "Emploie « finette » dans une phrase sur un vêtement.",
       "exemples": [
-        "Doublure de finette.",
-        "Chemise de nuit en finette."
+        "Elle a cousu une doublure de finette dans le manteau pour l’hiver.",
+        "Cette vieille chemise de nuit en finette est restée douce après vingt lavages."
       ]
     }
   },
@@ -531,43 +621,49 @@
     "mot": "formalité",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Ensemble d’usages et d’actes d’une civilité recherchée.",
-    "etymologie": "Dérivé du latin formǎlis (« qui a trait aux moules », « alliage de cuivre propre à faire des moules »).",
+    "definition": "1. Démarche, opération prescrite par la loi ou l’administration pour l’accomplissement d’un acte (formalités administratives, douanières) ; 2. Au figuré, chose qu’il suffit d’accomplir, sans difficulté réelle (cet examen n’est qu’une formalité) ; 3. Usage conforme à la bienséance, aux conventions, au protocole (sans autre formalité, sans formalités).",
+    "etymologie": "xve siècle. Dérivé savant du latin formalis, « relatif à la forme ».",
     "exemples": [
-      "Ce ne fut qu’une formalité.",
-      "Il attachait une grande importance aux moindres formalités de l’étiquette."
+      "Pour ouvrir un compte, il faut d’abord remplir quelques formalités.",
+      "Pour une candidate si bien préparée, l’examen n’était qu’une formalité.",
+      "Il l’a accueilli sans formalités, comme un vieil ami."
     ],
     "bluffs": [
-      "Ensemble de sépultures monumentales agglomérées.",
-      "Cruche ventrue, en grès, qui était en usage dans les Flandres."
+      "Signe distinctif porté sur un uniforme pour indiquer le grade de son porteur.",
+      "Texte bref que l’on dicte à un notaire pour fixer l’ordre des héritiers."
     ],
     "voisins": [
       {
-        "mot": "cérémonie",
-        "nuance": "Actes de civilité, témoignages convenus de déférence que les particuliers se donnent les uns aux autres."
+        "mot": "démarche",
+        "nuance": "Action entreprise auprès d’un service pour obtenir quelque chose."
       },
       {
-        "mot": "civilisation",
-        "nuance": "Ensemble des connaissances, des mœurs, des idées d’un pays considéré comme civilisé."
+        "mot": "protocole",
+        "nuance": "Ensemble des règles de cérémonie et de bienséance."
+      },
+      {
+        "mot": "procédure",
+        "nuance": "Suite d’actes à accomplir dans un ordre fixé."
       }
     ],
     "trous": [
       {
-        "phrase": "Ce ne fut qu’{ensemble d’usages et d’actes d’une civilité recherchée}.",
+        "phrase": "Pour une candidate si bien préparée, l’examen n’était qu’{une chose sans difficulté qu’il suffit d’accomplir}.",
         "options": [
           "une formalité",
-          "une cérémonie",
-          "une civilisation"
+          "une épreuve",
+          "une sanction"
         ],
         "reponse": "une formalité",
-        "explication": "Ensemble d’usages et d’actes d’une civilité recherchée."
+        "explication": "Une formalité, au sens figuré, est une chose qu’il suffit d’accomplir."
       }
     ],
     "defi": {
-      "consigne": "Fais deviner le sens de « formalité » en l’employant dans une phrase.",
+      "consigne": "Emploie « formalité » dans une scène administrative.",
       "exemples": [
-        "Il attachait une grande importance aux moindres formalités de l’étiquette.",
-        "Ce ne fut qu’une formalité."
+        "Pour ouvrir un compte, il faut d’abord remplir quelques formalités.",
+        "Pour une candidate si bien préparée, l’examen n’était qu’une formalité.",
+        "Il l’a accueilli sans formalités, comme un vieil ami."
       ]
     }
   },
@@ -575,43 +671,51 @@
     "mot": "galanterie",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Propos flatteurs qu’un homme tient à une femme, procédé qu’on emploie pour lui plaire, cadeau ingénieusement choisi, attention délicate.",
-    "etymologie": "Dérivé de galant, avec le suffixe -erie.",
+    "definition": "1. Empressement, prévenance, courtoisie qu’on témoigne aux femmes (la galanterie française) ; 2. Au pluriel, propos flatteurs qu’on tient à une femme pour lui plaire ; 3. Vieilli : politesse, agrément dans l’esprit et les manières d’un galant homme ; 4. Vieilli : intrigue amoureuse, aventure sentimentale ; 5. Par euphémisme, vieilli : activité des femmes galantes, amours vénales (le monde de la galanterie).",
+    "etymologie": "xvie siècle, au sens de « mauvais tour ». Dérivé de galant.",
     "exemples": [
-      "La Guirlande de Julie est une galanterie demeurée célèbre.",
-      "Dire des galanteries."
+      "Par galanterie, il lui a cédé sa place et ouvert la porte.",
+      "Il lui murmurait des galanteries à chaque rencontre, sans jamais la faire rougir.",
+      "On vantait à la cour la galanterie de ce gentilhomme, aussi fin dans ses discours qu’élégant dans ses manières.",
+      "Sa vie fut remplie de galanteries dont tout Paris parlait.",
+      "Dans le roman, la courtisane vivait de galanterie, entretenue par de riches protecteurs."
     ],
     "bluffs": [
-      "Caractère d’un homme indécis, d’une femme indécise.",
-      "Femme faisant partie de tribus guerrières où aucun homme n’était admis."
+      "Vivacité d’esprit qui permet de répondre du tac au tac dans une conversation.",
+      "Ancien grade conféré aux jeunes nobles admis à servir dans une maison royale."
     ],
     "voisins": [
       {
-        "mot": "technicienne",
-        "nuance": "Personne qui connaît les procédés pratiques d’un art, d’un métier et qui sait les employer, qui les enseigne ou les étudie."
+        "mot": "courtoisie",
+        "nuance": "Politesse raffinée, sans l’idée de séduction propre à la galanterie."
       },
       {
-        "mot": "personne",
-        "nuance": "Se dit quelquefois d’un homme ou d’une femme, considérés en eux-mêmes."
+        "mot": "flatterie",
+        "nuance": "Louange exagérée pour plaire."
+      },
+      {
+        "mot": "goujaterie",
+        "nuance": "Contraire de galanterie : grossièreté envers les femmes."
       }
     ],
     "trous": [
       {
-        "phrase": "La Guirlande de Julie est {propos flatteurs qu’un homme tient à une femme, procédé qu’on emploie pour lui plaire, cadeau ingénieusement choisi, attention délicate} demeurée célèbre.",
+        "phrase": "Par {prévenance empressée envers les femmes}, il lui a cédé sa place et ouvert la porte.",
         "options": [
-          "une galanterie",
-          "une technicienne",
-          "une personne"
+          "galanterie",
+          "prudence",
+          "avarice"
         ],
-        "reponse": "une galanterie",
-        "explication": "Propos flatteurs qu’un homme tient à une femme, procédé qu’on emploie pour lui plaire, cadeau ingénieusement choisi, attention délicate."
+        "reponse": "galanterie",
+        "explication": "La galanterie est la prévenance empressée envers les femmes."
       }
     ],
     "defi": {
-      "consigne": "Utilise « galanterie » dans le récit d’un souvenir.",
+      "consigne": "Emploie « galanterie » dans une scène de théâtre.",
       "exemples": [
-        "Dire des galanteries.",
-        "La Guirlande de Julie est une galanterie demeurée célèbre."
+        "Par galanterie, il lui a cédé sa place et ouvert la porte.",
+        "Il lui murmurait des galanteries à chaque rencontre, sans jamais la faire rougir.",
+        "On vantait à la cour la galanterie de ce gentilhomme, aussi fin dans ses discours qu’élégant dans ses manières."
       ]
     }
   },
@@ -619,43 +723,49 @@
     "mot": "glissière",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Pièce qui guide le mouvement d’un élément coulissant.",
-    "etymologie": "Dérivé de glisser.",
+    "definition": "1. Pièce ou rainure qui guide le mouvement d’un élément coulissant (tiroir, porte, mécanisme) ; 2. Fermeture à glissière : fermeture à dents qu’on ouvre et ferme avec un curseur, appelée aussi fermeture éclair ; 3. Glissière de sécurité : barrière de protection posée le long d’une route.",
+    "etymologie": "xixe siècle. Dérivé de glisser.",
     "exemples": [
-      "La porte est sortie de sa glissière.",
-      "Le tiroir coulisse sur une glissière en métal."
+      "Le tiroir coulisse mal : la glissière est tordue.",
+      "La fermeture à glissière de sa veste s’est coincée au niveau du menton.",
+      "La voiture a heurté la glissière de sécurité sans quitter la route."
     ],
     "bluffs": [
-      "Pièce qui permet un pivotement.",
-      "Pièce que l’on saisit à la main."
+      "Chaussure à semelle lisse qui permet de se déplacer sans bruit sur un parquet.",
+      "Petite pente de neige damée où les enfants s’amusent à descendre."
     ],
     "voisins": [
       {
-        "mot": "charnière",
-        "nuance": "Pièce qui permet un pivotement."
+        "mot": "rail",
+        "nuance": "Barre fixe sur laquelle un élément se déplace."
       },
       {
-        "mot": "poignée",
-        "nuance": "Pièce que l’on saisit à la main."
+        "mot": "rainure",
+        "nuance": "Entaille longue et étroite creusée dans un matériau."
+      },
+      {
+        "mot": "coulisse",
+        "nuance": "Rainure dans laquelle glisse une pièce, comme une porte ou un rideau."
       }
     ],
     "trous": [
       {
-        "phrase": "La porte est sortie de sa {pièce qui guide le mouvement d’un élément coulissant}.",
+        "phrase": "Le tiroir coulisse mal : {la pièce qui guide son mouvement} est tordue.",
         "options": [
-          "glissière",
-          "charnière",
-          "poignée"
+          "la glissière",
+          "la serrure",
+          "la poignée"
         ],
-        "reponse": "glissière",
-        "explication": "Pièce qui guide le mouvement d’un élément coulissant."
+        "reponse": "la glissière",
+        "explication": "La glissière guide le mouvement d’un élément coulissant."
       }
     ],
     "defi": {
-      "consigne": "Emploie « glissière » dans une anecdote personnelle.",
+      "consigne": "Emploie « glissière » dans une phrase sur un meuble.",
       "exemples": [
-        "Le tiroir coulisse sur une glissière en métal.",
-        "La porte est sortie de sa glissière."
+        "Le tiroir coulisse mal : la glissière est tordue.",
+        "La fermeture à glissière de sa veste s’est coincée au niveau du menton.",
+        "La voiture a heurté la glissière de sécurité sans quitter la route."
       ]
     }
   },
@@ -663,43 +773,47 @@
     "mot": "grignon",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Morceau de l’entamure du pain du côté où il y a le plus de croûte.",
-    "etymologie": "De l’occitan grinhon.",
+    "definition": "1. Morceau de croûte du côté de l’entamure du pain, là où il y en a le plus (quignon) ; 2. Au pluriel, grignons : résidus solides des olives, noix ou autres fruits oléagineux après pressage, utilisés comme combustible ou engrais.",
+    "etymologie": "Origine incertaine ; peut-être de l’occitan grinhon.",
     "exemples": [
-      "Il a de bonnes dents, il prend toujours le grignon.",
-      "Et s’il crachait le grignon d’olive ?"
+      "Il a coupé le grignon et l’a mangé avec du beurre salé.",
+      "Les grignons d’olive, une fois l’huile extraite, servent de combustible ou d’engrais."
     ],
     "bluffs": [
-      "Morceau d’étoffe coupé à une plus grande pièce.",
-      "Morceau de musique écrit pour cinq voix ou pour cinq instruments."
+      "Lourd marteau de forge utilisé pour battre le fer sur l’enclume.",
+      "Petite fête de village où l’on partage le pain de la récolte."
     ],
     "voisins": [
       {
-        "mot": "glaçon",
-        "nuance": "Morceau de glace."
+        "mot": "quignon",
+        "nuance": "Gros morceau de pain, souvent l’entamure."
       },
       {
-        "mot": "chiffon",
-        "nuance": "Mauvais linge, mauvais morceau d’étoffe ou rognure d’une étoffe neuve, utilisé pour nettoyer."
+        "mot": "croûton",
+        "nuance": "Petit morceau de pain, grillé ou rassis."
+      },
+      {
+        "mot": "marc",
+        "nuance": "Résidu solide d’un fruit pressé, comme le raisin."
       }
     ],
     "trous": [
       {
-        "phrase": "Il a de bonnes dents, il prend toujours {morceau de l’entamure du pain du côté où il y a le plus de croûte}.",
+        "phrase": "Il a coupé {le morceau de croûte de l’entamure du pain} et l’a mangé avec du beurre salé.",
         "options": [
           "le grignon",
-          "le glaçon",
-          "le chiffon"
+          "le pignon",
+          "le guidon"
         ],
         "reponse": "le grignon",
-        "explication": "Morceau de l’entamure du pain du côté où il y a le plus de croûte."
+        "explication": "Le grignon est le morceau de croûte de l’entamure du pain."
       }
     ],
     "defi": {
-      "consigne": "Invente un dialogue où apparaît « grignon ».",
+      "consigne": "Emploie « grignon » dans une scène de boulangerie.",
       "exemples": [
-        "Et s’il crachait le grignon d’olive ?",
-        "Il a de bonnes dents, il prend toujours le grignon."
+        "Il a coupé le grignon et l’a mangé avec du beurre salé.",
+        "Les grignons d’olive, une fois l’huile extraite, servent de combustible ou d’engrais."
       ]
     }
   },
@@ -707,87 +821,102 @@
     "mot": "indemnité",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Acte par lequel on promet d’indemniser.",
-    "etymologie": "Du latin indemnitas (« intégrité, fait d’être préservé de tout dommage ») qui a pris en latin médiéval le sens de « dédommagement ».",
+    "definition": "1. Somme d’argent versée en réparation d’un dommage, d’un préjudice (indemnité d’assurance, de licenciement) ; 2. Somme accordée en compensation de frais ou de contraintes, ou pour rétribuer certaines fonctions (indemnité de déplacement, de logement, parlementaire) ; 3. Indemnités de guerre : sommes exigées du vaincu par le vainqueur ; 4. Droit, vieilli : acte par lequel on promet d’indemniser, garantie contre un dommage.",
+    "etymologie": "xiiie siècle, endempnitat. Emprunté du bas latin indemnitas, « préservation de tout dommage », puis « indemnité ».",
     "exemples": [
-      "Bill d’indemnité.",
-      "Combien as-tu reçu d’indemnités de licenciement ?"
+      "L’assurance a versé une indemnité au propriétaire dont la cave avait été inondée.",
+      "Il touche une indemnité de déplacement pour chaque kilomètre parcouru.",
+      "Le vaincu dut payer de lourdes indemnités de guerre.",
+      "Le contrat comporte une clause d’indemnité : en cas de défaut, la société s’engage à réparer le préjudice subi."
     ],
     "bluffs": [
-      "Déclaration solennelle que quelqu’un fait de ses dispositions, de sa volonté, promesse formelle, assurance positive.",
-      "Action d’aspirer, d’absorber par inspiration."
+      "Impôt prélevé par l’État sur les successions et les donations importantes.",
+      "Remise de peine accordée à un condamné pour bonne conduite."
     ],
     "voisins": [
       {
-        "mot": "ingénuité",
-        "nuance": "Franchise pleine de simplicité et quelquefois mêlée de naïveté."
+        "mot": "dédommagement",
+        "nuance": "Réparation d’un préjudice, le plus souvent en argent."
       },
       {
-        "mot": "ingéniosité",
-        "nuance": "Qualité qui fait qu’une personne est ingénieuse, adroite, inventive."
+        "mot": "compensation",
+        "nuance": "Avantage qui équilibre une perte ou un désagrément."
+      },
+      {
+        "mot": "prime",
+        "nuance": "Somme versée en plus du salaire, sans idée de réparation."
       }
     ],
     "trous": [
       {
-        "phrase": "Bill d’{acte par lequel on promet d’indemniser}.",
+        "phrase": "L’assurance a versé {une somme réparant le dommage subi} au propriétaire dont la cave avait été inondée.",
         "options": [
-          "indemnité",
-          "ingénuité",
-          "ingéniosité"
+          "une indemnité",
+          "une cotisation",
+          "une amende"
         ],
-        "reponse": "indemnité",
-        "explication": "Acte par lequel on promet d’indemniser."
+        "reponse": "une indemnité",
+        "explication": "L’indemnité est la somme versée pour réparer un dommage."
       }
     ],
     "defi": {
-      "consigne": "Utilise « indemnité » dans le récit d’un souvenir.",
+      "consigne": "Emploie « indemnité » dans une phrase sur un litige.",
       "exemples": [
-        "Combien as-tu reçu d’indemnités de licenciement ?",
-        "Bill d’indemnité."
+        "L’assurance a versé une indemnité au propriétaire dont la cave avait été inondée.",
+        "Il touche une indemnité de déplacement pour chaque kilomètre parcouru.",
+        "Le vaincu dut payer de lourdes indemnités de guerre."
       ]
     }
   },
   {
     "mot": "industrielle",
-    "nature": "nom féminin",
+    "nature": "adjectif et nom féminin",
     "registre": "courant",
-    "definition": "Femme impliquée dans la propriété ou la gestion d’entreprise, cheffesse d’industrie.",
-    "etymologie": "Dérivé d’industriel, avec le suffixe -elle.",
+    "definition": "1. Adjectif : relative à l’industrie, qui en provient (production industrielle, révolution industrielle) ; 2. Fabriquée en série par des machines, par opposition à artisanale (boulangerie industrielle) ; 3. Où l’industrie est développée (zone industrielle, région industrielle) ; 4. Familier : en quantité industrielle, en très grande quantité ; 5. Nom féminin : femme qui possède ou dirige une entreprise industrielle.",
+    "etymologie": "xixe siècle. Dérivé d’industrie ; féminin d’industriel.",
     "exemples": [
       "La production industrielle a fortement augmenté en juillet.",
-      "Cela sonnerait le glas de beaucoup d’entreprises industrielles."
+      "Cette baguette industrielle n’a ni le goût ni la croûte de celle du boulanger.",
+      "Une zone industrielle s’étend à la sortie de la ville.",
+      "Elle a bu du café en quantité industrielle pendant ses révisions.",
+      "Cette industrielle du textile a repris l’usine de son père."
     ],
     "bluffs": [
-      "En probabilités, propriété que deux ou plusieurs événements soient deux à deux incompatibles, c’est-à-dire d’intersections vides.",
-      "Ensemble des gestes propres à une personne, considérés sous l’angle de leur expressivité."
+      "Qui est fait à la main, en petite série, par un seul ouvrier.",
+      "Qui est exercée par une administration publique dans un but non lucratif."
     ],
     "voisins": [
       {
-        "mot": "interlocutrice",
-        "nuance": "Femme avec qui l’on converse, qui participe à une conversation."
+        "mot": "manufacturière",
+        "nuance": "Relative à la fabrication des produits, d’un emploi plus ancien ou plus littéraire."
       },
       {
-        "mot": "indécision",
-        "nuance": "Caractère d’un homme indécis, d’une femme indécise."
+        "mot": "artisanale",
+        "nuance": "Contraire d’industrielle : fabriquée à la main, en petite série."
+      },
+      {
+        "mot": "mécanisée",
+        "nuance": "Réalisée à l’aide de machines."
       }
     ],
     "trous": [
       {
-        "phrase": "La production {femme impliquée dans la propriété ou la gestion d’entreprise, cheffesse d’industrie} a fortement augmenté en juillet.",
+        "phrase": "La production {relative à l’industrie} a fortement augmenté en juillet.",
         "options": [
           "industrielle",
-          "interlocutrice",
-          "indécision"
+          "agricole",
+          "littéraire"
         ],
         "reponse": "industrielle",
-        "explication": "Femme impliquée dans la propriété ou la gestion d’entreprise, cheffesse d’industrie."
+        "explication": "Industrielle se dit de ce qui se rapporte à l’industrie."
       }
     ],
     "defi": {
-      "consigne": "Emploie « industrielle » dans un titre de presse.",
+      "consigne": "Emploie « industrielle » dans une phrase sur l’économie.",
       "exemples": [
-        "Cela sonnerait le glas de beaucoup d’entreprises industrielles.",
-        "La production industrielle a fortement augmenté en juillet."
+        "La production industrielle a fortement augmenté en juillet.",
+        "Cette baguette industrielle n’a ni le goût ni la croûte de celle du boulanger.",
+        "Une zone industrielle s’étend à la sortie de la ville."
       ]
     }
   },
@@ -795,43 +924,53 @@
     "mot": "infiltrer",
     "nature": "verbe",
     "registre": "courant",
-    "definition": "Se diffuser dans un ensemble.",
-    "etymologie": "Dérivé de filtrer avec le préfixe in-.",
+    "definition": "1. Pronominal : pénétrer peu à peu à travers un corps ou par une ouverture, en parlant d’un liquide (l’eau s’infiltre) ; 2. Pronominal, au figuré : s’introduire insensiblement (le doute s’infiltre) ; 3. Pronominal : s’introduire discrètement, clandestinement dans un lieu, un milieu, un groupe (des espions s’infiltrent) ; 4. Transitif : faire pénétrer clandestinement des agents, pénétrer un réseau (infiltrer une organisation) ; 5. Transitif : imprégner peu à peu un corps d’un liquide (la cire infiltre le bois) ; 6. Médecine : injecter un produit dans un tissu (infiltrer une articulation) ; 7. Pathologie : pénétrer un tissu et s’y accumuler (une tumeur infiltre les tissus voisins).",
+    "etymologie": "xive siècle. Emprunté du latin populaire *infiltrare, de même sens.",
     "exemples": [
-      "La croyance commençait à s’infiltrer dans les esprits.",
-      "Nous ne devons pas les laisser infiltrer notre réseau."
+      "L’eau s’infiltre sous la porte à chaque orage.",
+      "Un doute s’est infiltré dans son esprit.",
+      "Un journaliste s’est infiltré dans la secte pour en révéler les méthodes.",
+      "La police a infiltré un agent dans le réseau de trafiquants.",
+      "La cire infiltre peu à peu le bois et le protège.",
+      "Le médecin a infiltré son genou avec un corticoïde pour calmer la douleur.",
+      "Chez ce patient, la tumeur infiltre les tissus voisins."
     ],
     "bluffs": [
-      "Définir les sous-ensembles constituant un matériel, un logiciel, ou agir sur leurs paramètres pour en assurer la mise en œuvre.",
-      "Faire entrer dans un ensemble."
+      "Se répandre à grande vitesse en suivant une pente, comme une coulée.",
+      "Faire passer un liquide à travers un tissu fin pour le débarrasser de ses impuretés."
     ],
     "voisins": [
       {
-        "mot": "invoquer",
-        "nuance": "Citer en sa faveur, en appeler à."
+        "mot": "s’insinuer",
+        "nuance": "Se glisser peu à peu, avec adresse ou discrétion."
       },
       {
-        "mot": "installer",
-        "nuance": "Mettre solennellement en possession d’une place, d’un emploi, d’une dignité."
+        "mot": "pénétrer",
+        "nuance": "Entrer à l’intérieur, avec ou sans effort."
+      },
+      {
+        "mot": "s’immiscer",
+        "nuance": "Intervenir sans y avoir été invité dans ce qui ne vous regarde pas."
       }
     ],
     "trous": [
       {
-        "phrase": "La croyance commençait à s’{se diffuser dans un ensemble} dans les esprits.",
+        "phrase": "L’eau {pénètre peu à peu} sous la porte à chaque orage.",
         "options": [
-          "invoquer",
-          "infiltrer",
-          "installer"
+          "s’infiltre",
+          "s’évapore",
+          "se condense"
         ],
-        "reponse": "infiltrer",
-        "explication": "Se diffuser dans un ensemble."
+        "reponse": "s’infiltre",
+        "explication": "S’infiltrer, c’est pénétrer peu à peu à travers une ouverture."
       }
     ],
     "defi": {
-      "consigne": "Emploie « infiltrer » dans un titre de presse.",
+      "consigne": "Emploie « infiltrer » dans une phrase au sens figuré.",
       "exemples": [
-        "Nous ne devons pas les laisser infiltrer notre réseau.",
-        "La croyance commençait à s’infiltrer dans les esprits."
+        "L’eau s’infiltre sous la porte à chaque orage.",
+        "Un journaliste s’est infiltré dans la secte pour en révéler les méthodes.",
+        "Le médecin a infiltré son genou avec un corticoïde pour calmer la douleur."
       ]
     }
   },
@@ -839,43 +978,51 @@
     "mot": "intégré",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Qui a fait l’objet d’une intégration.",
-    "etymologie": "Du participe passé d’intégrer.",
+    "definition": "1. Incorporé dans un ensemble, dont il ne se sépare pas (appareil photo intégré) ; 2. Adapté, accepté dans un groupe, un milieu (un élève bien intégré) ; 3. Se dit d’un ensemble dont les éléments sont réunis en un tout solidaire (service intégré, circuit intégré) ; 4. Mathématiques : qui a fait l’objet d’une intégration (fonction intégrée).",
+    "etymologie": "Participe passé d’intégrer, emprunté du latin integrare, « remettre en état, refaire ».",
     "exemples": [
-      "Mon téléphone portable a un appareil photo numérique intégré.",
-      "Le premier Yennayer a été intégré aux fêtes nationales du pays."
+      "Mon téléphone a un appareil photo intégré.",
+      "Arrivée depuis un mois, la nouvelle élève est déjà bien intégrée dans sa classe.",
+      "Un circuit intégré peut contenir des millions de transistors sur quelques millimètres carrés.",
+      "L’entreprise propose un service intégré, de la conception à la livraison.",
+      "La fonction intégrée sur cet intervalle donne l’aire sous la courbe."
     ],
     "bluffs": [
-      "Qui fait des recherches suivies sur quelque objet, qui examine attentivement et systématiquement.",
-      "Qui est l’objet d’un enchantement magique."
+      "Qui a été exclu d’un groupe à la suite d’un désaccord.",
+      "Qui est écrit à la main sur une feuille volante, sans reliure."
     ],
     "voisins": [
       {
-        "mot": "inscrit",
-        "nuance": "Écrit, qui a fait l’objet d’une inscription."
+        "mot": "incorporé",
+        "nuance": "Placé à l’intérieur d’un ensemble pour en faire partie."
       },
       {
-        "mot": "indexé",
-        "nuance": "Qui fait l’objet d’une indexation."
+        "mot": "assimilé",
+        "nuance": "Fondu dans une société d’accueil au point de ne plus s’en distinguer."
+      },
+      {
+        "mot": "externe",
+        "nuance": "Contraire d’intégré : placé à l’extérieur."
       }
     ],
     "trous": [
       {
-        "phrase": "Mon téléphone portable a un appareil photo numérique {qui a fait l’objet d’une intégration}.",
+        "phrase": "Mon téléphone a un appareil photo {incorporé à l’ensemble, qui n’en est pas séparable}.",
         "options": [
           "intégré",
-          "inscrit",
-          "indexé"
+          "détachable",
+          "périmé"
         ],
         "reponse": "intégré",
-        "explication": "Qui a fait l’objet d’une intégration."
+        "explication": "Intégré se dit de ce qui est incorporé dans un ensemble."
       }
     ],
     "defi": {
-      "consigne": "Fais deviner le sens de « intégré » en l’employant dans une phrase.",
+      "consigne": "Emploie « intégré » dans une phrase sur un appareil.",
       "exemples": [
-        "Le premier Yennayer a été intégré aux fêtes nationales du pays.",
-        "Mon téléphone portable a un appareil photo numérique intégré."
+        "Mon téléphone a un appareil photo intégré.",
+        "Arrivée depuis un mois, la nouvelle élève est déjà bien intégrée dans sa classe.",
+        "Un circuit intégré peut contenir des millions de transistors sur quelques millimètres carrés."
       ]
     }
   },
@@ -883,87 +1030,98 @@
     "mot": "laptop",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Ordinateur portable.",
-    "etymologie": "Emprunté à l’anglais laptop (« ordinateur portable »).",
+    "definition": "Ordinateur portable que l’on peut poser sur les genoux (anglicisme).",
+    "etymologie": "Emprunté à l’anglais laptop, de lap (« genoux ») et top (« dessus »), littéralement « qui se pose sur les genoux ».",
     "exemples": [
-      "Je n’ai plus d’ordinateur de bureau depuis que j’utilise un laptop.",
-      "De qui est-ce le laptop ?"
+      "Elle a posé son laptop sur la table du café et s’est mise à travailler.",
+      "Le laptop de mon frère chauffe tellement qu’on ne peut plus le garder sur les genoux."
     ],
     "bluffs": [
-      "Mât portant une hune.",
-      "Acte, mémoire portant promesse, convention."
+      "Petit écran tactile fixé au dossier d’un siège pour les passagers d’un véhicule.",
+      "Appareil servant à stocker des données sur un réseau, installé dans une salle dédiée."
     ],
     "voisins": [
       {
-        "mot": "natel",
-        "nuance": "Téléphone portable."
+        "mot": "notebook",
+        "nuance": "Ordinateur portable de petit format et léger."
       },
       {
-        "mot": "sixième",
-        "nuance": "Élément ordinal, correspondant au cardinal six."
+        "mot": "tablette",
+        "nuance": "Appareil mobile à écran tactile, sans clavier intégré."
+      },
+      {
+        "mot": "ordinateur fixe",
+        "nuance": "Contraire de laptop : machine de bureau qu’on ne déplace pas."
       }
     ],
     "trous": [
       {
-        "phrase": "Je n’ai plus d’ordinateur de bureau depuis que j’utilise {ordinateur portable}.",
+        "phrase": "Elle a posé son {ordinateur portable} sur la table du café et s’est mise à travailler.",
         "options": [
-          "un natel",
-          "un sixième",
-          "un laptop"
+          "laptop",
+          "routeur",
+          "scanner"
         ],
-        "reponse": "un laptop",
-        "explication": "Ordinateur portable."
+        "reponse": "laptop",
+        "explication": "Laptop désigne un ordinateur portable."
       }
     ],
     "defi": {
-      "consigne": "Emploie « laptop » en racontant la fin d’une journée.",
+      "consigne": "Emploie « laptop » dans une phrase sur le travail à distance.",
       "exemples": [
-        "De qui est-ce le laptop ?",
-        "Je n’ai plus d’ordinateur de bureau depuis que j’utilise un laptop."
+        "Elle a posé son laptop sur la table du café et s’est mise à travailler.",
+        "Le laptop de mon frère chauffe tellement qu’on ne peut plus le garder sur les genoux."
       ]
     }
   },
   {
     "mot": "métropolitain",
-    "nature": "nom masculin",
+    "nature": "adjectif et nom masculin",
     "registre": "courant",
-    "definition": "Réseau de lignes de chemin de fer, souvent en majeure partie souterrain, qui relie différents quartiers d’une métropole, métro.",
-    "etymologie": "Du latin metropolitanus.",
+    "definition": "1. Adjectif : qui appartient à la métropole, par opposition aux colonies ou aux territoires d’outre-mer (France métropolitaine, troupes métropolitaines) ; 2. Qui est propre à une grande ville et à son agglomération (zone métropolitaine, aire métropolitaine) ; 3. Nom masculin : chemin de fer urbain, souvent souterrain, dont le nom courant est le métro ; 4. Religion chrétienne : relatif à une métropole ecclésiastique (église métropolitaine) ; nom masculin, évêque d’une métropole, archevêque à la tête d’une province.",
+    "etymologie": "xiiie siècle. Emprunté du bas latin metropolitanus, « relatif à une métropole ».",
     "exemples": [
-      "Le métropolitain dessert-il ce quartier ?",
-      "Je préconisais la création immédiate d’un métropolitain souterrain à Paris."
+      "Les troupes métropolitaines ont été envoyées en renfort dans la colonie.",
+      "Le réseau de bus dessert toute la zone métropolitaine.",
+      "À Paris, le métropolitain a été inauguré en 1900.",
+      "L’évêque métropolitain préside la province ecclésiastique, avec le titre d’archevêque."
     ],
     "bluffs": [
-      "Vent froid, sec et souvent violent, qui souffle du nord dans la vallée du Rhône et les zones adjacentes du Midi de la France.",
-      "Réunion des gens de certains métiers en différentes associations."
+      "Qui s’étend sur plusieurs continents à la fois.",
+      "Qui concerne les poids et mesures légaux d’un pays."
     ],
     "voisins": [
       {
-        "mot": "ligament",
-        "nuance": "Partie blanche et fibreuse qui sert à attacher des os ou des viscères et quelquefois à les soutenir."
+        "mot": "urbain",
+        "nuance": "Qui se rapporte à la ville."
       },
       {
-        "mot": "métissage",
-        "nuance": "Croisement de variétés végétales différentes, mais appartenant à la même espèce."
+        "mot": "ultramarin",
+        "nuance": "Contraire de métropolitain au sens 1 : situé outre-mer."
+      },
+      {
+        "mot": "archevêque",
+        "nuance": "Prélat qui dirige une province ecclésiastique, titre du métropolitain."
       }
     ],
     "trous": [
       {
-        "phrase": "{réseau de lignes de chemin de fer, souvent en majeure partie souterrain, qui relie différents quartiers d’une métropole, métro} dessert-il ce quartier ?",
+        "phrase": "Le réseau de bus dessert toute la zone {propre à une grande ville et à son agglomération}.",
         "options": [
-          "Le métropolitain",
-          "Le ligament",
-          "Le métissage"
+          "métropolitaine",
+          "rurale",
+          "côtière"
         ],
-        "reponse": "Le métropolitain",
-        "explication": "Réseau de lignes de chemin de fer, souvent en majeure partie souterrain, qui relie différents quartiers d’une métropole, métro."
+        "reponse": "métropolitaine",
+        "explication": "Métropolitain se dit de ce qui est propre à une grande ville et à son agglomération."
       }
     ],
     "defi": {
-      "consigne": "Emploie « métropolitain » dans un titre de presse.",
+      "consigne": "Emploie « métropolitain » dans deux sens différents.",
       "exemples": [
-        "Je préconisais la création immédiate d’un métropolitain souterrain à Paris.",
-        "Le métropolitain dessert-il ce quartier ?"
+        "Les troupes métropolitaines ont été envoyées en renfort dans la colonie.",
+        "Le réseau de bus dessert toute la zone métropolitaine.",
+        "À Paris, le métropolitain a été inauguré en 1900."
       ]
     }
   },
@@ -971,43 +1129,53 @@
     "mot": "monnaie",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Tout bien utilisé par une société comme ayant une valeur définie.",
-    "etymologie": "Provient du latin moneta.",
+    "definition": "1. Moyen légal de paiement et d’échange dans un pays ou un groupe de pays (la monnaie commune) ; 2. Pièce de métal frappée d’une empreinte légale (une monnaie d’argent, une monnaie romaine) ; 3. Ensemble des pièces de faible valeur, par opposition aux billets (avoir de la monnaie) ; 4. Somme rendue en échange d’un billet ou d’une pièce plus forte (rendre la monnaie) ; 5. Unité monétaire d’un pays (le yen est la monnaie du Japon) ; 6. La Monnaie : établissement où l’on frappe les pièces (la Monnaie de Paris) ; 7. Au figuré : monnaie d’échange, monnaie courante, rendre à quelqu’un la monnaie de sa pièce (le payer de la même manière) ; payer en monnaie de singe (par des grimaces, des paroles creuses).",
+    "etymologie": "xiie siècle, monoie. Emprunté du latin moneta, tiré du nom de Juno Moneta (« Junon qui avertit »), parce que la monnaie était fabriquée à Rome dans le temple de cette déesse.",
     "exemples": [
-      "La valeur des pièces de monnaie dépendaient du poids du métal utilisé.",
-      "Mon passe-temps c’est la collection des pièces de monnaie."
+      "Une monnaie commune facilite les échanges entre les pays qui l’adoptent.",
+      "Elle a retrouvé une monnaie romaine dans un champ labouré.",
+      "Tu as de la monnaie pour le parcmètre ?",
+      "Le boulanger m’a rendu la monnaie sur mon billet de vingt euros.",
+      "Le yen est la monnaie du Japon.",
+      "La Monnaie de Paris fabrique des pièces et des médailles depuis des siècles.",
+      "Il lui a rendu la monnaie de sa pièce en révélant son secret."
     ],
     "bluffs": [
-      "Application. Logiciel utilisé sur un ordinateur ou téléphone intelligent et ayant une fonction applicative.",
-      "Gant ou pièce d’étoffe épaisse utilisé en cuisine pour manipuler les casseroles et plats brûlants."
+      "Petite pièce de bois servant de jeton dans certains jeux de société.",
+      "Document officiel attestant qu’une somme a bien été versée à un créancier."
     ],
     "voisins": [
       {
-        "mot": "manille",
-        "nuance": "Pièce métallique ayant la forme d’un U et fermée par un manillon."
+        "mot": "devise",
+        "nuance": "Monnaie d’un pays, vue dans les échanges avec l’étranger."
       },
       {
-        "mot": "ménopause",
-        "nuance": "Cessation définitive de la fonction menstruelle, due à l’âge."
+        "mot": "numéraire",
+        "nuance": "Pièces et billets ayant cours légal."
+      },
+      {
+        "mot": "billet",
+        "nuance": "Papier-monnaie, par opposition aux pièces."
       }
     ],
     "trous": [
       {
-        "phrase": "La valeur des pièces de {tout bien utilisé par une société comme ayant une valeur définie} dépendaient du poids du métal utilisé.",
+        "phrase": "Le boulanger m’a rendu {la différence entre le prix et la somme versée} sur mon billet de vingt euros.",
         "options": [
-          "manille",
-          "ménopause",
-          "monnaie"
+          "la monnaie",
+          "la quittance",
+          "la remise"
         ],
-        "reponse": "monnaie",
-        "explication": "Tout bien utilisé par une société comme ayant une valeur définie."
+        "reponse": "la monnaie",
+        "explication": "Rendre la monnaie, c’est rendre la différence entre la somme versée et le prix."
       }
     ],
     "defi": {
-      "consigne": "Invente un dialogue où apparaît « monnaie ».",
+      "consigne": "Emploie « monnaie » dans une phrase de la vie courante.",
       "exemples": [
-        "Mon passe-temps c’est la collection des pièces de monnaie.",
-        "La valeur des pièces de monnaie dépendaient du poids du métal utilisé."
+        "Tu as de la monnaie pour le parcmètre ?",
+        "Le yen est la monnaie du Japon.",
+        "Il lui a rendu la monnaie de sa pièce en révélant son secret."
       ]
     }
   },
@@ -1015,43 +1183,49 @@
     "mot": "neveu",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Fils du frère ou de la sœur.",
-    "etymologie": "De l’ancien français neveu, cas régime issu du latin nepōtem, accusatif de nepōs « petit-fils » et en bas latin « neveu ».",
+    "definition": "1. Fils du frère ou de la sœur, ou du beau-frère ou de la belle-sœur (neveu par alliance) ; 2. Neveu à la mode de Bretagne : fils d’un cousin germain ou d’une cousine germaine, et par extension parent éloigné ; 3. Au pluriel, vieilli et littéraire : nos neveux, les descendants, la postérité.",
+    "etymologie": "xie siècle, nies, nevuld. Issu du latin nepos, « petit-fils », puis « neveu ».",
     "exemples": [
-      "Un neveu, c’est le fils d’une sœur ou d’un frère.",
-      "Un neveu, c’est le fils du frère."
+      "Dimanche, j’ai emmené mon neveu au zoo.",
+      "Ce garçon est mon neveu à la mode de Bretagne : son père est mon cousin germain.",
+      "Que diront de nous nos neveux, dans cent ans ?"
     ],
     "bluffs": [
-      "Homme mélancolique et qui fuit la société.",
-      "Soin, préoccupation, inquiétude."
+      "Frère du père ou de la mère.",
+      "Garçon confié à un adulte qui assure son éducation sans lien de parenté."
     ],
     "voisins": [
       {
-        "mot": "frérot",
-        "nuance": "Petit frère, frangin."
+        "mot": "nièce",
+        "nuance": "Pendant féminin de neveu : fille du frère ou de la sœur."
       },
       {
-        "mot": "nasal",
-        "nuance": "Partie d’un casque qui protège le nez."
+        "mot": "oncle",
+        "nuance": "Frère du père ou de la mère, c’est-à-dire la relation inverse."
+      },
+      {
+        "mot": "filleul",
+        "nuance": "Enfant tenu sur les fonts baptismaux, sans lien de parenté."
       }
     ],
     "trous": [
       {
-        "phrase": "{fils du frère ou de la sœur}, c’est le fils d’une sœur ou d’un frère.",
+        "phrase": "Dimanche, j’ai emmené mon {fils de mon frère ou de ma sœur} au zoo.",
         "options": [
-          "Un frérot",
-          "Un neveu",
-          "Un nasal"
+          "neveu",
+          "parrain",
+          "voisin"
         ],
-        "reponse": "Un neveu",
-        "explication": "Fils du frère ou de la sœur."
+        "reponse": "neveu",
+        "explication": "Le neveu est le fils du frère ou de la sœur."
       }
     ],
     "defi": {
-      "consigne": "Utilise « neveu » dans le récit d’un souvenir.",
+      "consigne": "Emploie « neveu » dans une phrase sur la famille.",
       "exemples": [
-        "Un neveu, c’est le fils du frère.",
-        "Un neveu, c’est le fils d’une sœur ou d’un frère."
+        "Dimanche, j’ai emmené mon neveu au zoo.",
+        "Ce garçon est mon neveu à la mode de Bretagne : son père est mon cousin germain.",
+        "Que diront de nous nos neveux, dans cent ans ?"
       ]
     }
   },
@@ -1059,43 +1233,59 @@
     "mot": "nouveau",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Que l’on n’avait jamais vu auparavant.",
-    "etymologie": "Du latin novellus (« récent, qui vient d’apparaître »), diminutif de novus et qualifiant surtout les jeunes plantes et les jeunes animaux.",
+    "definition": "1. Qui existe ou n’est connu que depuis peu (un mot nouveau, une carte nouvelle) ; 2. Qui vient d’arriver dans un lieu ou un rôle, novice (le nouveau de la classe, nom) ; 3. Qui s’ajoute ou qui remplace un être, une chose de même ordre (un nouvel appartement, le nouveau maire) ; 4. Qui apporte quelque chose de différent, d’original (une approche nouvelle) ; 5. En parlant des produits de la première récolte de l’année (pommes de terre nouvelles, vin nouveau, beaujolais nouveau) ; 6. Devant un participe passé, récemment, depuis peu (les nouveaux mariés, un nouveau-né) ; 7. Qui évoque une figure ou un événement déjà connus (un nouveau Rimbaud) ; 8. Dans des noms propres : le Nouveau Monde (l’Amérique), la Nouvelle-Orléans, le Nouveau Testament ; 9. Locutions : à nouveau, de nouveau (une fois encore) ; nom masculin, du nouveau : ce qui n’était pas connu.",
+    "etymologie": "xiie siècle, novel. Issu du latin novellus, « jeune, nouveau, récent », dérivé de novus (« neuf »).",
     "exemples": [
-      "Un nouveau député fraichement élu.",
-      "Est-ce que ce nouveau modèle est disponible sur le marché ?"
+      "Ce restaurant vient de proposer une carte entièrement nouvelle.",
+      "Le nouveau de la classe est arrivé hier et connaît déjà tout le monde.",
+      "Mes parents ont acheté un nouvel appartement près du parc.",
+      "Elle cherche une approche nouvelle pour expliquer ce vieux problème.",
+      "Au printemps, on mange les premières pommes de terre nouvelles.",
+      "Les nouveaux mariés ont quitté l’église sous une pluie de riz.",
+      "Les critiques ont salué en lui un nouveau Rimbaud.",
+      "Christophe Colomb a atteint le Nouveau Monde en 1492.",
+      "Le médecin a dû l’examiner de nouveau, car la fièvre était remontée."
     ],
     "bluffs": [
-      "Qui n’a jamais été vaincu.",
-      "Répandu en dispersant, en étalant."
+      "Qui a été réparé ou restauré de façon à retrouver son aspect d’origine.",
+      "Qui se renouvelle régulièrement à chaque saison."
     ],
     "voisins": [
       {
-        "mot": "trouvé",
-        "nuance": "Auparavant abandonné."
+        "mot": "neuf",
+        "nuance": "Qui n’a pas encore servi."
       },
       {
-        "mot": "profond",
-        "nuance": "Qui plonge très loin dans la terre."
+        "mot": "récent",
+        "nuance": "Qui date de peu de temps."
+      },
+      {
+        "mot": "inédit",
+        "nuance": "Jamais vu ni publié jusque-là."
+      },
+      {
+        "mot": "ancien",
+        "nuance": "Contraire de nouveau : qui date d’il y a longtemps."
       }
     ],
     "trous": [
       {
-        "phrase": "Un {que l’on n’avait jamais vu auparavant} député fraichement élu.",
+        "phrase": "Mes parents ont acheté un {qui vient s’ajouter ou remplacer l’ancien} appartement près du parc.",
         "options": [
-          "trouvé",
-          "profond",
-          "nouveau"
+          "nouvel",
+          "ancien",
+          "immense"
         ],
-        "reponse": "nouveau",
-        "explication": "Que l’on n’avait jamais vu auparavant."
+        "reponse": "nouvel",
+        "explication": "Nouvel se place devant une voyelle et signifie qui remplace ou s’ajoute."
       }
     ],
     "defi": {
-      "consigne": "Emploie « nouveau » en racontant la fin d’une journée.",
+      "consigne": "Emploie « nouveau » dans trois sens différents.",
       "exemples": [
-        "Est-ce que ce nouveau modèle est disponible sur le marché ?",
-        "Un nouveau député fraichement élu."
+        "Ce restaurant vient de proposer une carte entièrement nouvelle.",
+        "Le nouveau de la classe est arrivé hier et connaît déjà tout le monde.",
+        "Au printemps, on mange les premières pommes de terre nouvelles."
       ]
     }
   },
@@ -1103,43 +1293,47 @@
     "mot": "parachever",
     "nature": "verbe",
     "registre": "courant",
-    "definition": "Achever avec un soin particulier, donner la dernière main, parfaire.",
-    "etymologie": "Verbe dérivé d’achever, avec le préfixe par-.",
+    "definition": "1. Achever avec un soin particulier, mettre la dernière main à une œuvre ; 2. Au figuré, porter à son point de perfection, couronner (cette victoire parachève sa carrière).",
+    "etymologie": "xiiie siècle. Composé de par- et d’achever.",
     "exemples": [
-      "Il se résolut à parachever l’ameublement du logis.",
-      "Il vous incombe de parachever ce travail."
+      "Le sculpteur a mis dix ans à parachever sa statue.",
+      "Cette victoire à Wimbledon parachève une carrière exceptionnelle."
     ],
     "bluffs": [
-      "Donner l’impression de perdre une partie de son visage.",
-      "Déconnecter une partie d’un circuit électrique ou d’un ensemble d’appareils."
+      "Descendre en parachute depuis un aéronef en plein vol.",
+      "Retarder volontairement l’achèvement d’un ouvrage."
     ],
     "voisins": [
       {
-        "mot": "léguer",
-        "nuance": "Donner par testament ou par autre acte de dernière volonté."
+        "mot": "peaufiner",
+        "nuance": "Soigner dans les moindres détails."
       },
       {
-        "mot": "surélever",
-        "nuance": "Donner un surcroît d’élévation, mettre en hauteur."
+        "mot": "parfaire",
+        "nuance": "Rendre parfait en améliorant ce qui manque."
+      },
+      {
+        "mot": "ébaucher",
+        "nuance": "Contraire de parachever : tracer les premiers traits seulement."
       }
     ],
     "trous": [
       {
-        "phrase": "Il se résolut à {achever avec un soin particulier, donner la dernière main, parfaire} l’ameublement du logis.",
+        "phrase": "Le sculpteur a mis dix ans à {terminer avec un soin extrême} sa statue.",
         "options": [
-          "léguer",
           "parachever",
-          "surélever"
+          "ébaucher",
+          "dégrossir"
         ],
         "reponse": "parachever",
-        "explication": "Achever avec un soin particulier, donner la dernière main, parfaire."
+        "explication": "Parachever, c’est achever avec un soin particulier."
       }
     ],
     "defi": {
-      "consigne": "Raconte une surprise en employant « parachever ».",
+      "consigne": "Emploie « parachever » dans une phrase sur un travail d’artiste.",
       "exemples": [
-        "Il vous incombe de parachever ce travail.",
-        "Il se résolut à parachever l’ameublement du logis."
+        "Le sculpteur a mis dix ans à parachever sa statue.",
+        "Cette victoire à Wimbledon parachève une carrière exceptionnelle."
       ]
     }
   },
@@ -1147,87 +1341,100 @@
     "mot": "parution",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Mise à disposition du public d’un ouvrage ou d’un périodique.",
-    "etymologie": "Dérivé de paraître, d’après paru.",
+    "definition": "1. Fait de paraître, d’être publié, en parlant d’un livre ou d’un imprimé ; par extension, moment où il paraît (la parution d’un texte au Journal officiel) ; 2. Ouvrage qui vient de paraître (les dernières parutions) ; 3. Vieilli : apparition d’un acteur sur scène.",
+    "etymologie": "xviiie siècle, au sens d’« apparition sur scène » (pour un acteur) ; xxe siècle, au sens actuel. Dérivé de paru, participe passé de paraître.",
     "exemples": [
-      "La parution du roman est prévue en mai.",
-      "Dès sa parution, le livre a trouvé ses lecteurs."
+      "La parution du roman est prévue pour la rentrée de septembre.",
+      "Ce libraire met en avant les dernières parutions de la semaine.",
+      "Le public applaudit dès la parution de la vedette sur la scène."
     ],
     "bluffs": [
-      "Travail de composition d’un texte.",
-      "Nouvel examen d’un texte pour le corriger."
+      "Liste des personnes qui ont reçu une convocation officielle devant un tribunal.",
+      "Action de disparaître d’un lieu sans laisser d’adresse."
     ],
     "voisins": [
       {
-        "mot": "rédaction",
-        "nuance": "Travail de composition d’un texte."
+        "mot": "publication",
+        "nuance": "Action de rendre public un texte, un ouvrage."
       },
       {
-        "mot": "relecture",
-        "nuance": "Nouvel examen d’un texte pour le corriger."
+        "mot": "sortie",
+        "nuance": "Moment où un livre, un film ou un disque est mis en vente."
+      },
+      {
+        "mot": "nouveauté",
+        "nuance": "Ouvrage récemment mis sur le marché."
       }
     ],
     "trous": [
       {
-        "phrase": "La {mise à disposition du public d’un ouvrage ou d’un périodique} du roman est prévue en mai.",
+        "phrase": "La {mise en vente au public} du roman est prévue pour la rentrée de septembre.",
         "options": [
           "parution",
-          "rédaction",
-          "relecture"
+          "relecture",
+          "rédaction"
         ],
         "reponse": "parution",
-        "explication": "Mise à disposition du public d’un ouvrage ou d’un périodique."
+        "explication": "La parution est le moment où l’ouvrage est publié."
       }
     ],
     "defi": {
-      "consigne": "Emploie « parution » dans une anecdote personnelle.",
+      "consigne": "Annonce une parution avec « parution ».",
       "exemples": [
-        "Dès sa parution, le livre a trouvé ses lecteurs.",
-        "La parution du roman est prévue en mai."
+        "La parution du roman est prévue pour la rentrée de septembre.",
+        "Ce libraire met en avant les dernières parutions de la semaine.",
+        "Le public applaudit dès la parution de la vedette sur la scène."
       ]
     }
   },
   {
     "mot": "policière",
-    "nature": "nom féminin",
+    "nature": "nom féminin et adjectif",
     "registre": "courant",
-    "definition": "Fonctionnaire employée dans la police.",
-    "etymologie": "Dérivé de policier, avec le suffixe -ière.",
+    "definition": "1. Nom féminin : femme qui appartient à la police, agente chargée de faire respecter l’ordre ; 2. Adjectif : qui concerne la police, ses agents, ses activités (enquête policière, chien policier) ; 3. Adjectif : se dit d’un genre littéraire ou cinématographique qui met en scène une enquête criminelle (intrigue policière) ; 4. Péjoratif : propre à un régime qui contrôle abusivement la population (surveillance policière, société policière).",
+    "etymologie": "xviie siècle. Féminin de policier, dérivé de police.",
     "exemples": [
-      "La policière note tous les détails de l’accident dans le rapport.",
-      "Se pourrait-il qu’ils aient vu la policière ?"
+      "La policière a relevé les empreintes sur la poignée de la porte.",
+      "Une enquête policière est ouverte depuis hier.",
+      "Elle lit une intrigue policière chaque soir avant de dormir.",
+      "Dans ce pays, la surveillance policière s’étendait jusque dans les cafés."
     ],
     "bluffs": [
-      "Appareil qui produit de l’eau chaude ou de la vapeur dont la circulation permet notamment de faire fonctionner le chauffage central.",
-      "Système informatique en ligne offrant diverses fonctions en un tout cohérent partagé entre plusieurs utilisateurs."
+      "Femme chargée de la surveillance des détenus dans un établissement pénitentiaire.",
+      "Qui se rapporte aux bonnes manières et à la politesse de la bonne société."
     ],
     "voisins": [
       {
-        "mot": "trésorière",
-        "nuance": "Fonctionnaire qui reçoit et distribue les fonds d’un monarque ou d’un État."
+        "mot": "gendarme",
+        "nuance": "Militaire chargé de la sécurité, surtout en zone rurale."
       },
       {
-        "mot": "planque",
-        "nuance": "Emploi bien rémunéré et où l’on est protégé."
+        "mot": "détective",
+        "nuance": "Enquêteur privé, sans pouvoir de police."
+      },
+      {
+        "mot": "commissaire",
+        "nuance": "Haut responsable d’un commissariat, qui dirige les enquêtes."
       }
     ],
     "trous": [
       {
-        "phrase": "{fonctionnaire employée dans la police} note tous les détails de l’accident dans le rapport.",
+        "phrase": "Une enquête {qui concerne la police} est ouverte depuis hier.",
         "options": [
-          "La policière",
-          "La trésorière",
-          "La planque"
+          "policière",
+          "sanitaire",
+          "météorologique"
         ],
-        "reponse": "La policière",
-        "explication": "Fonctionnaire employée dans la police."
+        "reponse": "policière",
+        "explication": "Policière se dit de ce qui concerne la police."
       }
     ],
     "defi": {
-      "consigne": "Emploie « policière » en racontant la fin d’une journée.",
+      "consigne": "Emploie « policière » dans deux sens différents.",
       "exemples": [
-        "Se pourrait-il qu’ils aient vu la policière ?",
-        "La policière note tous les détails de l’accident dans le rapport."
+        "La policière a relevé les empreintes sur la poignée de la porte.",
+        "Une enquête policière est ouverte depuis hier.",
+        "Elle lit une intrigue policière chaque soir avant de dormir."
       ]
     }
   },
@@ -1235,43 +1442,47 @@
     "mot": "potentiellement",
     "nature": "adverbe",
     "registre": "courant",
-    "definition": "D’une manière potentielle.",
-    "etymologie": "Dérivé de potentiel, par son féminin potentielle, avec le suffixe -ment.",
+    "definition": "1. D’une manière potentielle, en puissance, c’est-à-dire avec une possibilité de se réaliser sans l’être encore ; 2. Par extension, éventuellement, à l’occasion (potentiellement dangereux).",
+    "etymologie": "xve siècle. Dérivé de potentiel, avec le suffixe -ment.",
     "exemples": [
-      "Potentiellement, cela pourrait arriver à nouveau.",
-      "Potentiellement, cela pourrait se reproduire."
+      "Cette graine contient potentiellement un chêne entier.",
+      "Ce produit est potentiellement dangereux s’il est mal utilisé."
     ],
     "bluffs": [
-      "Précisément, exactement.",
-      "En très grande quantité."
+      "De façon à ne laisser aucune trace de son passage.",
+      "D’une manière qui se manifeste avec force et de façon visible."
     ],
     "voisins": [
       {
-        "mot": "ponctuellement",
-        "nuance": "Avec ponctualité."
+        "mot": "virtuellement",
+        "nuance": "En puissance, sans effet réel pour l’instant."
       },
       {
-        "mot": "pompeusement",
-        "nuance": "Avec pompe, apparat et grandeur."
+        "mot": "éventuellement",
+        "nuance": "Selon les circonstances, si l’occasion se présente."
+      },
+      {
+        "mot": "effectivement",
+        "nuance": "Contraire de potentiellement : dans les faits, pour de bon."
       }
     ],
     "trous": [
       {
-        "phrase": "{d’une manière potentielle}, cela pourrait arriver à nouveau.",
+        "phrase": "Ce produit est {en puissance, éventuellement} dangereux s’il est mal utilisé.",
         "options": [
-          "Ponctuellement",
-          "Potentiellement",
-          "Pompeusement"
+          "potentiellement",
+          "rarement",
+          "ouvertement"
         ],
-        "reponse": "Potentiellement",
-        "explication": "D’une manière potentielle."
+        "reponse": "potentiellement",
+        "explication": "Potentiellement signifie en puissance, avec une possibilité de se réaliser."
       }
     ],
     "defi": {
-      "consigne": "Utilise « potentiellement » dans le récit d’un souvenir.",
+      "consigne": "Emploie « potentiellement » dans une phrase de prévention.",
       "exemples": [
-        "Potentiellement, cela pourrait se reproduire.",
-        "Potentiellement, cela pourrait arriver à nouveau."
+        "Cette graine contient potentiellement un chêne entier.",
+        "Ce produit est potentiellement dangereux s’il est mal utilisé."
       ]
     }
   },
@@ -1279,43 +1490,49 @@
     "mot": "preste",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Qui est prompt, leste, agile.",
-    "etymologie": "De l’italien presto.",
+    "definition": "1. Prompt, agile, alerte (un geste preste, une fillette vive et preste) ; 2. Au figuré, qui répond ou riposte vivement (une réponse preste) ; 3. Vieilli, adverbe ou interjection : vite, promptement (allons, preste !).",
+    "etymologie": "xve siècle. Emprunté de l’italien presto, de même sens, lui-même issu du latin tardif praestus, « prêt, disponible ».",
     "exemples": [
-      "C’est un homme preste et habile.",
-      "Il a la main preste."
+      "D’un geste preste, la danseuse a ramassé son éventail.",
+      "Il a eu une riposte preste qui a fait taire l’assemblée.",
+      "Allons, preste ! Le fiacre n’attend pas."
     ],
     "bluffs": [
-      "Qui est prompt à se mettre en colère.",
-      "Prompt, facile, expéditif."
+      "Qui se prête volontiers à rendre service, sans rien demander en retour.",
+      "Qui est fait à l’avance en vue d’être utilisé plus tard."
     ],
     "voisins": [
       {
-        "mot": "prophétique",
-        "nuance": "Qui tient du prophète."
+        "mot": "leste",
+        "nuance": "Agile et vif dans ses mouvements."
       },
       {
-        "mot": "indice",
-        "nuance": "Élément qui aide à trouver une réponse."
+        "mot": "alerte",
+        "nuance": "Éveillé, plein de vivacité."
+      },
+      {
+        "mot": "lourdaud",
+        "nuance": "Contraire de preste : pesant et maladroit."
       }
     ],
     "trous": [
       {
-        "phrase": "C’est un homme {qui est prompt, leste, agile} et habile.",
+        "phrase": "D’un geste {prompt et agile}, la danseuse a ramassé son éventail.",
         "options": [
-          "prophétique",
           "preste",
-          "silhouette"
+          "pesant",
+          "tardif"
         ],
         "reponse": "preste",
-        "explication": "Qui est prompt, leste, agile."
+        "explication": "Preste se dit de ce qui est prompt et agile."
       }
     ],
     "defi": {
-      "consigne": "Glisse « preste » dans une lettre à un ami.",
+      "consigne": "Emploie « preste » dans une phrase sur un mouvement.",
       "exemples": [
-        "Il a la main preste.",
-        "C’est un homme preste et habile."
+        "D’un geste preste, la danseuse a ramassé son éventail.",
+        "Il a eu une riposte preste qui a fait taire l’assemblée.",
+        "Allons, preste ! Le fiacre n’attend pas."
       ]
     }
   },
@@ -1323,87 +1540,105 @@
     "mot": "prunier",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Prunus domestica, arbre fruitier qui produit les prunes.",
-    "etymologie": "Dérivé de prune, avec le suffixe -ier.",
+    "definition": "1. Arbre de la famille des rosacées, aux fleurs blanches, qui produit les prunes ; 2. Par métonymie, bois de cet arbre, employé en ébénisterie ; 3. Par analogie, nom d’espèces voisines cultivées pour l’ornement (prunier du Japon, prunier pourpre) ; 4. Familier, secouer quelqu’un comme un prunier : le secouer rudement et, au figuré, lui faire de très vifs reproches.",
+    "etymologie": "xiie siècle. Dérivé de prune.",
     "exemples": [
-      "Le fruit du prunier est la prune.",
-      "Quelques arbres, des amandiers, des pruniers et des abricotiers montraient leurs têtes grêles çà et là, dans cet enclos."
+      "Au printemps, le prunier du jardin se couvre de fleurs blanches.",
+      "Cette commode est en prunier, un bois fin au grain serré.",
+      "Le prunier pourpre de l’allée garde ses feuilles violettes tout l’été.",
+      "Furieux, il l’a secoué comme un prunier avant de le gronder."
     ],
     "bluffs": [
-      "Arbre à feuilles persistantes, à fleurs blanches et très odorantes, qui porte les oranges.",
-      "Produit obtenu par sublimation."
+      "Ouvrier chargé de récolter les fruits dans un verger.",
+      "Petit pot de grès où l’on conserve les fruits en conserve."
     ],
     "voisins": [
       {
-        "mot": "pommier",
-        "nuance": "Arbre au fût court et au houppier très développé."
+        "mot": "cerisier",
+        "nuance": "Autre arbre fruitier de la même famille, qui porte des cerises."
       },
       {
-        "mot": "résineux",
-        "nuance": "Arbre dont les tissus contiennent de la résine."
+        "mot": "prunellier",
+        "nuance": "Arbuste épineux qui donne les prunelles."
+      },
+      {
+        "mot": "mirabellier",
+        "nuance": "Variété de prunier qui donne les mirabelles."
       }
     ],
     "trous": [
       {
-        "phrase": "Le fruit {prunus domestica, arbre fruitier qui produit les prunes} est la prune.",
+        "phrase": "Au printemps, {l’arbre fruitier qui produit les prunes} du jardin se couvre de fleurs blanches.",
         "options": [
-          "du pommier",
-          "du résineux",
-          "du prunier"
+          "le prunier",
+          "le tilleul",
+          "le noyer"
         ],
-        "reponse": "du prunier",
-        "explication": "Prunus domestica, arbre fruitier qui produit les prunes."
+        "reponse": "le prunier",
+        "explication": "Le prunier est l’arbre qui produit les prunes."
       }
     ],
     "defi": {
-      "consigne": "Pose une question qui contient « prunier ».",
+      "consigne": "Emploie « prunier » dans une phrase de verger.",
       "exemples": [
-        "Quelques arbres, des amandiers, des pruniers et des abricotiers montraient leurs têtes grêles çà et là, dans cet enclos.",
-        "Le fruit du prunier est la prune."
+        "Au printemps, le prunier du jardin se couvre de fleurs blanches.",
+        "Cette commode est en prunier, un bois fin au grain serré.",
+        "Le prunier pourpre de l’allée garde ses feuilles violettes tout l’été."
       ]
     }
   },
   {
     "mot": "quatrième",
-    "nature": "nom masculin",
+    "nature": "adjectif numéral et nom",
     "registre": "courant",
-    "definition": "Élément ordinal, correspondant au cardinal quatre.",
-    "etymologie": "Dérivé de quatre, avec le suffixe -ième.",
+    "definition": "1. Adjectif ordinal : qui occupe le rang quatre dans une série (le quatrième étage, quatrième de la course) ; 2. Nom féminin : classe du collège, la troisième du secondaire (être en quatrième) ; 3. Quatrième de couverture : revers d’un livre, où figure le résumé ; 4. Quatrième vitesse : rapport de boîte de vitesses (enclencher la quatrième) ; en quatrième vitesse (familier) : très rapidement ; 5. Nom masculin : étage situé au rang quatre (habiter au quatrième) ; 6. Nom masculin : joueur qui complète une partie à quatre (faire le quatrième au bridge) ; 7. Nom masculin : fraction égale à un quart (un quatrième de la somme).",
+    "etymologie": "xiiie siècle. Dérivé de quatre, avec le suffixe -ième.",
     "exemples": [
-      "La liste des élèves du quatrième niveau est un peu longue.",
-      "La troisième maison est plus grande que les quatrième et cinquième."
+      "Elle a terminé quatrième de la course, à une seconde du podium.",
+      "Mon fils entre en quatrième à la rentrée prochaine.",
+      "Le résumé figure sur la quatrième de couverture.",
+      "Sur l’autoroute, il a enclenché la quatrième.",
+      "Elle a plié ses valises en quatrième vitesse et filé.",
+      "Ils habitent au quatrième, sans ascenseur.",
+      "Il me manque un quatrième pour faire un bridge ce soir.",
+      "Chacun des quatre héritiers recevra un quatrième de la somme."
     ],
     "bluffs": [
-      "Parallélogramme qui a ses quatre angles droits.",
-      "Godet où l’on prend de l’encre avec la plume et qu’on appelle plus ordinairement encrier."
+      "Qui est composé de quatre éléments distincts réunis.",
+      "Qui revient tous les quatre ans, comme une olympiade."
     ],
     "voisins": [
       {
-        "mot": "composite",
-        "nuance": "Architecture composée d’éléments de plusieurs ordres."
+        "mot": "quart",
+        "nuance": "Fraction égale à une part sur quatre."
       },
       {
-        "mot": "fluorure",
-        "nuance": "Composé binaire du fluor avec d’autres éléments."
+        "mot": "troisième",
+        "nuance": "Qui précède immédiatement le quatrième dans une série."
+      },
+      {
+        "mot": "cinquième",
+        "nuance": "Qui suit immédiatement le quatrième dans une série."
       }
     ],
     "trous": [
       {
-        "phrase": "La liste des élèves {élément ordinal, correspondant au cardinal quatre} niveau est un peu longue.",
+        "phrase": "Elle a terminé {à la place qui suit la troisième} de la course, à une seconde du podium.",
         "options": [
-          "du composite",
-          "du quatrième",
-          "du fluorure"
+          "quatrième",
+          "première",
+          "dernière"
         ],
-        "reponse": "du quatrième",
-        "explication": "Élément ordinal, correspondant au cardinal quatre."
+        "reponse": "quatrième",
+        "explication": "Quatrième désigne le rang quatre dans une série."
       }
     ],
     "defi": {
-      "consigne": "Invente un dialogue où apparaît « quatrième ».",
+      "consigne": "Emploie « quatrième » dans trois sens différents.",
       "exemples": [
-        "La troisième maison est plus grande que les quatrième et cinquième.",
-        "La liste des élèves du quatrième niveau est un peu longue."
+        "Mon fils entre en quatrième à la rentrée prochaine.",
+        "Le résumé figure sur la quatrième de couverture.",
+        "Elle a plié ses valises en quatrième vitesse et filé."
       ]
     }
   },
@@ -1411,43 +1646,49 @@
     "mot": "randonneur",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Marcheur qui pratique la randonnée, qui fait une randonnée.",
-    "etymologie": "De randonner avec le suffixe -eur.",
+    "definition": "1. Personne qui fait ou pratique la randonnée à pied ; 2. Par extension, celui qui randonne autrement qu’à pied (randonneur à ski, à cheval, à vélo) ; 3. Cyclisme : vélo conçu pour la randonnée, avec garde-boue et porte-bagages.",
+    "etymologie": "xxe siècle. Dérivé de randonner.",
     "exemples": [
-      "La fissure dans la roche a servi d’abri au randonneur.",
-      "Les randonneurs étaient pratiquement gelés quand on les a trouvés."
+      "Les randonneurs ont fait halte au refuge avant de basculer dans la vallée.",
+      "Un randonneur à ski a déclenché une petite avalanche.",
+      "Il a équipé son randonneur de garde-boue et d’un porte-bagages."
     ],
     "bluffs": [
-      "Personne qui campe, qui pratique le camping.",
-      "Celui, entreprise ou particulier, qui entreprend de faire la fourniture de marchandises, de denrées ou celui chez qui on se les procure."
+      "Personne qui conduit un véhicule tout-terrain sur des pistes de sable.",
+      "Guide qui mène des troupeaux vers les pâturages d’été."
     ],
     "voisins": [
       {
-        "mot": "démarreur",
-        "nuance": "Appareil servant à mettre en marche un propulseur ou un moteur."
+        "mot": "marcheur",
+        "nuance": "Personne qui marche, sans l’idée d’itinéraire balisé."
       },
       {
-        "mot": "golfeur",
-        "nuance": "Personne qui pratique le golf."
+        "mot": "promeneur",
+        "nuance": "Personne qui se promène, pour un moment et sans effort sportif."
+      },
+      {
+        "mot": "alpiniste",
+        "nuance": "Personne qui pratique l’ascension des montagnes, avec cordes et matériel technique."
       }
     ],
     "trous": [
       {
-        "phrase": "La fissure dans la roche a servi d’abri {marcheur qui pratique la randonnée, qui fait une randonnée}.",
+        "phrase": "Les {personnes qui pratiquent la randonnée} ont fait halte au refuge avant de basculer dans la vallée.",
         "options": [
-          "au démarreur",
-          "au golfeur",
-          "au randonneur"
+          "randonneurs",
+          "bergers",
+          "pêcheurs"
         ],
-        "reponse": "au randonneur",
-        "explication": "Marcheur qui pratique la randonnée, qui fait une randonnée."
+        "reponse": "randonneurs",
+        "explication": "Les randonneurs sont ceux qui pratiquent la randonnée."
       }
     ],
     "defi": {
-      "consigne": "Écris une phrase avec « randonneur » dans un contexte différent.",
+      "consigne": "Emploie « randonneur » dans une phrase de reportage.",
       "exemples": [
-        "Les randonneurs étaient pratiquement gelés quand on les a trouvés.",
-        "La fissure dans la roche a servi d’abri au randonneur."
+        "Les randonneurs ont fait halte au refuge avant de basculer dans la vallée.",
+        "Un randonneur à ski a déclenché une petite avalanche.",
+        "Il a équipé son randonneur de garde-boue et d’un porte-bagages."
       ]
     }
   },
@@ -1455,43 +1696,59 @@
     "mot": "résistance",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Qualité par laquelle un corps résiste à l’action d’un autre corps.",
-    "etymologie": "Du latin resistentia, du verbe resistere (« résister »), composé du préfixe re- et de sistere (« élever »).",
+    "definition": "1. Capacité d’un matériau ou d’un objet à ne pas se déformer ni se rompre sous une contrainte (résistance du béton, résistance des matériaux) ; 2. Capacité d’un être vivant à supporter la fatigue, le froid, la maladie, un traitement (résistance à l’effort, résistance des bactéries aux antibiotiques) ; 3. Fait de s’opposer à une force ou à une attaque (opposer peu de résistance, résistance armée) ; 4. Action de s’opposer à la volonté d’autrui, à un changement (résistance au changement) ; 5. Avec une majuscule, la Résistance : mouvement de lutte contre l’occupant allemand pendant la Seconde Guerre mondiale, et ceux qui en firent partie ; 6. Électricité : propriété d’un conducteur de s’opposer au courant, mesurée en ohms ; composant qui limite ce courant ou qui chauffe (la résistance d’une bouilloire) ; 7. Physique : force qui s’oppose au mouvement d’un corps (résistance de l’air) ; 8. Psychanalyse : force qui fait obstacle à la progression de la cure ; 9. Plat de résistance : plat principal d’un repas ; pièce de résistance : élément le plus important.",
+    "etymologie": "xiiie siècle. Emprunté du latin chrétien resistentia, de même sens, dérivé de resistere, « s’arrêter, tenir tête, résister ».",
     "exemples": [
-      "Le mouvement de résistance est entré dans la clandestinité.",
-      "L’ohm est l’unité de mesure de résistance électrique."
+      "Les ingénieurs testent la résistance de la poutre avant de l’installer.",
+      "Cette coureuse est connue pour sa résistance à la fatigue.",
+      "La garnison n’a opposé qu’une faible résistance à l’assaut.",
+      "Toute réforme se heurte à la résistance de ceux qui craignent le changement.",
+      "Son grand-père est entré dans la Résistance dès l’automne 1940.",
+      "La résistance de la bouilloire a grillé : l’eau ne chauffe plus.",
+      "Le cycliste se penche pour réduire la résistance de l’air.",
+      "En séance, le patient a manifesté une résistance : il évitait toujours le même souvenir.",
+      "Comme plat de résistance, la cuisinière a servi un gigot d’agneau."
     ],
     "bluffs": [
-      "Art de corriger ou de prévenir, surtout chez les enfants, les difformités du corps.",
-      "État d’un corps qui manifeste les phénomènes de l’électricité dite négative."
+      "Fait de demeurer à un endroit précis pendant une longue durée sans en bouger.",
+      "Action de remettre à plus tard une décision importante."
     ],
     "voisins": [
       {
-        "mot": "corpulence",
-        "nuance": "Ampleur plus ou moins considérable du corps."
+        "mot": "endurance",
+        "nuance": "Capacité à soutenir un effort dans la durée."
       },
       {
-        "mot": "complétude",
-        "nuance": "Qualité d’un espace métrique complet, ou d’un espace vectoriel normé complet."
+        "mot": "robustesse",
+        "nuance": "Solidité, aptitude à ne pas casser ni tomber malade."
+      },
+      {
+        "mot": "opposition",
+        "nuance": "Fait de s’opposer à quelque chose ou à quelqu’un."
+      },
+      {
+        "mot": "soumission",
+        "nuance": "Contraire de résistance : fait de céder sans lutter."
       }
     ],
     "trous": [
       {
-        "phrase": "Le mouvement de {qualité par laquelle un corps résiste à l’action d’un autre corps} est entré dans la clandestinité.",
+        "phrase": "Les ingénieurs testent {la capacité à ne pas se rompre sous la contrainte} de la poutre avant de l’installer.",
         "options": [
-          "résistance",
-          "corpulence",
-          "complétude"
+          "la résistance",
+          "la hauteur",
+          "la facture"
         ],
-        "reponse": "résistance",
-        "explication": "Qualité par laquelle un corps résiste à l’action d’un autre corps."
+        "reponse": "la résistance",
+        "explication": "La résistance d’un matériau est sa capacité à ne pas se rompre sous une contrainte."
       }
     ],
     "defi": {
-      "consigne": "Glisse « résistance » dans une lettre à un ami.",
+      "consigne": "Emploie « résistance » dans trois sens différents.",
       "exemples": [
-        "L’ohm est l’unité de mesure de résistance électrique.",
-        "Le mouvement de résistance est entré dans la clandestinité."
+        "Les ingénieurs testent la résistance de la poutre avant de l’installer.",
+        "Son grand-père est entré dans la Résistance dès l’automne 1940.",
+        "La résistance de la bouilloire a grillé : l’eau ne chauffe plus."
       ]
     }
   },
@@ -1499,87 +1756,105 @@
     "mot": "reste",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Le solde d’une transaction monétaire.",
-    "etymologie": "Déverbal de rester.",
+    "definition": "1. Ce qui subsiste d’un tout dont une partie a été consommée ou a disparu (un reste de tarte) ; 2. Au pluriel, ce qui n’a pas été mangé lors d’un repas ; les restes d’un mort : sa dépouille, ses ossements ; 3. Ce qui subsiste d’une chose passée, trace ou vestige (un reste de tendresse, des restes de splendeur) ; 4. Le reste : l’autre partie d’un ensemble, tout ce qui n’est pas ce dont on parle (le reste du monde, le reste de la famille) ; 5. Solde d’une somme encore due (payer le reste à la livraison) ; 6. Mathématiques : ce qui demeure du dividende dans une division non exacte ; 7. Locutions adverbiales : au reste, du reste (d’ailleurs, en outre) ; de reste (plus qu’il n’en faut) ; 8. Ne pas demander son reste : partir promptement, par crainte de ce qui pourrait arriver ; 9. Familier : avoir de beaux restes, avoir gardé malgré l’âge une part de beauté ou de talent.",
+    "etymologie": "xiiie siècle. Déverbal de rester.",
     "exemples": [
-      "Voilà une pièce de vingt francs, payez-vous et rendez-moi le reste.",
-      "Je ne veux pas passer le reste de ma vie à le regretter."
+      "Je termine le reste de la tarte avant qu’elle ne sèche.",
+      "On a mangé les restes de la veille pour le déjeuner.",
+      "Elle garde un reste de tendresse pour son premier amour.",
+      "Je m’occupe de la vaisselle, tu t’occupes du reste.",
+      "Je te donne cent euros maintenant et le reste à la livraison.",
+      "Dans la division de dix-sept par cinq, le quotient est trois et le reste est deux.",
+      "Ce film est long ; du reste, la salle était à moitié vide.",
+      "Voyant arriver le chien, le voleur n’a pas demandé son reste.",
+      "À soixante-dix ans, elle a de beaux restes."
     ],
     "bluffs": [
-      "Transcription de données vers un format ou un protocole codé.",
-      "Tout ce qui permet de transformer un acteur pour interpréter un rôle."
+      "Action de demeurer dans un lieu plus longtemps que prévu.",
+      "Partie la plus précieuse d’un tout, que l’on garde pour la fin."
     ],
     "voisins": [
       {
-        "mot": "colis",
-        "nuance": "Tout objet remis à une entreprise de transport."
+        "mot": "reliquat",
+        "nuance": "Ce qui reste d’une somme après un règlement."
       },
       {
-        "mot": "bananier",
-        "nuance": "Cargo spécialement équipé pour le transport des bananes."
+        "mot": "vestige",
+        "nuance": "Trace d’une chose passée ou détruite."
+      },
+      {
+        "mot": "solde",
+        "nuance": "Somme qui reste à payer ou à toucher pour clore un compte."
       }
     ],
     "trous": [
       {
-        "phrase": "Voilà une pièce de vingt francs, payez-vous et rendez-moi {le solde d’une transaction monétaire}.",
+        "phrase": "Dans la division de dix-sept par cinq, le quotient est trois et {ce qui demeure du dividende} est deux.",
         "options": [
-          "le colis",
           "le reste",
-          "le bananier"
+          "le produit",
+          "la somme"
         ],
         "reponse": "le reste",
-        "explication": "Le solde d’une transaction monétaire."
+        "explication": "Le reste d’une division est ce qui demeure du dividende."
       }
     ],
     "defi": {
-      "consigne": "Emploie « reste » dans un titre de presse.",
+      "consigne": "Emploie « reste » dans trois sens différents.",
       "exemples": [
-        "Je ne veux pas passer le reste de ma vie à le regretter.",
-        "Voilà une pièce de vingt francs, payez-vous et rendez-moi le reste."
+        "Je termine le reste de la tarte avant qu’elle ne sèche.",
+        "Dans la division de dix-sept par cinq, le quotient est trois et le reste est deux.",
+        "À soixante-dix ans, elle a de beaux restes."
       ]
     }
   },
   {
     "mot": "retraité",
-    "nature": "nom masculin",
+    "nature": "nom masculin et adjectif",
     "registre": "courant",
-    "definition": "Personne à la retraite.",
-    "etymologie": "De retraite.",
+    "definition": "1. Nom : personne qui a cessé son activité professionnelle et perçoit une pension de retraite ; 2. Adjectif : qui est à la retraite (elle est retraitée depuis juin) ; 3. Adjectif, technique : qui a subi un retraitement (combustible nucléaire retraité).",
+    "etymologie": "Dérivé de retraite, avec le suffixe -é.",
     "exemples": [
-      "Dans vingt-cinq ans, il y aura un retraité pour deux personnes en activité.",
-      "Le retraité bat en retraite."
+      "Mon voisin, un retraité actif, anime l’atelier de menuiserie du village.",
+      "Elle est retraitée depuis juin et ne se lève plus avant huit heures.",
+      "Le combustible retraité est réutilisé dans certains réacteurs."
     ],
     "bluffs": [
-      "Substance ou appareil destiné à repousser des animaux.",
-      "Personne qui répare."
+      "Employé qui reçoit une formation en vue d’un nouveau poste.",
+      "Soldat qui bat en retraite pendant un combat."
     ],
     "voisins": [
       {
-        "mot": "recoin",
-        "nuance": "Coin plus caché, moins en vue."
+        "mot": "pensionné",
+        "nuance": "Qui touche une pension, de retraite ou d’invalidité."
       },
       {
-        "mot": "rein",
-        "nuance": "Partie d’une voûte ou d’un arc comprise entre la portée et le sommet."
+        "mot": "senior",
+        "nuance": "Personne âgée, sans référence à son statut professionnel."
+      },
+      {
+        "mot": "actif",
+        "nuance": "Contraire de retraité : qui exerce encore un emploi."
       }
     ],
     "trous": [
       {
-        "phrase": "Dans vingt-cinq ans, il y aura {personne à la retraite} pour deux personnes en activité.",
+        "phrase": "Mon voisin, {personne qui a cessé son activité et touche une pension} actif, anime l’atelier de menuiserie du village.",
         "options": [
-          "un recoin",
           "un retraité",
-          "un rein"
+          "un apprenti",
+          "un stagiaire"
         ],
         "reponse": "un retraité",
-        "explication": "Personne à la retraite."
+        "explication": "Le retraité est la personne qui a cessé de travailler et touche une pension."
       }
     ],
     "defi": {
-      "consigne": "Pose une question qui contient « retraité ».",
+      "consigne": "Emploie « retraité » dans une phrase sur la vie quotidienne.",
       "exemples": [
-        "Le retraité bat en retraite.",
-        "Dans vingt-cinq ans, il y aura un retraité pour deux personnes en activité."
+        "Mon voisin, un retraité actif, anime l’atelier de menuiserie du village.",
+        "Elle est retraitée depuis juin et ne se lève plus avant huit heures.",
+        "Le combustible retraité est réutilisé dans certains réacteurs."
       ]
     }
   },
@@ -1587,87 +1862,98 @@
     "mot": "sérigraphie",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Procédé d’impression au pochoir utilisant un écran de soie ou de nylon.",
-    "etymologie": "Du latin sericum (« soie ») avec le suffixe -graphie.",
+    "definition": "1. Procédé d’impression au pochoir qui utilise un écran de soie ou de nylon, l’encre ne traversant que les zones perméables ; 2. Image, estampe obtenue par ce procédé (une sérigraphie de Warhol) ; 3. Marquage imprimé de cette façon sur un objet (la sérigraphie d’une bouteille).",
+    "etymologie": "xixe siècle. Composé de séri-, tiré du latin serica (« vêtements de soie »), et de -graphie, tiré du grec graphein (« écrire, décrire »).",
     "exemples": [
-      "La sérigraphie est utilisée pour les objets en volume, ou des supports non flexibles.",
-      "C’est une sérigraphie."
+      "L’atelier utilise la sérigraphie pour imprimer ses affiches en grande série.",
+      "Il a accroché au salon une sérigraphie de Warhol, signée et numérotée.",
+      "La sérigraphie du logo s’est effacée à force de passer la bouteille au lave-vaisselle."
     ],
     "bluffs": [
-      "Intervention d’un élément extérieur dans un problème, une situation, un processus.",
-      "Machine utilisée pour fabriquer le béton qui comprend une cuve tournante pour le malaxer."
+      "Technique de dessin au trait sur papier calque à l’aide d’un stylo à encre.",
+      "Photographie obtenue à partir d’un écran de télévision ou d’ordinateur."
     ],
     "voisins": [
       {
-        "mot": "surimpression",
-        "nuance": "Impression superposée d’un motif sur une surface déjà imprimée."
+        "mot": "pochoir",
+        "nuance": "Plaque découpée par laquelle on fait passer la peinture ou l’encre."
       },
       {
-        "mot": "subvention",
-        "nuance": "Secours d’argent, subside exigé ou accordé pour subvenir dans un cas pressant à une dépense imprévue de l’État."
+        "mot": "lithographie",
+        "nuance": "Impression à partir d’une pierre ou d’une plaque plane."
+      },
+      {
+        "mot": "estampe",
+        "nuance": "Image imprimée à partir d’une matrice gravée ou préparée."
       }
     ],
     "trous": [
       {
-        "phrase": "{procédé d’impression au pochoir utilisant un écran de soie ou de nylon} est utilisée pour les objets en volume, ou des supports non flexibles.",
+        "phrase": "L’atelier utilise {l’impression au pochoir à travers un écran} pour imprimer ses affiches en grande série.",
         "options": [
-          "La surimpression",
-          "La sérigraphie",
-          "La subvention"
+          "la sérigraphie",
+          "la reliure",
+          "la dorure"
         ],
-        "reponse": "La sérigraphie",
-        "explication": "Procédé d’impression au pochoir utilisant un écran de soie ou de nylon."
+        "reponse": "la sérigraphie",
+        "explication": "La sérigraphie est un procédé d’impression au pochoir à travers un écran."
       }
     ],
     "defi": {
-      "consigne": "Invente un dialogue où apparaît « sérigraphie ».",
+      "consigne": "Emploie « sérigraphie » dans une phrase sur un atelier.",
       "exemples": [
-        "C’est une sérigraphie.",
-        "La sérigraphie est utilisée pour les objets en volume, ou des supports non flexibles."
+        "L’atelier utilise la sérigraphie pour imprimer ses affiches en grande série.",
+        "Il a accroché au salon une sérigraphie de Warhol, signée et numérotée.",
+        "La sérigraphie du logo s’est effacée à force de passer la bouteille au lave-vaisselle."
       ]
     }
   },
   {
     "mot": "signalétique",
-    "nature": "nom féminin",
+    "nature": "adjectif et nom féminin",
     "registre": "courant",
-    "definition": "Ensemble des techniques liées à la présentation graphique d’informations liées à un système complexe.",
-    "etymologie": "De « signal » avec le suffixe adjectival -ique.",
+    "definition": "1. Adjectif : qui contient les informations essentielles d’identification d’une personne ou d’une chose (fiche signalétique) ; 2. Nom féminin : ensemble des panneaux, pictogrammes et repères qui permettent de s’orienter dans un lieu (la signalétique d’un hôpital) ; 3. Bulletin signalétique : périodique qui recense, classées par matières, les notices bibliographiques de travaux récents.",
+    "etymologie": "xixe siècle. Dérivé de signaler.",
     "exemples": [
-      "La signalétique des espaces collectifs.",
-      "La prévention des accidents passe par une signalétique claire et visible."
+      "Le commissariat a rempli une fiche signalétique avec la taille et les empreintes du suspect.",
+      "La signalétique de l’hôpital est si claire qu’on ne s’y perd plus.",
+      "Le bulletin signalétique recensait les articles scientifiques de l’année, classés par discipline."
     ],
     "bluffs": [
-      "Ensemble des termes techniques, d’une science, d’un art ou d’un domaine donné.",
-      "Périphérique informatique destiné à imprimer du texte ou des éléments graphiques sur du papier."
+      "Art de transmettre des messages à distance au moyen de drapeaux ou de lumières.",
+      "Étude de l’origine et de l’évolution des signes d’une écriture ancienne."
     ],
     "voisins": [
       {
-        "mot": "perturbation",
-        "nuance": "Trouble dans le fonctionnement d’un mécanisme ou de tout autre système technique, voire naturel."
+        "mot": "signalement",
+        "nuance": "Description d’une personne permettant de la reconnaître."
       },
       {
-        "mot": "plateforme",
-        "nuance": "Système informatique en ligne offrant diverses fonctions en un tout cohérent partagé entre plusieurs utilisateurs."
+        "mot": "balisage",
+        "nuance": "Pose de repères le long d’un itinéraire."
+      },
+      {
+        "mot": "fléchage",
+        "nuance": "Mise en place de flèches indiquant la direction à suivre."
       }
     ],
     "trous": [
       {
-        "phrase": "{ensemble des techniques liées à la présentation graphique d’informations liées à un système complexe} des espaces collectifs.",
+        "phrase": "{L’ensemble des panneaux et pictogrammes qui permettent de s’orienter} de l’hôpital est si claire qu’on ne s’y perd plus.",
         "options": [
-          "La perturbation",
-          "La plateforme",
-          "La signalétique"
+          "La signalétique",
+          "La topographie",
+          "La comptabilité"
         ],
         "reponse": "La signalétique",
-        "explication": "Ensemble des techniques liées à la présentation graphique d’informations liées à un système complexe."
+        "explication": "La signalétique est l’ensemble des repères qui aident à s’orienter dans un lieu."
       }
     ],
     "defi": {
-      "consigne": "Invente un dialogue où apparaît « signalétique ».",
+      "consigne": "Emploie « signalétique » dans deux sens différents.",
       "exemples": [
-        "La prévention des accidents passe par une signalétique claire et visible.",
-        "La signalétique des espaces collectifs."
+        "Le commissariat a rempli une fiche signalétique avec la taille et les empreintes du suspect.",
+        "La signalétique de l’hôpital est si claire qu’on ne s’y perd plus."
       ]
     }
   },
@@ -1675,43 +1961,51 @@
     "mot": "structurer",
     "nature": "verbe",
     "registre": "courant",
-    "definition": "Donner une structure.",
-    "etymologie": "Dénominal de structure.",
+    "definition": "1. Pourvoir quelque chose d’une structure, l’organiser en un ensemble cohérent (structurer un parti, un essai) ; 2. Pronominal : prendre forme, s’organiser peu à peu (la pensée de l’enfant se structure).",
+    "etymologie": "xixe siècle. Dérivé de structure.",
     "exemples": [
-      "Bien structurer ses révisions permet un travail plus efficace.",
-      "On pourrait discuter des techniques pour structurer efficacement une argumentation."
+      "Il a structuré son mémoire en trois grandes parties.",
+      "Le quartier s’est structuré peu à peu autour de la place du marché."
     ],
     "bluffs": [
-      "Donner l’impression de perdre une partie de son visage.",
-      "Rendre à un fichier sa structure initiale, entretemps réduite par compression pour en optimiser le stockage ou la transmission."
+      "Construire un édifice en élevant des étages successifs de charpente.",
+      "Donner à un texte une forme poétique en l’ornant de figures de style."
     ],
     "voisins": [
       {
-        "mot": "surélever",
-        "nuance": "Donner un surcroît d’élévation, mettre en hauteur."
+        "mot": "organiser",
+        "nuance": "Disposer les éléments en vue d’un but."
       },
       {
-        "mot": "démissionner",
-        "nuance": "Donner sa démission."
+        "mot": "ordonner",
+        "nuance": "Mettre en ordre, dans une suite logique."
+      },
+      {
+        "mot": "charpenter",
+        "nuance": "Donner une solide ossature à une œuvre."
+      },
+      {
+        "mot": "désorganiser",
+        "nuance": "Contraire de structurer : détruire l’ordre existant."
       }
     ],
     "trous": [
       {
-        "phrase": "Bien {donner une structure} ses révisions permet un travail plus efficace.",
+        "phrase": "Il a {organisé en un ensemble cohérent} son mémoire en trois grandes parties.",
         "options": [
-          "surélever",
-          "démissionner",
-          "structurer"
+          "structuré",
+          "abrégé",
+          "relié"
         ],
-        "reponse": "structurer",
-        "explication": "Donner une structure."
+        "reponse": "structuré",
+        "explication": "Structurer, c’est organiser en un ensemble cohérent."
       }
     ],
     "defi": {
-      "consigne": "Emploie « structurer » dans un titre de presse.",
+      "consigne": "Emploie « structurer » dans une phrase sur un projet.",
       "exemples": [
-        "On pourrait discuter des techniques pour structurer efficacement une argumentation.",
-        "Bien structurer ses révisions permet un travail plus efficace."
+        "Il a structuré son mémoire en trois grandes parties.",
+        "Le quartier s’est structuré peu à peu autour de la place du marché."
       ]
     }
   },
@@ -1719,43 +2013,50 @@
     "mot": "suffixe",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Affixe ajouté à la fin d’un mot.",
-    "etymologie": "Emprunté au latin suffixus, participe passé de suffigere (« fixer par dessous »).",
+    "definition": "1. Linguistique : élément placé après le radical pour former un mot dérivé (le suffixe -eur dans chanteur) ; 2. Chimie : terminaison d’un nom de la nomenclature, qui indique la famille du composé (-ol pour un alcool) ; 3. Informatique : partie finale d’un nom de fichier qui en indique le format (.pdf) ; 4. Psychologie cognitive : effet de suffixe, mot prononcé à la fin d’une liste, qui gêne le rappel des derniers éléments.",
+    "etymologie": "xixe siècle. Emprunté du latin suffixus, participe passé de suffigere, « fixer par en dessous », composé de sub (« sous ») et figere (« ficher, fixer »).",
     "exemples": [
-      "Le suffixe est l’affixe ajouté à la fin d’un mot pour modifier son sens ou sa fonction.",
-      "L’effet de suffixe perturbe le rappel des derniers éléments d’une liste."
+      "Le suffixe « -eur » transforme le verbe « chanter » en nom « chanteur ».",
+      "En chimie, le suffixe « -ol » signale la présence d’une fonction alcool.",
+      "Le suffixe « .pdf » indique le format du fichier.",
+      "Dans l’expérience, ce mot prononcé à la fin de la liste jouait le rôle d’un suffixe et gênait le rappel."
     ],
     "bluffs": [
-      "Génie, prodige.",
-      "Fabricant de sucre."
+      "Mot placé à la fin d’une lettre pour saluer son destinataire.",
+      "Signe de ponctuation qui marque la fin d’une phrase interrogative."
     ],
     "voisins": [
       {
-        "mot": "cercueil",
-        "nuance": "Bière légère à laquelle on ajoute un peu de coca."
+        "mot": "préfixe",
+        "nuance": "Contraire de suffixe : élément placé avant le radical."
       },
       {
-        "mot": "dopage",
-        "nuance": "Ajout de petites quantités d’éléments, appelées impuretés, à un semi-conducteur pour en modifier les caractéristiques."
+        "mot": "affixe",
+        "nuance": "Élément ajouté au radical, avant ou après, pour former un mot."
+      },
+      {
+        "mot": "terminaison",
+        "nuance": "Partie finale d’un mot, variable selon la grammaire."
       }
     ],
     "trous": [
       {
-        "phrase": "{affixe ajouté à la fin d’un mot} est l’affixe ajouté à la fin d’un mot pour modifier son sens ou sa fonction.",
+        "phrase": "Le {élément ajouté après le radical d’un mot} « -eur » transforme le verbe « chanter » en nom « chanteur ».",
         "options": [
-          "Le cercueil",
-          "Le dopage",
-          "Le suffixe"
+          "suffixe",
+          "préfixe",
+          "radical"
         ],
-        "reponse": "Le suffixe",
-        "explication": "Affixe ajouté à la fin d’un mot."
+        "reponse": "suffixe",
+        "explication": "Le suffixe est un élément ajouté après le radical."
       }
     ],
     "defi": {
-      "consigne": "Écris une phrase avec « suffixe » dans un contexte différent.",
+      "consigne": "Emploie « suffixe » dans une phrase de grammaire.",
       "exemples": [
-        "L’effet de suffixe perturbe le rappel des derniers éléments d’une liste.",
-        "Le suffixe est l’affixe ajouté à la fin d’un mot pour modifier son sens ou sa fonction."
+        "Le suffixe « -eur » transforme le verbe « chanter » en nom « chanteur ».",
+        "En chimie, le suffixe « -ol » signale la présence d’une fonction alcool.",
+        "Le suffixe « .pdf » indique le format du fichier."
       ]
     }
   }
