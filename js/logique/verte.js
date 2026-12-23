@@ -57,7 +57,7 @@ export const categories = {
     "baratiner", "barbouze", "barouf", "bastringue", "bataclan",
     "bicoque", "bistrot", "biture", "blair", "blinde",
     "bobard", "bosser", "boucan", "bouffe", "bouffer",
-    "boulot", "bourré", "chtouille", "brailler", "bâfrer", "cafarder",
+    "boulot", "bourré", "chiasse", "chtouille", "brailler", "bâfrer", "cafarder",
     "cagnard", "caisse", "cambuse", "camelote", "carabistouille",
     "casquer", "casser les couilles", "castagne", "causer", "chaparder",
     "chiader", "chiant", "chicot", "chier", "chiper",
