@@ -1,24 +1,24 @@
 """Consulte le Dictionnaire de l'Académie française (9e éd.) : python tools/lots/academie.py mot [mot...]
 Affiche l'adresse de l'article et son texte (tous les sens). Sert à contrôler définitions et étymologies."""
-import html, re, sys, urllib.parse, urllib.request
+import html, json, re, sys, urllib.parse, urllib.request
 
 BASE = "https://www.dictionnaire-academie.fr/"
 UA = {"User-Agent": "Mozilla/5.0"}
 
-class _Pas(urllib.request.HTTPRedirectHandler):
-    def redirect_request(self, *a, **k):
-        return None
+def choisir(resultats, mot):
+    """Références des articles (9e ou 10e éd.) dont l'entrée est exactement le mot, homonymes compris."""
+    refs = []
+    for r in resultats:
+        entree = re.split(r",| \(", r.get("label", ""))[0].strip().casefold()
+        m = re.search(r"article/((?:A9|B0)\w+)", r.get("url", ""))
+        if m and entree == mot.strip().casefold():
+            refs.append(m.group(1))
+    return refs
 
-def article(mot):
+def chercher(mot):
     data = urllib.parse.urlencode({"term": mot, "options": 1}).encode()
-    op = urllib.request.build_opener(_Pas)
-    try:
-        op.open(urllib.request.Request(BASE + "search", data, UA), timeout=20)
-        return None
-    except urllib.error.HTTPError as e:
-        loc = e.headers.get("Location") or ""
-    m = re.search(r"article/((?:A9|B0)\w+)", loc)
-    return m.group(1) if m else None
+    req = urllib.request.Request(BASE + "search", data, {**UA, "X-Requested-With": "XMLHttpRequest", "Accept": "application/json"})
+    return json.load(urllib.request.urlopen(req, timeout=20)).get("result", [])
 
 def texte(ref):
     h = urllib.request.urlopen(urllib.request.Request(BASE + "article/" + ref, headers=UA), timeout=20).read().decode("utf-8", "replace")
@@ -32,8 +32,11 @@ def texte(ref):
 
 if __name__ == "__main__":
     for mot in sys.argv[1:]:
-        ref = article(mot)
-        if not ref:
-            print(f"## {mot} : introuvable\n")
+        resultats = chercher(mot)
+        refs = choisir(resultats, mot)
+        if not refs:
+            proches = ", ".join(r.get("label", "") for r in resultats[:6])
+            print(f"## {mot} : introuvable" + (f" (entrées proches : {proches})" if proches else "") + "\n")
             continue
-        print(f"## {mot} — {BASE}article/{ref}\n{texte(ref)[:14000]}\n")
+        for ref in refs:
+            print(f"## {mot} — {BASE}article/{ref}\n{texte(ref)[:14000]}\n")
