@@ -3,43 +3,49 @@
     "mot": "about",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Extrémité par laquelle une pièce de charpente, de menuiserie ou de métal est assemblée avec une autre.",
-    "etymologie": "Du verbe abouter.",
+    "definition": "1. (technique) Extrémité d’une pièce de bois, de métal, destinée à être jointe à une autre. 2. (technique) Bout par lequel une tringle ou un tirant de fer se fixe à quelque chose. 3. (papeterie, histoire des techniques, rare) Base du cylindre qui broie les chiffons pour faire le papier. 4. (mines, rare) Ouvrier chargé d’entretenir et de réparer les puits de mine et leurs installations.",
+    "etymologie": "XIIIe siècle. Déverbal d’abouter, « joindre bout à bout ».",
     "exemples": [
-      "Moi attendre vous autres dans le grève, near about, dépêchez-vous!",
-      "About, le plus bruyant de tous, pourrait bien être déjà en voie de dessiccation."
+      "Le charpentier taille l’about de la poutre avant de l’assembler au poteau.",
+      "L’about du tirant de fer est ancré dans le mur de la vieille grange.",
+      "Au moulin à papier, le guide montre l’about, sous le cylindre qui broyait les chiffons.",
+      "Son grand-père était about à la mine et descendait chaque matin vérifier le puits."
     ],
     "bluffs": [
-      "Pièce de métal que l’on remettait lors d’une séance, d’une assemblée, aux personnes présentes, et qui leur permettait de toucher une indemnité.",
-      "Jeu de patience composé de petites pièces à contours irréguliers que l’on doit assembler pour reconstituer une image."
+      "Cheville de bois que l’on chasse dans un trou pour bloquer un assemblage.",
+      "Entaille pratiquée au milieu d’une poutre pour y loger une solive."
     ],
     "voisins": [
       {
-        "mot": "aboi",
-        "nuance": "Dernière extrémité."
+        "mot": "embout",
+        "nuance": "Garniture que l’on fixe au bout d’un objet, et non le bout de la pièce elle-même."
       },
       {
-        "mot": "embout",
-        "nuance": "Extrémité d’une chose."
+        "mot": "tenon",
+        "nuance": "Partie saillante taillée pour entrer dans une mortaise."
+      },
+      {
+        "mot": "extrémité",
+        "nuance": "Terme général, sans idée d’assemblage."
       }
     ],
     "trous": [
       {
-        "phrase": "Moi attendre vous autres dans le grève, near {extrémité par laquelle une pièce de charpente, de menuiserie ou de métal est assemblée avec une autre}, dépêchez-vous!",
+        "phrase": "Le charpentier taille l’{bout destiné à l’assemblage} de la poutre avant de l’assembler au poteau.",
         "options": [
           "about",
-          "aboi",
-          "embout"
+          "embout",
+          "moyeu"
         ],
         "reponse": "about",
-        "explication": "Extrémité par laquelle une pièce de charpente, de menuiserie ou de métal est assemblée avec une autre."
+        "explication": "L’about est le bout d’une pièce destiné à être joint à une autre."
       }
     ],
     "defi": {
-      "consigne": "Utilise « about » dans le récit d’un souvenir.",
+      "consigne": "Emploie « about » en décrivant un travail de charpente.",
       "exemples": [
-        "About, le plus bruyant de tous, pourrait bien être déjà en voie de dessiccation.",
-        "Moi attendre vous autres dans le grève, near about, dépêchez-vous!"
+        "Le charpentier taille l’about de la poutre avant de l’assembler au poteau.",
+        "L’about du tirant de fer est ancré dans le mur de la vieille grange."
       ]
     }
   },
@@ -47,43 +53,47 @@
     "mot": "arboré",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Planté d’arbres.",
-    "etymologie": "Participe passé adjectivé d’arborer.",
+    "definition": "1. Planté d’arbres, en parlant d’un terrain, d’un quartier, d’un parc. 2. Porté, montré ostensiblement ; hissé, déployé (participe passé d’arborer).",
+    "etymologie": "Participe passé d’arborer, emprunté à l’italien arborare, « dresser un mât » ; au sens 1, rapproché d’arbre (latin arbor).",
     "exemples": [
-      "Le parc est bien arboré.",
-      "Paradis a arboré pour manger un bonnet de police."
+      "Nous cherchons une maison avec un jardin arboré où les enfants pourront jouer à l’ombre.",
+      "L’insigne arboré au revers de sa veste ne laissait aucun doute sur ses convictions."
     ],
     "bluffs": [
-      "Se dit d’une plante sans tige ou dont la tige est très raccourcie, ce qui n’exclut pas l’existence d’une hampe florale.",
-      "Qui a été adapté avec précision."
+      "Se dit d’un terrain couvert seulement d’herbes et de buissons bas.",
+      "Se dit d’un dessin dont les traits se ramifient comme un réseau de veines."
     ],
     "voisins": [
       {
-        "mot": "ardoisier",
-        "nuance": "Qui a la même structure que l’ardoise."
+        "mot": "boisé",
+        "nuance": "Couvert de bois, de façon plus dense qu’un terrain arboré."
       },
       {
-        "mot": "atténué",
-        "nuance": "Rendu moins prononcé."
+        "mot": "ombragé",
+        "nuance": "Qui offre de l’ombre, pas forcément grâce à des arbres."
+      },
+      {
+        "mot": "dénudé",
+        "nuance": "Contraire : sans arbres ni végétation."
       }
     ],
     "trous": [
       {
-        "phrase": "Le parc est bien {planté d’arbres}.",
+        "phrase": "Nous cherchons une maison avec un jardin {planté d’arbres} où les enfants pourront jouer à l’ombre.",
         "options": [
-          "ardoisier",
+          "goudronné",
           "arboré",
-          "atténué"
+          "clôturé"
         ],
         "reponse": "arboré",
-        "explication": "Planté d’arbres."
+        "explication": "Un jardin arboré est planté d’arbres."
       }
     ],
     "defi": {
-      "consigne": "Emploie « arboré » en racontant la fin d’une journée.",
+      "consigne": "Utilise « arboré » pour décrire un lieu où il fait bon se promener.",
       "exemples": [
-        "Paradis a arboré pour manger un bonnet de police.",
-        "Le parc est bien arboré."
+        "Nous cherchons une maison avec un jardin arboré où les enfants pourront jouer à l’ombre.",
+        "L’insigne arboré au revers de sa veste ne laissait aucun doute sur ses convictions."
       ]
     }
   },
@@ -91,43 +101,47 @@
     "mot": "bleui",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Qui est devenu bleu.",
-    "etymologie": "Participe passé du verbe bleuir.",
+    "definition": "1. Devenu ou rendu bleu ou bleuâtre. 2. (métallurgie) Se dit d’un acier que l’on a chauffé jusqu’à ce que sa surface prenne une teinte bleue.",
+    "etymologie": "Participe passé de bleuir, dérivé de bleu.",
     "exemples": [
-      "Elle en avait le corps bleui, zébré d’éraflures et de contusions.",
-      "La vision de la Morgue, d’un corps ballonné et bleui par l’eau du fleuve, lui fit horreur."
+      "Son pouce, coincé dans la portière, est tout bleui.",
+      "L’horloger choisit des aiguilles en acier bleui pour ce cadran blanc."
     ],
     "bluffs": [
-      "Qui est devenu vil.",
-      "Qui est devenu maigre."
+      "Devenu pâle jusqu’à perdre toute couleur.",
+      "Qui a pris une teinte verdâtre au contact de l’humidité."
     ],
     "voisins": [
       {
-        "mot": "gourd",
-        "nuance": "Qui est devenu comme perclus par le froid."
+        "mot": "bleuâtre",
+        "nuance": "Qui tire sur le bleu, sans idée d’un changement."
       },
       {
-        "mot": "terni",
-        "nuance": "Devenu terne."
+        "mot": "violacé",
+        "nuance": "Qui tire sur le violet, comme une peau saisie par le froid."
+      },
+      {
+        "mot": "livide",
+        "nuance": "D’une pâleur plombée."
       }
     ],
     "trous": [
       {
-        "phrase": "Elle en avait le corps {qui est devenu bleu}, zébré d’éraflures et de contusions.",
+        "phrase": "Son pouce, coincé dans la portière, est tout {devenu bleu}.",
         "options": [
-          "gourd",
-          "terni",
+          "gercé",
+          "blanchi",
           "bleui"
         ],
         "reponse": "bleui",
-        "explication": "Qui est devenu bleu."
+        "explication": "Bleui signifie devenu bleu."
       }
     ],
     "defi": {
-      "consigne": "Pose une question qui contient « bleui ».",
+      "consigne": "Emploie « bleui » en racontant une matinée glaciale.",
       "exemples": [
-        "La vision de la Morgue, d’un corps ballonné et bleui par l’eau du fleuve, lui fit horreur.",
-        "Elle en avait le corps bleui, zébré d’éraflures et de contusions."
+        "Son pouce, coincé dans la portière, est tout bleui.",
+        "L’horloger choisit des aiguilles en acier bleui pour ce cadran blanc."
       ]
     }
   },
@@ -135,43 +149,47 @@
     "mot": "brainstorming",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Technique de groupe visant à produire le maximum d’idées sur un thème donné, les participants s’interdisant dans un premier temps de les critiquer.",
-    "etymologie": "De l’anglais brainstorming, lui-même composé de brain (« cerveau ») et de storming (« assaut »).",
+    "definition": "1. (anglicisme) Technique de groupe visant à produire le plus grand nombre d’idées sur un thème donné, sans les critiquer dans un premier temps. 2. (par métonymie) Séance, réunion ou phase de travail consacrée à cette recherche d’idées.",
+    "etymologie": "Mot anglais (américain), composé de brain, « cerveau », et de storming, « assaut ».",
     "exemples": [
-      "Nous sommes simplement en train de faire du brainstorming.",
-      "Ils font régulièrement des séances de brainstorming."
+      "Le formateur nous a appris que le brainstorming interdit de juger les idées pendant qu’elles fusent.",
+      "Après un long brainstorming autour d’un café, nous avons enfin trouvé le nom de l’association."
     ],
     "bluffs": [
-      "Système politique permettant l’expression d’idées divergentes et d’intérêts concurrents, et leur contribution à la prise de décision.",
-      "Picotement qui se produit dans une partie du corps."
+      "Méthode qui consiste à voter à bulletin secret pour départager plusieurs projets.",
+      "Exposé préparé par un seul membre, suivi des questions de l’assemblée."
     ],
     "voisins": [
       {
-        "mot": "versificateur",
-        "nuance": "Celui qui fait des vers, particulièrement celui qui a plus d’habileté technique que d’imagination et de véritable don poétique."
+        "mot": "remue-méninges",
+        "nuance": "Équivalent français recommandé."
       },
       {
-        "mot": "procurateur",
-        "nuance": "Au Moyen Âge et dans les Temps modernes, nom donné, dans les républiques de Venise et de Gênes, à un magistrat investi d’une fonction administrative."
+        "mot": "concertation",
+        "nuance": "Échange destiné à se mettre d’accord, plutôt qu’à inventer."
+      },
+      {
+        "mot": "débat",
+        "nuance": "On y confronte les opinions, ce que la recherche d’idées évite d’abord."
       }
     ],
     "trous": [
       {
-        "phrase": "Nous sommes simplement en train de faire {technique de groupe visant à produire le maximum d’idées sur un thème donné, les participants s’interdisant dans un premier temps de les critiquer}.",
+        "phrase": "Après un long {échange pour trouver des idées} autour d’un café, nous avons enfin trouvé le nom de l’association.",
         "options": [
-          "du versificateur",
-          "du brainstorming",
-          "du procurateur"
+          "brainstorming",
+          "scrutin",
+          "monologue"
         ],
-        "reponse": "du brainstorming",
-        "explication": "Technique de groupe visant à produire le maximum d’idées sur un thème donné, les participants s’interdisant dans un premier temps de les critiquer."
+        "reponse": "brainstorming",
+        "explication": "Le brainstorming est une recherche collective d’idées."
       }
     ],
     "defi": {
-      "consigne": "Utilise « brainstorming » dans le récit d’un souvenir.",
+      "consigne": "Raconte la préparation d’un projet avec « brainstorming ».",
       "exemples": [
-        "Ils font régulièrement des séances de brainstorming.",
-        "Nous sommes simplement en train de faire du brainstorming."
+        "Après un long brainstorming autour d’un café, nous avons enfin trouvé le nom de l’association.",
+        "Le formateur nous a appris que le brainstorming interdit de juger les idées pendant qu’elles fusent."
       ]
     }
   },
@@ -179,43 +197,47 @@
     "mot": "brigantin",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Petit bâtiment à un ou deux mâts, gréé comme un brick, et qui n’a qu’un pont.",
-    "etymologie": "De l’italien brigantino.",
+    "definition": "(marine) Petit navire à un ou deux mâts et à un seul pont, gréé à peu près comme un brick ; à l’origine, il allait à la voile et à la rame.",
+    "etymologie": "XIVe siècle. Emprunté à l’italien brigantino, « petit bâtiment rapide », diminutif de brigante, « celui qui va en troupe ».",
     "exemples": [
-      "Ce fut le brigantin qui commença le feu.",
-      "Les autres, rangés près de la côte de Beauport, ne sont que des brigantins, des caiches, des barques et des flibots."
+      "Le brigantin des corsaires se glissa dans la crique à la tombée de la nuit.",
+      "Au musée de la marine, les enfants admirent la maquette d’un brigantin à deux mâts."
     ],
     "bluffs": [
-      "Colonnade entourant la cour intérieure d’un bâtiment ou disposée autour d’un édifice.",
-      "Artisan qui travaille le bois pour en faire des meubles ou des pièces utiles pour les bâtiments."
+      "Grand navire de guerre à trois ponts, armé de plus de cent canons.",
+      "Barque à fond plat que l’on pousse à la perche dans les marais."
     ],
     "voisins": [
       {
-        "mot": "bordage",
-        "nuance": "Planche, fer ou acier revêtant le corps d’un bâtiment, tant à l’extérieur qu’à l’intérieur."
+        "mot": "brick",
+        "nuance": "Voilier à deux mâts gréés en carré, au gréement voisin."
       },
       {
-        "mot": "traversin",
-        "nuance": "Pièces de bois posées en travers d’une charpente de bâtiment."
+        "mot": "goélette",
+        "nuance": "Voilier à deux mâts dont les voiles sont surtout auriques."
+      },
+      {
+        "mot": "caravelle",
+        "nuance": "Navire des grandes découvertes, plus ancien et plus haut sur l’eau."
       }
     ],
     "trous": [
       {
-        "phrase": "Ce fut {petit bâtiment à un ou deux mâts, gréé comme un brick, et qui n’a qu’un pont} qui commença le feu.",
+        "phrase": "Le {petit voilier à un seul pont} des corsaires se glissa dans la crique à la tombée de la nuit.",
         "options": [
-          "le bordage",
-          "le traversin",
-          "le brigantin"
+          "galion",
+          "brigantin",
+          "chaland"
         ],
-        "reponse": "le brigantin",
-        "explication": "Petit bâtiment à un ou deux mâts, gréé comme un brick, et qui n’a qu’un pont."
+        "reponse": "brigantin",
+        "explication": "Le brigantin est un petit bâtiment rapide à un seul pont."
       }
     ],
     "defi": {
-      "consigne": "Pose une question qui contient « brigantin ».",
+      "consigne": "Emploie « brigantin » dans une histoire de pirates.",
       "exemples": [
-        "Les autres, rangés près de la côte de Beauport, ne sont que des brigantins, des caiches, des barques et des flibots.",
-        "Ce fut le brigantin qui commença le feu."
+        "Le brigantin des corsaires se glissa dans la crique à la tombée de la nuit.",
+        "Au musée de la marine, les enfants admirent la maquette d’un brigantin à deux mâts."
       ]
     }
   },
@@ -223,43 +245,55 @@
     "mot": "châtaigne",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Fruit du châtaignier Artocarpus camansi.",
-    "etymologie": "Du latin castanea (« châtaigne » et « châtaignier »), emprunté au grec ancien κάστανον, kástanon, de même sens.",
+    "definition": "1. Fruit comestible du châtaignier, à écorce brun-rouge, enfermé dans une bogue hérissée de piquants. 2. (par analogie) Châtaigne d’eau : fruit de la macle, et la plante elle-même. 3. (régional) Châtaigne de mer : oursin. 4. (populaire, ironique) Coup de poing. 5. (familier) Décharge électrique. 6. Excroissance cornée à la face interne des membres du cheval et de certains équidés. 7. Couleur brune rappelant celle du fruit. 8. (Antilles) Graine comestible d’un arbre voisin de l’arbre à pain (Artocarpus camansi). 9. (vieilli, rare) Variété ancienne de pomme.",
+    "etymologie": "XIIe siècle. Du latin castanea, qui désignait le fruit et l’arbre, emprunté au grec kastanon.",
     "exemples": [
-      "L’oursin, c’est la châtaigne de mer.",
-      "Quant à la châtaigne, ne la panifions pas, elle si bonne à manger tout simplement cuite à l’eau."
+      "En automne, nous faisons griller des châtaignes dans la cheminée.",
+      "La châtaigne d’eau apporte du croquant à cette poêlée de légumes.",
+      "Pieds nus sur le rocher, il a marché sur une châtaigne de mer.",
+      "Au fond de la cour, le grand lui a collé une châtaigne en pleine figure.",
+      "J’ai pris une châtaigne en touchant ce vieux grille-pain mal isolé.",
+      "Le maréchal-ferrant montre la châtaigne, cette plaque de corne à l’intérieur de la jambe du cheval.",
+      "Elle a choisi un manteau couleur châtaigne.",
+      "En Martinique, on fait bouillir la châtaigne, la graine du châtaignier-pays.",
+      "Dans le vieux verger, il reste un pommier qui donne la pomme appelée châtaigne."
     ],
     "bluffs": [
-      "Lieu, entrepôt où l’on garde, où l’on conserve le fruit.",
-      "Eau-de-vie faite avec ces fruits."
+      "Fruit à coque ronde et ridée du noyer, que l’on casse pour manger ses cerneaux.",
+      "Petit fruit rouge et farineux de l’aubépine."
     ],
     "voisins": [
       {
-        "mot": "caroube",
-        "nuance": "Fruit du caroubier."
+        "mot": "marron",
+        "nuance": "Nom donné aux grosses châtaignes ; le marron d’Inde, lui, n’est pas comestible."
       },
       {
-        "mot": "confiture",
-        "nuance": "Mélange gélifié de sucre, de pulpe ou de purée d’une ou plusieurs espèces de fruits."
+        "mot": "bogue",
+        "nuance": "Enveloppe piquante qui renferme le fruit."
+      },
+      {
+        "mot": "gnon",
+        "nuance": "Coup, en langage familier."
       }
     ],
     "trous": [
       {
-        "phrase": "L’oursin, c’est {fruit du châtaignier Artocarpus camansi} de mer.",
+        "phrase": "J’ai pris une {décharge électrique} en touchant ce vieux grille-pain mal isolé.",
         "options": [
-          "la caroube",
-          "la châtaigne",
-          "la confiture"
+          "migraine",
+          "ampoule",
+          "châtaigne"
         ],
-        "reponse": "la châtaigne",
-        "explication": "Fruit du châtaignier Artocarpus camansi."
+        "reponse": "châtaigne",
+        "explication": "Familièrement, prendre une châtaigne, c’est recevoir une décharge électrique."
       }
     ],
     "defi": {
-      "consigne": "Pose une question qui contient « châtaigne ».",
+      "consigne": "Emploie « châtaigne » au sens familier dans une anecdote.",
       "exemples": [
-        "Quant à la châtaigne, ne la panifions pas, elle si bonne à manger tout simplement cuite à l’eau.",
-        "L’oursin, c’est la châtaigne de mer."
+        "J’ai pris une châtaigne en touchant ce vieux grille-pain mal isolé.",
+        "En automne, nous faisons griller des châtaignes dans la cheminée.",
+        "La châtaigne d’eau apporte du croquant à cette poêlée de légumes."
       ]
     }
   },
@@ -267,43 +301,49 @@
     "mot": "chèrement",
     "nature": "adverbe",
     "registre": "courant",
-    "definition": "Plutôt à haut prix.",
-    "etymologie": "Dérivé de chère, avec le suffixe -ment.",
+    "definition": "1. À un prix élevé. 2. (figuré) Au prix de grands efforts, de peines ou de sacrifices. 3. (locution) Vendre chèrement sa vie, familièrement sa peau : faire subir de lourdes pertes à l’adversaire avant de succomber. 4. (classique, vieilli) Tendrement, avec beaucoup d’affection.",
+    "etymologie": "XIIe siècle. Dérivé de cher, avec le suffixe -ment.",
     "exemples": [
-      "Elle a payé chèrement sa faute, reprit l’abbé de Grancour.",
-      "Son but était de vendre chèrement sa vie, et non de l’offrir."
+      "Ce terrain bien placé, il l’a chèrement payé.",
+      "L’équipe a chèrement acquis sa victoire, au prix de deux blessés.",
+      "Encerclés, les soldats décidèrent de vendre chèrement leur peau.",
+      "Elle conserve chèrement le souvenir de son premier maître d’école."
     ],
     "bluffs": [
-      "Avec chaleur, de manière à conserver sa chaleur.",
-      "D’après les lois de la chimie, d’une manière chimique."
+      "D’une manière avare, en comptant chaque sou.",
+      "Avec hauteur et mépris envers les autres."
     ],
     "voisins": [
       {
-        "mot": "chichement",
-        "nuance": "D’une manière chiche, avec parcimonie."
+        "mot": "coûteusement",
+        "nuance": "Insiste sur la dépense en argent."
       },
       {
-        "mot": "chastement",
-        "nuance": "D’une manière chaste, avec chasteté."
+        "mot": "tendrement",
+        "nuance": "Proche du sens vieilli."
+      },
+      {
+        "mot": "gratuitement",
+        "nuance": "Contraire : sans rien payer."
       }
     ],
     "trous": [
       {
-        "phrase": "Elle a payé {plutôt à haut prix} sa faute, reprit l’abbé de Grancour.",
+        "phrase": "Ce terrain bien placé, il l’a {à un prix élevé} payé.",
         "options": [
-          "chichement",
           "chèrement",
-          "chastement"
+          "rarement",
+          "sottement"
         ],
         "reponse": "chèrement",
-        "explication": "Plutôt à haut prix."
+        "explication": "Payer chèrement, c’est payer un prix élevé."
       }
     ],
     "defi": {
-      "consigne": "Raconte une surprise en employant « chèrement ».",
+      "consigne": "Emploie « chèrement » au sens figuré.",
       "exemples": [
-        "Son but était de vendre chèrement sa vie, et non de l’offrir.",
-        "Elle a payé chèrement sa faute, reprit l’abbé de Grancour."
+        "Ce terrain bien placé, il l’a chèrement payé.",
+        "L’équipe a chèrement acquis sa victoire, au prix de deux blessés."
       ]
     }
   },
@@ -311,43 +351,47 @@
     "mot": "cingle",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Sinuosité, méandre.",
-    "etymologie": "Du latin cingula.",
+    "definition": "1. (surtout dans le Périgord) Méandre très prononcé d’une rivière, souvent dominé par des falaises. 2. (zoologie, vieilli) Poisson du Danube voisin de l’apron.",
+    "etymologie": "Sens 1 : du latin cingula, « sangle », de la même famille que cingler au sens de ceinturer. Sens 2 : de l’allemand Zingel.",
     "exemples": [
-      "Les chevaux sont vigoureusement lancés sur la route que cingle l’averse.",
-      "Il a une cravache à la main et en cingle nerveusement l’une de ses bottes."
+      "Depuis le belvédère, on voit le cingle de la Dordogne enserrer les champs de noyers.",
+      "Cet ancien traité de pêche décrit le cingle, un poisson effilé qui vit au fond du Danube."
     ],
     "bluffs": [
-      "Vingt-neuvième lettre de l’alphabet géorgien, წ.",
-      "Graminée (poacée) donnant un grain plus long et plus brun que le froment."
+      "Sommet arrondi d’une colline, dépourvu de végétation.",
+      "Passage peu profond où l’on traverse une rivière à pied."
     ],
     "voisins": [
       {
-        "mot": "bayou",
-        "nuance": "Étendue d’eau stagnante formée par les anciens bras et méandres du Mississippi en Louisiane."
+        "mot": "méandre",
+        "nuance": "Terme général pour une courbe d’un cours d’eau."
       },
       {
-        "mot": "cippe",
-        "nuance": "Demi-colonne sans chapiteau, sur laquelle on grave quelquefois des inscriptions."
+        "mot": "boucle",
+        "nuance": "Courbe qui revient presque sur elle-même, mot plus courant."
+      },
+      {
+        "mot": "gué",
+        "nuance": "Endroit où l’on passe à pied, sans idée de courbe."
       }
     ],
     "trous": [
       {
-        "phrase": "Les chevaux sont vigoureusement lancés sur la route que {sinuosité, méandre} l’averse.",
+        "phrase": "Depuis le belvédère, on voit le {méandre très prononcé} de la Dordogne enserrer les champs de noyers.",
         "options": [
-          "bayou",
-          "cippe",
-          "cingle"
+          "barrage",
+          "cingle",
+          "ponton"
         ],
         "reponse": "cingle",
-        "explication": "Sinuosité, méandre."
+        "explication": "Un cingle est un méandre marqué d’une rivière."
       }
     ],
     "defi": {
-      "consigne": "Emploie « cingle » dans un titre de presse.",
+      "consigne": "Décris un paysage de rivière avec le mot « cingle ».",
       "exemples": [
-        "Il a une cravache à la main et en cingle nerveusement l’une de ses bottes.",
-        "Les chevaux sont vigoureusement lancés sur la route que cingle l’averse."
+        "Depuis le belvédère, on voit le cingle de la Dordogne enserrer les champs de noyers.",
+        "Cet ancien traité de pêche décrit le cingle, un poisson effilé qui vit au fond du Danube."
       ]
     }
   },
@@ -355,43 +399,51 @@
     "mot": "cob",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Cheval trapu.",
-    "etymologie": "De l’anglais cob.",
+    "definition": "1. Cheval demi-sang trapu et robuste, utilisé à la selle ou à l’attelage. 2. Antilope africaine des marais et des savanes (on écrit aussi cobe). 3. (Haïti, et familier à Montréal) Argent, monnaie. 4. (agriculture) Rafle de maïs, souvent broyée pour servir de litière. 5. (construction) Mélange de terre crue, de sable et de paille servant à monter des murs.",
+    "etymologie": "Sens 1 : XIXe siècle, de l’anglais cob, « poney robuste ». Sens 2 : d’une langue d’Afrique de l’Ouest (wolof). Sens 3 : du créole haïtien kòb. Sens 4 et 5 : de l’anglais.",
     "exemples": [
-      "Son apparition fut si soudaine que le cob fit un écart.",
-      "Elle effleura du fouet la croupe rebondie du cob."
+      "Le fermier attelle son cob normand à la carriole.",
+      "Dans la savane, un cob aux cornes annelées s’est enfui vers le marais.",
+      "Il dit qu’il n’a plus un cob en poche avant la fin du mois.",
+      "Au fond de la cage du lapin, nous mettons du cob de maïs broyé.",
+      "Ils ont bâti leur atelier en cob, à la main, sans une seule brique."
     ],
     "bluffs": [
-      "Lieu où se font les courses de chevaux.",
-      "Habitude vicieuse que contractent les chevaux et les bêtes à cornes."
+      "Grand cheval de trait à la robe noire et aux fanons abondants.",
+      "Poney des îles à la crinière touffue, réservé aux jeunes enfants."
     ],
     "voisins": [
       {
-        "mot": "condor",
-        "nuance": "Ordre Bolivien de chevalerie."
+        "mot": "bidet",
+        "nuance": "Petit cheval de selle, d’ordinaire sans grande allure."
       },
       {
-        "mot": "cassage",
-        "nuance": "Débourrage d’un cheval."
+        "mot": "percheron",
+        "nuance": "Cheval de trait nettement plus lourd."
+      },
+      {
+        "mot": "antilope",
+        "nuance": "Famille dont fait partie le cob africain."
       }
     ],
     "trous": [
       {
-        "phrase": "Son apparition fut si soudaine que {cheval trapu} fit un écart.",
+        "phrase": "Le fermier attelle son {cheval trapu} normand à la carriole.",
         "options": [
-          "le condor",
-          "le cassage",
-          "le cob"
+          "harnais",
+          "fiacre",
+          "cob"
         ],
-        "reponse": "le cob",
-        "explication": "Cheval trapu."
+        "reponse": "cob",
+        "explication": "Le cob est un cheval demi-sang assez trapu."
       }
     ],
     "defi": {
-      "consigne": "Raconte une surprise en employant « cob ».",
+      "consigne": "Emploie « cob » dans une scène à la campagne.",
       "exemples": [
-        "Elle effleura du fouet la croupe rebondie du cob.",
-        "Son apparition fut si soudaine que le cob fit un écart."
+        "Le fermier attelle son cob normand à la carriole.",
+        "Dans la savane, un cob aux cornes annelées s’est enfui vers le marais.",
+        "Il dit qu’il n’a plus un cob en poche avant la fin du mois."
       ]
     }
   },
@@ -399,43 +451,51 @@
     "mot": "coordonné",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Bien organisé, de façon cohérente.",
-    "etymologie": "Du verbe coordonner.",
+    "definition": "1. Lié à d’autres éléments en vue d’une fin ; bien organisé. 2. Se dit d’une personne dont les mouvements sont adroits et bien réglés. 3. (grammaire) Uni à un autre élément par une conjonction de coordination. 4. Assorti, en parlant de vêtements, de tissus ou d’éléments de décoration. 5. (nom masculin, souvent au pluriel) Ensemble d’articles assortis ; au Québec, équivalent possible de twin-set.",
+    "etymologie": "XIXe siècle. Participe passé de coordonner, dérivé d’ordonner.",
     "exemples": [
-      "On avait coordonné les tableaux coupés trop brusquement.",
-      "L’hendiadys exprime une idée par deux termes coordonnés."
+      "Grâce à un plan coordonné, les secours sont arrivés de trois côtés à la fois.",
+      "À cinq ans, elle est déjà très coordonnée et attrape la balle au vol.",
+      "Dans cette phrase, les deux sujets sont coordonnés par « et ».",
+      "Il porte un bonnet coordonné à son écharpe.",
+      "La boutique vend des coordonnés pour la chambre : draps, rideaux et coussins."
     ],
     "bluffs": [
-      "Relatif à une entreprise, une organisation professionnelle.",
-      "Qualifie un produit que l’on a façonné."
+      "Qui obéit à un supérieur sans jamais prendre d’initiative.",
+      "Qui se déroule au hasard, chacun agissant de son côté."
     ],
     "voisins": [
       {
-        "mot": "sociétal",
-        "nuance": "Qui se rapporte à la structure, à l’organisation ou au fonctionnement de la société."
+        "mot": "synchronisé",
+        "nuance": "Réglé pour se produire en même temps."
       },
       {
-        "mot": "martial",
-        "nuance": "Relatif au métabolisme du fer dans un organisme."
+        "mot": "assorti",
+        "nuance": "Qui va bien avec autre chose."
+      },
+      {
+        "mot": "désordonné",
+        "nuance": "Contraire : sans ordre ni liaison."
       }
     ],
     "trous": [
       {
-        "phrase": "On avait {bien organisé, de façon cohérente} les tableaux coupés trop brusquement.",
+        "phrase": "Grâce à un plan {bien organisé}, les secours sont arrivés de trois côtés à la fois.",
         "options": [
-          "sociétal",
-          "martial",
-          "coordonné"
+          "coordonné",
+          "clandestin",
+          "tardif"
         ],
         "reponse": "coordonné",
-        "explication": "Bien organisé, de façon cohérente."
+        "explication": "Un plan coordonné organise des actions en vue d’un même but."
       }
     ],
     "defi": {
-      "consigne": "Fais deviner le sens de « coordonné » en l’employant dans une phrase.",
+      "consigne": "Utilise « coordonné » pour parler d’une action menée à plusieurs.",
       "exemples": [
-        "L’hendiadys exprime une idée par deux termes coordonnés.",
-        "On avait coordonné les tableaux coupés trop brusquement."
+        "Grâce à un plan coordonné, les secours sont arrivés de trois côtés à la fois.",
+        "À cinq ans, elle est déjà très coordonnée et attrape la balle au vol.",
+        "Dans cette phrase, les deux sujets sont coordonnés par « et »."
       ]
     }
   },
@@ -443,43 +503,48 @@
     "mot": "emménagement",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Action de distribuer l’espace d’un navire pour y installer les logements et tous les compartiments destinés au personnel et au matériel.",
-    "etymologie": "Dérivé d’emménager, avec le suffixe -ment.",
+    "definition": "1. Action d’emménager, de s’installer dans un nouveau logement ; résultat de cette action. 2. (marine) Répartition de l’espace d’un navire entre les différents services. 3. (marine, au pluriel) Logements et compartiments ainsi aménagés.",
+    "etymologie": "XVe siècle. Dérivé d’emménager.",
     "exemples": [
-      "Il était évident qu’on ne l’avait pas déplié depuis l’emménagement.",
-      "Bientôt l’emménagement étant fini, il fallut songer à l’embarquement."
+      "Depuis notre emménagement, les cartons de livres attendent toujours dans le couloir.",
+      "L’architecte naval a revu l’emménagement du navire pour agrandir l’infirmerie.",
+      "Les emménagements, des soutes aux cabines, seront visités avant le départ."
     ],
     "bluffs": [
-      "Ensemble de baraques plus ou moins grandes destinées à servir de logement provisoire à des groupes d’individus.",
-      "Pièce saillante placée à la proue (à bâbord et tribord sur les grandes embarcations) d’un navire destinée à la manœuvre de l’ancre."
+      "Action de quitter un logement en emportant tous ses meubles.",
+      "Ensemble des travaux de réparation exigés à la fin d’un bail."
     ],
     "voisins": [
       {
-        "mot": "échauffement",
-        "nuance": "Course destinée à s’échauffer, et de manière général mouvements destinés à se préparer à un effort physique, permettant de diminuer le risque d’accident."
+        "mot": "installation",
+        "nuance": "Plus large : on installe aussi un appareil."
       },
       {
-        "mot": "embargo",
-        "nuance": "Défense faite aux navires qui sont dans un port ou sur une rade d’en sortir sans permission."
+        "mot": "déménagement",
+        "nuance": "Contraire du point de vue du logement : on le quitte."
+      },
+      {
+        "mot": "aménagement",
+        "nuance": "Organisation d’un espace, sans idée d’y arriver."
       }
     ],
     "trous": [
       {
-        "phrase": "Il était évident qu’on ne l’avait pas déplié depuis {action de distribuer l’espace d’un navire pour y installer les logements et tous les compartiments destinés au personnel et au matériel}.",
+        "phrase": "Depuis notre {installation chez nous}, les cartons de livres attendent toujours dans le couloir.",
         "options": [
-          "l’emménagement",
-          "l’échauffement",
-          "l’embargo"
+          "inventaire",
+          "emménagement",
+          "expulsion"
         ],
-        "reponse": "l’emménagement",
-        "explication": "Action de distribuer l’espace d’un navire pour y installer les logements et tous les compartiments destinés au personnel et au matériel."
+        "reponse": "emménagement",
+        "explication": "L’emménagement est le fait de s’installer dans un logement."
       }
     ],
     "defi": {
-      "consigne": "Emploie « emménagement » dans un titre de presse.",
+      "consigne": "Raconte un jour d’installation avec « emménagement ».",
       "exemples": [
-        "Bientôt l’emménagement étant fini, il fallut songer à l’embarquement.",
-        "Il était évident qu’on ne l’avait pas déplié depuis l’emménagement."
+        "Depuis notre emménagement, les cartons de livres attendent toujours dans le couloir.",
+        "L’architecte naval a revu l’emménagement du navire pour agrandir l’infirmerie."
       ]
     }
   },
@@ -487,43 +552,47 @@
     "mot": "exultation",
     "nature": "nom féminin",
     "registre": "littéraire",
-    "definition": "Joie intense.",
-    "etymologie": "Du latin classique exsultatio.",
+    "definition": "(littéraire) Action d’exulter ; joie très vive qui éclate au-dehors, transport d’allégresse.",
+    "etymologie": "XIIe siècle. Emprunté au latin exsultatio, dérivé de exsultare, « bondir, exulter ».",
     "exemples": [
-      "Il y avait en elle une sorte d’exultation.",
-      "De toute cette exultation du goujatisme contemporain, les Chartreux n’ont probablement rien su."
+      "Au coup de sifflet final, l’exultation de la foule fit trembler les gradins.",
+      "Dans l’exultation du succès, il embrassa jusqu’à son rival."
     ],
     "bluffs": [
-      "Engourdissement douloureux dû au froid intense.",
-      "Partie musicale répétée qui monte en intensité et en ton."
+      "Sentiment de calme satisfait que l’on garde pour soi.",
+      "Vive colère qui s’exprime par des cris."
     ],
     "voisins": [
       {
-        "mot": "intendante",
-        "nuance": "Épouse d’un intendant de province."
+        "mot": "allégresse",
+        "nuance": "Joie vive et communicative."
       },
       {
-        "mot": "exhibition",
-        "nuance": "Action d’exhiber des pièces en justice."
+        "mot": "liesse",
+        "nuance": "Joie collective d’une foule."
+      },
+      {
+        "mot": "abattement",
+        "nuance": "Contraire : découragement profond."
       }
     ],
     "trous": [
       {
-        "phrase": "Il y avait en elle une sorte d’{joie intense}.",
+        "phrase": "Dans l’{allégresse débordante} du succès, il embrassa jusqu’à son rival.",
         "options": [
-          "intendante",
-          "exhibition",
+          "confusion",
+          "torpeur",
           "exultation"
         ],
         "reponse": "exultation",
-        "explication": "Joie intense."
+        "explication": "L’exultation est une joie intense et débordante."
       }
     ],
     "defi": {
-      "consigne": "Raconte une surprise en employant « exultation ».",
+      "consigne": "Décris une victoire avec le mot « exultation ».",
       "exemples": [
-        "De toute cette exultation du goujatisme contemporain, les Chartreux n’ont probablement rien su.",
-        "Il y avait en elle une sorte d’exultation."
+        "Dans l’exultation du succès, il embrassa jusqu’à son rival.",
+        "Au coup de sifflet final, l’exultation de la foule fit trembler les gradins."
       ]
     }
   },
@@ -531,43 +600,51 @@
     "mot": "féminiser",
     "nature": "verbe",
     "registre": "courant",
-    "definition": "Augmenter la proportion, le nombre de femmes.",
-    "etymologie": "Dérivé de féminin, avec le suffixe -iser.",
+    "definition": "1. Accroître le nombre ou la proportion de femmes dans un métier, un groupe (s’emploie aussi à la forme pronominale). 2. Donner une forme féminine à un nom de métier, de titre ou de fonction. 3. (grammaire) Ranger un mot parmi les noms féminins. 4. Rendre plus féminin d’apparence, donner un caractère féminin. 5. (biologie) Provoquer chez un mâle l’apparition de caractères sexuels secondaires féminins.",
+    "etymologie": "XVIe siècle. Dérivé de féminin, avec le suffixe -iser.",
     "exemples": [
-      "N’était-ce pas, en effet, à quelques modifications près, pour le féminiser, le costume du pays natal ?",
-      "Je ne sais toujours pas comment on féminise ce mot-là."
+      "L’école d’ingénieurs veut féminiser ses promotions.",
+      "Faut-il féminiser « chef » en « cheffe » dans nos courriers ?",
+      "L’usage a fini par féminiser le nom « amulette ».",
+      "Cette coupe courte, loin de la durcir, semble la féminiser.",
+      "Certains polluants peuvent féminiser des poissons mâles."
     ],
     "bluffs": [
-      "Redimensionner une image en diminuant ou en augmentant son nombre de pixels.",
-      "Élever, surélever, augmenter la hauteur en parlant surtout de constructions, d’édifices."
+      "Retirer d’un texte toute marque qui distingue le masculin du féminin.",
+      "Réserver une profession aux seules personnes mariées."
     ],
     "voisins": [
       {
-        "mot": "totaliser",
-        "nuance": "Additionner plusieurs nombres."
+        "mot": "masculiniser",
+        "nuance": "Contraire : rendre masculin ou accroître la part des hommes."
       },
       {
-        "mot": "doser",
-        "nuance": "Régler la quantité et la proportion des ingrédients qui entrent dans une composition médicinale."
+        "mot": "efféminer",
+        "nuance": "Terme souvent péjoratif appliqué à un homme."
+      },
+      {
+        "mot": "mixer",
+        "nuance": "Familièrement, mêler hommes et femmes, sans viser l’un des deux."
       }
     ],
     "trous": [
       {
-        "phrase": "N’était-ce pas, en effet, à quelques modifications près, pour le {augmenter la proportion, le nombre de femmes}, le costume du pays natal ?",
+        "phrase": "L’école d’ingénieurs veut {accroître la part des femmes dans} ses promotions.",
         "options": [
-          "totaliser",
-          "doser",
-          "féminiser"
+          "féminiser",
+          "agrandir",
+          "rajeunir"
         ],
         "reponse": "féminiser",
-        "explication": "Augmenter la proportion, le nombre de femmes."
+        "explication": "Féminiser une profession, c’est y accroître le nombre de femmes."
       }
     ],
     "defi": {
-      "consigne": "Pose une question qui contient « féminiser ».",
+      "consigne": "Emploie « féminiser » à propos d’un métier ou d’un titre.",
       "exemples": [
-        "Je ne sais toujours pas comment on féminise ce mot-là.",
-        "N’était-ce pas, en effet, à quelques modifications près, pour le féminiser, le costume du pays natal ?"
+        "L’école d’ingénieurs veut féminiser ses promotions.",
+        "Faut-il féminiser « chef » en « cheffe » dans nos courriers ?",
+        "L’usage a fini par féminiser le nom « amulette »."
       ]
     }
   },
@@ -575,43 +652,47 @@
     "mot": "galerne",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Vent d’ouest-nord-ouest.",
-    "etymologie": "Du celtique ou du breton gwalarn.",
+    "definition": "1. (régional, Ouest de la France) Vent d’ouest-nord-ouest, froid et humide. 2. (régional, vieilli) Côté du nord-ouest, direction d’où souffle ce vent.",
+    "etymologie": "XIIe siècle. Emprunté au latin populaire *galerna, de même sens ; origine lointaine incertaine (on a proposé le breton gwalarn).",
     "exemples": [
-      "Ce vent, qui est l’ancien vent de galerne, avait peu d’effet sur les roches Douvres.",
-      "Il ne faut pas moins qu’une côte de fer pour résister à ces formidables galernes du nord-ouest."
+      "Quand la galerne se lève sur la côte vendéenne, les pêcheurs rentrent au port.",
+      "La vieille ferme tourne le dos à la galerne et ouvre ses fenêtres au midi."
     ],
     "bluffs": [
-      "Navire de transport.",
-      "Action de se griser ou d’être grisé."
+      "Vent chaud et sec qui descend des montagnes au printemps.",
+      "Brouillard épais qui monte des marais à la fin de l’été."
     ],
     "voisins": [
       {
-        "mot": "lise",
-        "nuance": "Régional (Ouest de la France) Sable mouvant, dépôt limoneux après une inondation."
+        "mot": "noroît",
+        "nuance": "Vent de nord-ouest, terme de marine."
       },
       {
-        "mot": "galipette",
-        "nuance": "Cabriole, pirouette."
+        "mot": "suroît",
+        "nuance": "Vent de sud-ouest."
+      },
+      {
+        "mot": "bise",
+        "nuance": "Vent froid et sec du nord ou du nord-est."
       }
     ],
     "trous": [
       {
-        "phrase": "Ce vent, qui est l’ancien vent de {vent d’ouest-nord-ouest}, avait peu d’effet sur les roches Douvres.",
+        "phrase": "Quand la {tourmente d’ouest-nord-ouest} se lève sur la côte vendéenne, les pêcheurs rentrent au port.",
         "options": [
-          "lise",
-          "galipette",
-          "galerne"
+          "marée",
+          "galerne",
+          "brume"
         ],
         "reponse": "galerne",
-        "explication": "Vent d’ouest-nord-ouest."
+        "explication": "La galerne est un vent froid et humide d’ouest-nord-ouest."
       }
     ],
     "defi": {
-      "consigne": "Pose une question qui contient « galerne ».",
+      "consigne": "Emploie « galerne » dans un récit en bord de mer.",
       "exemples": [
-        "Il ne faut pas moins qu’une côte de fer pour résister à ces formidables galernes du nord-ouest.",
-        "Ce vent, qui est l’ancien vent de galerne, avait peu d’effet sur les roches Douvres."
+        "Quand la galerne se lève sur la côte vendéenne, les pêcheurs rentrent au port.",
+        "La vieille ferme tourne le dos à la galerne et ouvre ses fenêtres au midi."
       ]
     }
   },
@@ -619,43 +700,47 @@
     "mot": "germinal",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Qui a rapport au germe.",
-    "etymologie": "Du latin germen (« germe ») et -al.",
+    "definition": "1. (biologie) Relatif au germe ou au germen, c’est-à-dire aux cellules qui assurent la reproduction. 2. (nom masculin) Septième mois du calendrier républicain, du 21 ou 22 mars au 18 ou 19 avril.",
+    "etymologie": "Nom : XVIIIe siècle, créé par Fabre d’Églantine. Adjectif : XIXe siècle, dérivé savant du latin germen, « germe ».",
     "exemples": [
-      "Nous sommes en germinal.",
-      "Germinal, Floréal, Prairial, les noms charmants des mois printaniers!"
+      "Une mutation dans une cellule de la lignée germinale peut se transmettre aux enfants.",
+      "Le mois de germinal ouvrait le printemps du calendrier républicain."
     ],
     "bluffs": [
-      "Qui est chargé d’une gestion, qui administre un dépôt.",
-      "Qui se rapporte à l’octogone, qui a la forme d’un octogone."
+      "Relatif aux liens de parenté entre cousins issus de germains.",
+      "Dernier mois de l’été dans le calendrier républicain."
     ],
     "voisins": [
       {
-        "mot": "médicinal",
-        "nuance": "Qui sert de remède."
+        "mot": "germinatif",
+        "nuance": "Relatif à la germination des graines."
       },
       {
-        "mot": "girond",
-        "nuance": "Potelé, aux formes arrondies."
+        "mot": "somatique",
+        "nuance": "Contraire en biologie : qui concerne les cellules non reproductrices."
+      },
+      {
+        "mot": "floréal",
+        "nuance": "Mois républicain qui suit."
       }
     ],
     "trous": [
       {
-        "phrase": "Nous sommes en {qui a rapport au germe}.",
+        "phrase": "Le mois de {germination printanière} ouvrait le printemps du calendrier républicain.",
         "options": [
-          "médicinal",
-          "germinal",
-          "girond"
+          "brumaire",
+          "thermidor",
+          "germinal"
         ],
         "reponse": "germinal",
-        "explication": "Qui a rapport au germe."
+        "explication": "Germinal est le premier mois du printemps républicain."
       }
     ],
     "defi": {
-      "consigne": "Pose une question qui contient « germinal ».",
+      "consigne": "Emploie « germinal » au sens biologique ou historique.",
       "exemples": [
-        "Germinal, Floréal, Prairial, les noms charmants des mois printaniers!",
-        "Nous sommes en germinal."
+        "Le mois de germinal ouvrait le printemps du calendrier républicain.",
+        "Une mutation dans une cellule de la lignée germinale peut se transmettre aux enfants."
       ]
     }
   },
@@ -663,43 +748,48 @@
     "mot": "germination",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Formation initiale d’un germe cristallin dans une solution, un fondu ou une vapeur, qui précède la croissance du cristal.",
-    "etymologie": "Du latin germinatio.",
+    "definition": "1. (botanique) Ensemble des transformations par lesquelles une graine, une spore, un grain de pollen ou un bulbe se développe en donnant une nouvelle pousse. 2. (figuré) Développement rapide et foisonnant d’idées, d’un mouvement. 3. (physique, chimie) Formation des premiers germes cristallins dans un liquide, une solution ou une vapeur.",
+    "etymologie": "XVIe siècle, au sens de « descendance ». Emprunté au latin germinatio, « action de germer ».",
     "exemples": [
-      "Un temps humide agit favorablement sur la germination.",
-      "Elle leur aurait appris les essences, la germination, la vie des bêtes."
+      "La chaleur et l’humidité favorisent la germination des lentilles sur le coton.",
+      "Ces années-là virent une germination d’idées nouvelles.",
+      "En refroidissant lentement la solution, on contrôle la germination des cristaux."
     ],
     "bluffs": [
-      "Groupement d’habitations formant un village, un bourg, une ville.",
-      "Usage abusif et croissant d’une chose ou d’un terme."
+      "Transport du pollen d’une fleur à une autre par le vent ou les insectes.",
+      "Desséchement d’une graine qui lui permet de se conserver longtemps."
     ],
     "voisins": [
       {
-        "mot": "géoéconomie",
-        "nuance": "Branche des relations internationales, au croisement des sciences économiques et de la géopolitique."
+        "mot": "éclosion",
+        "nuance": "Ouverture d’un œuf ou d’une fleur ; au figuré, apparition."
       },
       {
-        "mot": "suppuration",
-        "nuance": "Action de suppurer, formation, écoulement du pus."
+        "mot": "nucléation",
+        "nuance": "Terme technique pour la naissance des germes cristallins."
+      },
+      {
+        "mot": "dormance",
+        "nuance": "État de repos qui précède la reprise de la graine."
       }
     ],
     "trous": [
       {
-        "phrase": "Un temps humide agit favorablement sur {formation initiale d’un germe cristallin dans une solution, un fondu ou une vapeur, qui précède la croissance du cristal}.",
+        "phrase": "La chaleur et l’humidité favorisent la {transformation en jeunes pousses} des lentilles sur le coton.",
         "options": [
-          "la géoéconomie",
-          "la germination",
-          "la suppuration"
+          "germination",
+          "cueillette",
+          "congélation"
         ],
-        "reponse": "la germination",
-        "explication": "Formation initiale d’un germe cristallin dans une solution, un fondu ou une vapeur, qui précède la croissance du cristal."
+        "reponse": "germination",
+        "explication": "La germination est le passage de la graine à la jeune plante."
       }
     ],
     "defi": {
-      "consigne": "Pose une question qui contient « germination ».",
+      "consigne": "Raconte une expérience de jardinage avec « germination ».",
       "exemples": [
-        "Elle leur aurait appris les essences, la germination, la vie des bêtes.",
-        "Un temps humide agit favorablement sur la germination."
+        "La chaleur et l’humidité favorisent la germination des lentilles sur le coton.",
+        "Ces années-là virent une germination d’idées nouvelles."
       ]
     }
   },
@@ -707,43 +797,49 @@
     "mot": "gobeur",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Personne qui gobe.",
-    "etymologie": "De gober, avec le suffixe -eur.",
+    "definition": "1. Personne qui gobe, qui avale sans mâcher (des huîtres, des œufs). 2. (familier, figuré) Personne crédule, qui croit naïvement tout ce qu’on lui dit. 3. (pêche) Poisson, souvent une truite, qui saisit des insectes à la surface. 4. (argot) Consommateur de comprimés de drogue, en particulier d’ecstasy.",
+    "etymologie": "XVIe siècle, d’abord comme nom propre. Dérivé de gober.",
     "exemples": [
-      "C’est égal, vous lui avez monté un joli bateau à ce gobeur de commissaire!",
-      "Prouve que tu es un gobeur et que si j’ai fait de toi un homme illustre, je n’ai pas réussi à te donner un grain de bon sens."
+      "Ce gobeur d’huîtres en a avalé trois douzaines à lui seul.",
+      "Quel gobeur ! il a cru qu’on repeignait la lune.",
+      "Le pêcheur lance sa mouche juste devant un gobeur.",
+      "Dans les soirées, ce gobeur d’ecstasy inquiétait ses amis."
     ],
     "bluffs": [
-      "Celui qui raconte.",
-      "Personne qui dirige une fonderie."
+      "Personne qui mâche interminablement avant d’avaler.",
+      "Personne qui doute de tout et exige des preuves."
     ],
     "voisins": [
       {
-        "mot": "glaneur",
-        "nuance": "Celui qui glane."
+        "mot": "naïf",
+        "nuance": "Qui manque de malice ; proche du sens figuré."
       },
       {
-        "mot": "gourbi",
-        "nuance": "Habitation misérable et en désordre."
+        "mot": "gogo",
+        "nuance": "Familier : personne facile à duper, surtout en affaires."
+      },
+      {
+        "mot": "sceptique",
+        "nuance": "Contraire du sens figuré : qui doute."
       }
     ],
     "trous": [
       {
-        "phrase": "C’est égal, vous lui avez monté un joli bateau à {personne qui gobe} de commissaire!",
+        "phrase": "Quel {crédule} ! il a cru qu’on repeignait la lune.",
         "options": [
-          "ce glaneur",
-          "ce gobeur",
-          "ce gourbi"
+          "menteur",
+          "gobeur",
+          "râleur"
         ],
-        "reponse": "ce gobeur",
-        "explication": "Personne qui gobe."
+        "reponse": "gobeur",
+        "explication": "Familièrement, un gobeur croit tout ce qu’on lui raconte."
       }
     ],
     "defi": {
-      "consigne": "Utilise « gobeur » dans le récit d’un souvenir.",
+      "consigne": "Emploie « gobeur » au sens figuré.",
       "exemples": [
-        "Prouve que tu es un gobeur et que si j’ai fait de toi un homme illustre, je n’ai pas réussi à te donner un grain de bon sens.",
-        "C’est égal, vous lui avez monté un joli bateau à ce gobeur de commissaire!"
+        "Quel gobeur ! il a cru qu’on repeignait la lune.",
+        "Ce gobeur d’huîtres en a avalé trois douzaines à lui seul."
       ]
     }
   },
@@ -751,43 +847,47 @@
     "mot": "infectieux",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Qui produit une infection.",
-    "etymologie": "Dérivé d’infecter, avec le suffixe -ieux.",
+    "definition": "1. Qui produit une infection ou peut la transmettre. 2. Qui est caractérisé par une infection, qui s’en accompagne.",
+    "etymologie": "XIXe siècle. Dérivé d’infection.",
     "exemples": [
-      "Il leur a bien fallu subir les contacts infectieux de l’esprit public.",
-      "Tu n’as eu qu’une pneumonie simple, nullement infectieuse."
+      "Le laboratoire cherche à identifier l’agent infectieux responsable de l’épidémie.",
+      "Le médecin soupçonne un syndrome infectieux et prescrit une prise de sang."
     ],
     "bluffs": [
-      "Produit par induction.",
-      "Qui se produit sans l’intervention de la raison."
+      "Qui se transmet des parents aux enfants par les gènes.",
+      "Qui provoque une réaction d’allergie."
     ],
     "voisins": [
       {
-        "mot": "anguleux",
-        "nuance": "Qualifie un visage dont les traits ont une saillie excessive."
+        "mot": "contagieux",
+        "nuance": "Qui se transmet d’une personne à l’autre ; toute infection ne l’est pas."
       },
       {
-        "mot": "archifaux",
-        "nuance": "Extrêmement faux."
+        "mot": "septique",
+        "nuance": "Qui contient des germes."
+      },
+      {
+        "mot": "aseptique",
+        "nuance": "Contraire : exempt de germes."
       }
     ],
     "trous": [
       {
-        "phrase": "Il leur a bien fallu subir les contacts {qui produit une infection} de l’esprit public.",
+        "phrase": "Le laboratoire cherche à identifier l’agent {capable de provoquer une infection} responsable de l’épidémie.",
         "options": [
-          "anguleux",
-          "archifaux",
+          "héréditaire",
+          "allergène",
           "infectieux"
         ],
         "reponse": "infectieux",
-        "explication": "Qui produit une infection."
+        "explication": "Un agent infectieux produit une infection."
       }
     ],
     "defi": {
-      "consigne": "Emploie « infectieux » dans un titre de presse.",
+      "consigne": "Utilise « infectieux » dans une phrase sur la santé.",
       "exemples": [
-        "Tu n’as eu qu’une pneumonie simple, nullement infectieuse.",
-        "Il leur a bien fallu subir les contacts infectieux de l’esprit public."
+        "Le laboratoire cherche à identifier l’agent infectieux responsable de l’épidémie.",
+        "Le médecin soupçonne un syndrome infectieux et prescrit une prise de sang."
       ]
     }
   },
@@ -795,43 +895,47 @@
     "mot": "ingestion",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Action d’ingérer.",
-    "etymologie": "Du latin ingestio.",
+    "definition": "(physiologie) Action d’ingérer, d’introduire par la bouche dans l’estomac une substance solide ou liquide.",
+    "etymologie": "XVe siècle. Emprunté au bas latin ingestio, « action d’ingérer ».",
     "exemples": [
-      "Cela pouvait tenir à l’ingestion de la nourriture.",
-      "J’envisageai même comme dernière ressource l’ingestion quotidienne du Régent!!!"
+      "L’ingestion de ces baies peut provoquer de violentes douleurs.",
+      "La notice précise que l’effet se ressent une heure après l’ingestion du comprimé."
     ],
     "bluffs": [
-      "Retrait des lignes d’un bloc, pour les distinguer de celles qui ne font pas partie du bloc.",
-      "Défaut d’élégance."
+      "Transformation des aliments dans l’estomac sous l’action des sucs.",
+      "Rejet par la bouche de ce que contient l’estomac."
     ],
     "voisins": [
       {
-        "mot": "infraction",
-        "nuance": "Non-respect."
+        "mot": "absorption",
+        "nuance": "Passage d’une substance dans l’organisme, par la bouche ou autrement."
       },
       {
-        "mot": "innervation",
-        "nuance": "Répartition des éléments nerveux dans l’organisme ou dans une partie de l’organisme."
+        "mot": "déglutition",
+        "nuance": "Geste d’avaler."
+      },
+      {
+        "mot": "digestion",
+        "nuance": "Étape suivante : la transformation des aliments."
       }
     ],
     "trous": [
       {
-        "phrase": "Cela pouvait tenir à {action d’ingérer} de la nourriture.",
+        "phrase": "L’{absorption par la bouche} de ces baies peut provoquer de violentes douleurs.",
         "options": [
-          "l’infraction",
-          "l’innervation",
-          "l’ingestion"
+          "ingestion",
+          "cueillette",
+          "contemplation"
         ],
-        "reponse": "l’ingestion",
-        "explication": "Action d’ingérer."
+        "reponse": "ingestion",
+        "explication": "L’ingestion est le fait d’avaler une substance."
       }
     ],
     "defi": {
-      "consigne": "Utilise « ingestion » dans le récit d’un souvenir.",
+      "consigne": "Rédige une mise en garde avec le mot « ingestion ».",
       "exemples": [
-        "J’envisageai même comme dernière ressource l’ingestion quotidienne du Régent!!!",
-        "Cela pouvait tenir à l’ingestion de la nourriture."
+        "L’ingestion de ces baies peut provoquer de violentes douleurs.",
+        "La notice précise que l’effet se ressent une heure après l’ingestion du comprimé."
       ]
     }
   },
@@ -839,43 +943,52 @@
     "mot": "lamé",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Qui est enrichi de lames d’or ou d’argent, en parlant de certaines étoffes.",
-    "etymologie": "Dérivé de lame, avec le suffixe -é.",
+    "definition": "1. Se dit d’une étoffe enrichie de lames d’or ou d’argent, ou de fils à effet métallique. 2. (figuré) Qui a des reflets métalliques. 3. (nom masculin) Tissu lamé. 4. (nom masculin, escrime) Veste métallisée conductrice sur laquelle les touches sont enregistrées. 5. (technique) Usiné à la lame pour recevoir une tête de vis ou un écrou (participe passé de lamer). 6. (nom masculin) Langue afro-asiatique parlée au Tchad et au Cameroun.",
+    "etymologie": "XVIIe siècle. Dérivé de lame.",
     "exemples": [
-      "J’ai acheté des caftans en lamé.",
-      "L’ancien velours rouge des murs, lamé d’or, prenait un reflet de brasier, un ton de braise vive."
+      "La chanteuse apparut dans un fourreau lamé qui renvoyait tous les projecteurs.",
+      "Au couchant, l’étang lamé ressemblait à une plaque d’étain.",
+      "Pour le réveillon, elle a cousu une écharpe en lamé.",
+      "L’escrimeur enfile son lamé avant de monter sur la piste.",
+      "Le trou lamé permet à la tête de vis de ne pas dépasser.",
+      "Ce linguiste a recueilli des contes en lamé près de la frontière tchadienne."
     ],
     "bluffs": [
-      "Qui a beaucoup de laine, qui est fourni de laine. Se dit des moutons et des étoffes faites de laine.",
-      "Rauque, moins nette et moins libre qu’à l’ordinaire, en parlant de la voix."
+      "Se dit d’un tissu à longs poils doux qui imite la fourrure.",
+      "Se dit d’une étoffe transparente et très légère, brodée de fleurs."
     ],
     "voisins": [
       {
-        "mot": "lampant",
-        "nuance": "Propre à alimenter une lampe ou un radiateur, en parlant d’un combustible."
+        "mot": "pailleté",
+        "nuance": "Semé de petites paillettes cousues, et non tissé de fils brillants."
       },
       {
-        "mot": "ramé",
-        "nuance": "Dont le bois pousse, en parlant d’un jeune cerf."
+        "mot": "broché",
+        "nuance": "Orné de motifs tissés en relief, pas forcément métalliques."
+      },
+      {
+        "mot": "mat",
+        "nuance": "Contraire : sans éclat."
       }
     ],
     "trous": [
       {
-        "phrase": "J’ai acheté des caftans en {qui est enrichi de lames d’or ou d’argent, en parlant de certaines étoffes}.",
+        "phrase": "La chanteuse apparut dans un fourreau {tissé de fils métalliques brillants} qui renvoyait tous les projecteurs.",
         "options": [
-          "lampant",
-          "ramé",
-          "lamé"
+          "molletonné",
+          "lamé",
+          "délavé"
         ],
         "reponse": "lamé",
-        "explication": "Qui est enrichi de lames d’or ou d’argent, en parlant de certaines étoffes."
+        "explication": "Un tissu lamé est enrichi de fils ou de lames métalliques."
       }
     ],
     "defi": {
-      "consigne": "Raconte une surprise en employant « lamé ».",
+      "consigne": "Emploie « lamé » en décrivant une tenue de fête.",
       "exemples": [
-        "L’ancien velours rouge des murs, lamé d’or, prenait un reflet de brasier, un ton de braise vive.",
-        "J’ai acheté des caftans en lamé."
+        "La chanteuse apparut dans un fourreau lamé qui renvoyait tous les projecteurs.",
+        "Au couchant, l’étang lamé ressemblait à une plaque d’étain.",
+        "Pour le réveillon, elle a cousu une écharpe en lamé."
       ]
     }
   },
@@ -883,43 +996,52 @@
     "mot": "martial",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Relatif au métabolisme du fer dans un organisme.",
-    "etymologie": "De Mars dieu de la guerre chez les Romains, par l’intermédiaire du radical mart des cas autres que le nominatif et le vocatif.",
+    "definition": "1. Relatif à la guerre, qui encourage au combat. 2. Qui dénote une âme guerrière, une résolution de combattant. 3. Relatif à l’état de guerre (cour martiale, loi martiale). 4. (sports) Arts martiaux : disciplines de combat originaires d’Extrême-Orient. 5. (médecine) Relatif au fer dans l’organisme. 6. (vieilli) Qui contient du fer.",
+    "etymologie": "XIVe siècle. Emprunté au latin martialis, « relatif à Mars », dieu de la guerre. Au sens médical (XVIIe siècle), Mars désignait le fer chez les alchimistes.",
     "exemples": [
-      "Je ne connais aucun art martial.",
-      "Il fut traduit en cour martiale pour abandon de poste."
+      "La fanfare jouait un air martial pour le départ du régiment.",
+      "Il entra dans la salle d’un pas martial, le menton levé.",
+      "Le gouvernement proclama la loi martiale.",
+      "Ma fille pratique un art martial deux soirs par semaine.",
+      "La prise de sang révèle une carence en fer, que le médecin appelle carence martiale.",
+      "Ce vieux formulaire recommande un remède martial, à base de limaille."
     ],
     "bluffs": [
-      "Qui est relatif à un indice.",
-      "Relatif à l’ébouage."
+      "Qui aspire à la paix et répugne à toute violence.",
+      "Relatif à la planète Mars et à ses habitants imaginaires."
     ],
     "voisins": [
       {
-        "mot": "marinier",
-        "nuance": "Relatif à la mer, aux marins."
+        "mot": "guerrier",
+        "nuance": "Qui a trait à la guerre ou qui l’aime."
       },
       {
-        "mot": "manufacturier",
-        "nuance": "Relatif aux manufactures."
+        "mot": "belliqueux",
+        "nuance": "Qui cherche le conflit."
+      },
+      {
+        "mot": "pacifique",
+        "nuance": "Contraire : ami de la paix."
       }
     ],
     "trous": [
       {
-        "phrase": "Je ne connais aucun art {relatif au métabolisme du fer dans un organisme}.",
+        "phrase": "Il entra dans la salle d’un pas {décidé comme celui d’un soldat}, le menton levé.",
         "options": [
-          "marinier",
-          "manufacturier",
+          "traînant",
+          "feutré",
           "martial"
         ],
         "reponse": "martial",
-        "explication": "Relatif au métabolisme du fer dans un organisme."
+        "explication": "Un pas martial est ferme et guerrier."
       }
     ],
     "defi": {
-      "consigne": "Invente un dialogue où apparaît « martial ».",
+      "consigne": "Décris une attitude avec l’adjectif « martial ».",
       "exemples": [
-        "Il fut traduit en cour martiale pour abandon de poste.",
-        "Je ne connais aucun art martial."
+        "Il entra dans la salle d’un pas martial, le menton levé.",
+        "La fanfare jouait un air martial pour le départ du régiment.",
+        "Le gouvernement proclama la loi martiale."
       ]
     }
   },
@@ -927,43 +1049,53 @@
     "mot": "modelage",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Un type de massage.",
-    "etymologie": "Dérivé de modeler, avec le suffixe -age.",
+    "definition": "1. Action de modeler une matière molle (argile, cire, plâtre). 2. Ouvrage ainsi obtenu. 3. (technique) Conception et fabrication de modèles de fonderie et de gabarits. 4. Massage de bien-être pratiqué à des fins esthétiques ou de détente. 5. (figuré) Action de façonner quelqu’un ou quelque chose selon un modèle. 6. (militaire) Préparation du terrain d’opérations, notamment par l’artillerie, avant l’offensive. 7. (pédagogie) Démonstration où l’enseignant exécute une tâche en expliquant à voix haute sa démarche.",
+    "etymologie": "XIXe siècle. Dérivé de modeler.",
     "exemples": [
-      "Le modelage social influence l’apprentissage par imitation.",
-      "Le modelage de l’argile est très facile."
+      "Le mercredi, les enfants suivent un atelier de modelage.",
+      "Il a offert à sa mère un petit modelage en terre glaise.",
+      "À la fonderie, il a appris le modelage des pièces avant le moulage.",
+      "L’institut propose un modelage du visage d’une demi-heure.",
+      "Le modelage des esprits par la propagande inquiétait l’historien.",
+      "Le modelage d’artillerie dura deux jours avant l’assaut.",
+      "Le modelage consiste ici à résoudre le problème devant les élèves en disant tout ce qu’on pense."
     ],
     "bluffs": [
-      "Femme, conjointe, partenaire.",
-      "Fait de reproduire à l’identique."
+      "Art de tailler la pierre ou le bois en retirant la matière au ciseau.",
+      "Cuisson d’une poterie dans un four à très haute température."
     ],
     "voisins": [
       {
-        "mot": "jacuzzi",
-        "nuance": "Baignoire équipée d’un système de pulsion d’air et d’eau sous pression plus ou moins complexe procurant un effet massant et relaxant à son utilisateur."
+        "mot": "façonnage",
+        "nuance": "Mise en forme d’un matériau, terme large."
       },
       {
-        "mot": "moka",
-        "nuance": "Café additionné de cacao."
+        "mot": "moulage",
+        "nuance": "Reproduction d’une forme à l’aide d’un moule."
+      },
+      {
+        "mot": "sculpture",
+        "nuance": "Art plus large, qui comprend aussi la taille."
       }
     ],
     "trous": [
       {
-        "phrase": "{un type de massage} social influence l’apprentissage par imitation.",
+        "phrase": "Le mercredi, les enfants suivent un atelier de {façonnage de l’argile}.",
         "options": [
-          "Le modelage",
-          "Le jacuzzi",
-          "Le moka"
+          "modelage",
+          "peinture",
+          "vannerie"
         ],
-        "reponse": "Le modelage",
-        "explication": "Un type de massage."
+        "reponse": "modelage",
+        "explication": "Le modelage consiste à donner forme à une matière molle."
       }
     ],
     "defi": {
-      "consigne": "Écris une phrase avec « modelage » dans un contexte différent.",
+      "consigne": "Emploie « modelage » à propos d’un atelier ou d’un soin.",
       "exemples": [
-        "Le modelage de l’argile est très facile.",
-        "Le modelage social influence l’apprentissage par imitation."
+        "Le mercredi, les enfants suivent un atelier de modelage.",
+        "Il a offert à sa mère un petit modelage en terre glaise.",
+        "À la fonderie, il a appris le modelage des pièces avant le moulage."
       ]
     }
   },
@@ -971,43 +1103,50 @@
     "mot": "montoir",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Espace où les écuyers se mettent en selle.",
-    "etymologie": "Du verbe monter avec le suffixe -oir.",
+    "definition": "1. Grosse pierre, borne, billot ou escabeau qui aide à monter à cheval. 2. (locution) Le côté du montoir : le côté gauche du cheval, par où l’on monte d’ordinaire ; un cheval difficile au montoir se laisse mal monter. 3. (équitation) Endroit où les cavaliers se mettent en selle. 4. (cirque) Espace situé entre les coulisses et la piste, sous l’estrade de l’orchestre, derrière le rideau d’entrée des artistes.",
+    "etymologie": "XIVe siècle. Dérivé de monter, avec le suffixe -oir.",
     "exemples": [
-      "Pas une porte qui n’ait son montoir à bidet, en granit.",
-      "Mais je te dis que c’est la lune sur le montoir, mon vieux."
+      "Devant l’auberge, un vieux montoir de pierre sert encore de banc.",
+      "Approchez toujours par le côté du montoir, cette jument est nerveuse.",
+      "Les cavaliers attendent leur tour au montoir du centre équestre.",
+      "Au montoir, l’acrobate frotte ses mains de talc avant d’entrer en piste."
     ],
     "bluffs": [
-      "Espace carré dans lequel on range les neuf quilles.",
-      "Celui qui fait, qui vend des selles et tout ce qui concerne le harnachement du cheval."
+      "Anneau de fer scellé au mur pour attacher la bride d’un cheval.",
+      "Auge de pierre où les bêtes viennent boire."
     ],
     "voisins": [
       {
-        "mot": "monocycle",
-        "nuance": "Véhicule composé d’une selle, d’un pédalier et d’une seule roue."
+        "mot": "marchepied",
+        "nuance": "Degré qui aide à monter, surtout dans un véhicule."
       },
       {
-        "mot": "tenseur",
-        "nuance": "Élément de l’algèbre tensorielle d’un espace vectoriel."
+        "mot": "étrier",
+        "nuance": "Anneau suspendu à la selle où l’on pose le pied."
+      },
+      {
+        "mot": "escabeau",
+        "nuance": "Petit siège ou échelle qui peut servir de montoir."
       }
     ],
     "trous": [
       {
-        "phrase": "Pas une porte qui n’ait {espace où les écuyers se mettent en selle} à bidet, en granit.",
+        "phrase": "Devant l’auberge, un vieux {bloc pour se hisser en selle} de pierre sert encore de banc.",
         "options": [
-          "son monocycle",
-          "son montoir",
-          "son tenseur"
+          "abreuvoir",
+          "montoir",
+          "râtelier"
         ],
-        "reponse": "son montoir",
-        "explication": "Espace où les écuyers se mettent en selle."
+        "reponse": "montoir",
+        "explication": "Le montoir aide le cavalier à se mettre en selle."
       }
     ],
     "defi": {
-      "consigne": "Raconte une surprise en employant « montoir ».",
+      "consigne": "Emploie « montoir » dans une scène d’écurie.",
       "exemples": [
-        "Mais je te dis que c’est la lune sur le montoir, mon vieux.",
-        "Pas une porte qui n’ait son montoir à bidet, en granit."
+        "Devant l’auberge, un vieux montoir de pierre sert encore de banc.",
+        "Approchez toujours par le côté du montoir, cette jument est nerveuse.",
+        "Les cavaliers attendent leur tour au montoir du centre équestre."
       ]
     }
   },
@@ -1015,43 +1154,47 @@
     "mot": "obstétricien",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Médecin accoucheur.",
-    "etymologie": "Du latin obstetricius.",
+    "definition": "Médecin spécialiste de l’obstétrique, c’est-à-dire de la grossesse et de l’accouchement.",
+    "etymologie": "XXe siècle. Dérivé d’obstétrique, du latin obstetrix, « sage-femme ».",
     "exemples": [
-      "Je suis un obstétricien.",
-      "Les obstétriciens sont également soumis à un risque élevé de procès."
+      "L’obstétricien a rassuré les futurs parents après l’échographie.",
+      "En pleine nuit, la sage-femme a appelé l’obstétricien pour une césarienne."
     ],
     "bluffs": [
-      "Médecin spécialisé dans la radiologie.",
-      "Médecin spécialisé dans les problèmes de la bouche et de la denture."
+      "Médecin qui soigne les enfants de la naissance à l’adolescence.",
+      "Médecin chargé d’endormir les malades avant une opération."
     ],
     "voisins": [
       {
-        "mot": "hygiéniste",
-        "nuance": "Savant, médecin qui s’occupe surtout d’hygiène."
+        "mot": "accoucheur",
+        "nuance": "Terme courant et plus ancien."
       },
       {
-        "mot": "homéopathe",
-        "nuance": "Médecin qui adopte les principes de l’homéopathie."
+        "mot": "gynécologue",
+        "nuance": "Spécialiste de l’appareil génital féminin, pas seulement de la grossesse."
+      },
+      {
+        "mot": "sage-femme",
+        "nuance": "Profession médicale distincte qui suit les grossesses normales."
       }
     ],
     "trous": [
       {
-        "phrase": "Je suis {médecin accoucheur}.",
+        "phrase": "L’{homme de l’art des accouchements} a rassuré les futurs parents après l’échographie.",
         "options": [
-          "un obstétricien",
-          "un hygiéniste",
-          "un homéopathe"
+          "pédiatre",
+          "anesthésiste",
+          "obstétricien"
         ],
-        "reponse": "un obstétricien",
-        "explication": "Médecin accoucheur."
+        "reponse": "obstétricien",
+        "explication": "L’obstétricien suit les grossesses et les accouchements."
       }
     ],
     "defi": {
-      "consigne": "Utilise « obstétricien » dans le récit d’un souvenir.",
+      "consigne": "Raconte une naissance en employant « obstétricien ».",
       "exemples": [
-        "Les obstétriciens sont également soumis à un risque élevé de procès.",
-        "Je suis un obstétricien."
+        "L’obstétricien a rassuré les futurs parents après l’échographie.",
+        "En pleine nuit, la sage-femme a appelé l’obstétricien pour une césarienne."
       ]
     }
   },
@@ -1059,43 +1202,49 @@
     "mot": "orographie",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Représentation cartographique du relief pour une région donnée.",
-    "etymologie": "Mot dérivé d’orographe, avec le suffixe -ie.",
+    "definition": "1. Branche de la géographie physique qui étudie le relief, en particulier les montagnes. 2. Disposition du relief d’une région, d’un pays. 3. Représentation cartographique de ce relief. 4. Représentation en trois dimensions d’un relief, où l’échelle des hauteurs peut différer de celle des distances.",
+    "etymologie": "XIXe siècle. Composé du grec oros, « montagne », et graphein, « écrire ».",
     "exemples": [
-      "Le cirque d’Aristarque, dit Fricoulet, l’un des plus beaux spécimens de l’orographie sélénienne.",
-      "Il possédait son orographie spéciale, un système montagneux qui en faisait comme un monde à part."
+      "Passionné de sommets, il s’est spécialisé en orographie.",
+      "L’orographie de l’île explique qu’il pleuve à l’ouest et presque jamais à l’est.",
+      "Sur cette orographie murale, les courbes et les ombres font ressortir chaque vallée.",
+      "Au centre du musée, une orographie en plâtre permet de suivre du doigt les crêtes."
     ],
     "bluffs": [
-      "Représentation cartographique plane de toutes les parties du globe terrestre divisé en deux hémisphères circonscrits chacun dans un grand cercle.",
-      "Ouverture en forme d’oreille que les poissons ont de chaque côté de la tête et qui donne issue à l’eau qui est entrée dans leur bouche pour la respiration."
+      "Étude des fleuves, des lacs et de l’ensemble des eaux d’une région.",
+      "Science qui décrit les roches et date les couches du sous-sol."
     ],
     "voisins": [
       {
-        "mot": "ondine",
-        "nuance": "Créature mythique représentée avec un torse humain et une queue de poisson, sirène."
+        "mot": "relief",
+        "nuance": "La forme du terrain elle-même, mot courant."
       },
       {
-        "mot": "ionosphère",
-        "nuance": "Région entourant un objet céleste, ionisée par les radiations d’une étoile proche."
+        "mot": "hydrographie",
+        "nuance": "Étude et carte des eaux."
+      },
+      {
+        "mot": "topographie",
+        "nuance": "Relevé détaillé d’un terrain, plat ou non."
       }
     ],
     "trous": [
       {
-        "phrase": "Le cirque d’Aristarque, dit Fricoulet, l’un des plus beaux spécimens de {représentation cartographique du relief pour une région donnée} sélénienne.",
+        "phrase": "L’{agencement du relief} de l’île explique qu’il pleuve à l’ouest et presque jamais à l’est.",
         "options": [
-          "l’orographie",
-          "l’ondine",
-          "l’ionosphère"
+          "orographie",
+          "faune",
+          "toiture"
         ],
-        "reponse": "l’orographie",
-        "explication": "Représentation cartographique du relief pour une région donnée."
+        "reponse": "orographie",
+        "explication": "L’orographie désigne ici la disposition des montagnes et des vallées."
       }
     ],
     "defi": {
-      "consigne": "Emploie « orographie » en racontant la fin d’une journée.",
+      "consigne": "Explique le climat d’un lieu avec le mot « orographie ».",
       "exemples": [
-        "Il possédait son orographie spéciale, un système montagneux qui en faisait comme un monde à part.",
-        "Le cirque d’Aristarque, dit Fricoulet, l’un des plus beaux spécimens de l’orographie sélénienne."
+        "L’orographie de l’île explique qu’il pleuve à l’ouest et presque jamais à l’est.",
+        "Passionné de sommets, il s’est spécialisé en orographie."
       ]
     }
   },
@@ -1103,87 +1252,98 @@
     "mot": "ostéologique",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Relatif à l’ostéologie.",
-    "etymologie": "Dérivé d’ostéologue, avec le suffixe -ique.",
+    "definition": "Relatif à l’ostéologie, partie de l’anatomie qui étudie les os.",
+    "etymologie": "Dérivé d’ostéologie, du grec osteon, « os », et logos, « étude ».",
     "exemples": [
-      "La perspective ostéologique dont son oeil venait d’être heurté avait éveillé chez lui une chaste épouvante.",
-      "La seule pièce qui compose cet appartement est le cabinet ostéologique et la chambre de dissection de la ville."
+      "L’examen ostéologique du squelette indique qu’il s’agit d’une femme d’une quarantaine d’années.",
+      "Le muséum conserve une riche collection ostéologique d’oiseaux."
     ],
     "bluffs": [
-      "Relatif aux stalagmites.",
-      "Relatif au périscope d’un sous-marin."
+      "Relatif aux muscles et à leurs attaches.",
+      "Relatif aux manipulations qui soulagent les douleurs du dos."
     ],
     "voisins": [
       {
-        "mot": "orographique",
-        "nuance": "Relatif à l’orographie."
+        "mot": "osseux",
+        "nuance": "Fait d’os ou qui concerne l’os lui-même, pas son étude."
       },
       {
-        "mot": "hydrostatique",
-        "nuance": "Relatif à l’équilibre des liquides."
+        "mot": "anatomique",
+        "nuance": "Relatif à la structure du corps en général."
+      },
+      {
+        "mot": "ostéopathique",
+        "nuance": "Relatif à l’ostéopathie, méthode de soins manuels."
       }
     ],
     "trous": [
       {
-        "phrase": "La perspective {relatif à l’ostéologie} dont son oeil venait d’être heurté avait éveillé chez lui une chaste épouvante.",
+        "phrase": "L’examen {portant sur les os} du squelette indique qu’il s’agit d’une femme d’une quarantaine d’années.",
         "options": [
-          "orographique",
-          "hydrostatique",
-          "ostéologique"
+          "génétique",
+          "ostéologique",
+          "chimique"
         ],
         "reponse": "ostéologique",
-        "explication": "Relatif à l’ostéologie."
+        "explication": "Un examen ostéologique porte sur les os."
       }
     ],
     "defi": {
-      "consigne": "Invente un dialogue où apparaît « ostéologique ».",
+      "consigne": "Emploie « ostéologique » à propos d’une fouille.",
       "exemples": [
-        "La seule pièce qui compose cet appartement est le cabinet ostéologique et la chambre de dissection de la ville.",
-        "La perspective ostéologique dont son oeil venait d’être heurté avait éveillé chez lui une chaste épouvante."
+        "L’examen ostéologique du squelette indique qu’il s’agit d’une femme d’une quarantaine d’années.",
+        "Le muséum conserve une riche collection ostéologique d’oiseaux."
       ]
     }
   },
   {
     "mot": "paf",
     "nature": "adjectif",
-    "registre": "courant",
-    "definition": "Qualifie une pierre de construction, un marbre, de moyenne dureté.",
-    "etymologie": "Dérivé de paffé, participe passé de paffer (« se gaver »).",
+    "registre": "familier",
+    "definition": "1. (familier) Ivre. 2. (interjection) Onomatopée imitant un coup, une chute ou un événement soudain. 3. (nom masculin, vulgaire) Pénis. 4. (technique, rare) Se dit d’une pierre de construction, d’un marbre de moyenne dureté. 5. (sigle PAF) Paysage audiovisuel français.",
+    "etymologie": "Sens 1 : XIXe siècle, de paffé, participe passé de l’argot se paffer, « se gaver de vin ». Sens 2 : onomatopée. Sens 3 : origine incertaine, peut-être la même onomatopée.",
     "exemples": [
-      "Est-ce qu’il est paf aussi, le moucheron?",
-      "Porte-le dans ton corsage, et quand les méchants te voudront contrarier, paf!"
+      "À la fin du banquet, l’oncle Lucien était complètement paf.",
+      "Il a lâché l’assiette et paf, elle s’est cassée en trois.",
+      "Sorti nu de la douche, il cachait son paf avec une serviette trop petite.",
+      "Le tailleur préfère ici une pierre paf, ni trop tendre ni trop dure.",
+      "Cette animatrice est une figure connue du PAF."
     ],
     "bluffs": [
-      "Qualifie chacune des parties qui contribuent à l’intégrité d’un tout, à la différence des parties qui en constituent l’essence.",
-      "Qualifie une statue qui représente un personnage en pied."
+      "Qui est resté muet de surprise, sans savoir quoi répondre.",
+      "Qui a trop mangé et ne peut plus bouger."
     ],
     "voisins": [
       {
-        "mot": "long",
-        "nuance": "Qui couvre une distance supérieure à la moyenne dans une de ses dimensions."
+        "mot": "ivre",
+        "nuance": "Terme courant et neutre."
       },
       {
-        "mot": "pétrifié",
-        "nuance": "Transformé en pierre par pétrification."
+        "mot": "éméché",
+        "nuance": "Légèrement ivre."
+      },
+      {
+        "mot": "sobre",
+        "nuance": "Contraire : qui n’a pas bu."
       }
     ],
     "trous": [
       {
-        "phrase": "Est-ce qu’il est {qualifie une pierre de construction, un marbre, de moyenne dureté} aussi, le moucheron?",
+        "phrase": "À la fin du banquet, l’oncle Lucien était complètement {ivre}.",
         "options": [
-          "long",
-          "paf",
-          "pétrifié"
+          "vexé",
+          "enrhumé",
+          "paf"
         ],
         "reponse": "paf",
-        "explication": "Qualifie une pierre de construction, un marbre, de moyenne dureté."
+        "explication": "Familièrement, être paf, c’est être ivre."
       }
     ],
     "defi": {
-      "consigne": "Utilise « paf » dans le récit d’un souvenir.",
+      "consigne": "Emploie « paf » au sens d’ivre ou comme onomatopée.",
       "exemples": [
-        "Porte-le dans ton corsage, et quand les méchants te voudront contrarier, paf!",
-        "Est-ce qu’il est paf aussi, le moucheron?"
+        "À la fin du banquet, l’oncle Lucien était complètement paf.",
+        "Il a lâché l’assiette et paf, elle s’est cassée en trois."
       ]
     }
   },
@@ -1191,43 +1351,47 @@
     "mot": "paissant",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Se dit d’un herbivore représenté les pattes au sol et la tête paraissant paître.",
-    "etymologie": "Adjectivation du participe présent de paître.",
+    "definition": "1. Qui paît, qui broute l’herbe. 2. (héraldique) Se dit d’un herbivore représenté les pattes au sol, la tête baissée comme pour paître.",
+    "etymologie": "Participe présent de paître, du latin pascere, employé comme adjectif.",
     "exemples": [
-      "Nous vîmes des vaches paissant dans le pré.",
-      "D’ailleurs, dans la basse-cour dépeuplée, ne trouverais-je pas Baptiste paissant les herbes poussées çà et là le long des murs?"
+      "Le randonneur admire le troupeau paissant au flanc de la colline.",
+      "Le blason de la commune porte un bœuf paissant sur fond vert."
     ],
     "bluffs": [
-      "Qualifie une statue qui représente un personnage en pied.",
-      "Se dit d’un nombre, d’une grandeur pouvant être représentée sur une échelle."
+      "Qui rumine couché, les yeux à demi fermés.",
+      "Se dit, en héraldique, d’un animal dressé sur ses pattes arrière."
     ],
     "voisins": [
       {
-        "mot": "papillonnant",
-        "nuance": "Irrégulier, non linéaire, à l’image du vol du papillon."
+        "mot": "broutant",
+        "nuance": "Qui arrache l’herbe ou les feuilles pour les manger."
       },
       {
-        "mot": "pastoral",
-        "nuance": "Qui appartient aux pasteurs, aux bergers, à leurs pratiques d’élevage."
+        "mot": "pâturant",
+        "nuance": "Qui se nourrit au pâturage."
+      },
+      {
+        "mot": "rampant",
+        "nuance": "En héraldique, animal dressé, à l’opposé de la posture paissante."
       }
     ],
     "trous": [
       {
-        "phrase": "Nous vîmes des vaches {se dit d’un herbivore représenté les pattes au sol et la tête paraissant paître} dans le pré.",
+        "phrase": "Le blason de la commune porte un bœuf {représenté tête baissée pour brouter} sur fond vert.",
         "options": [
-          "papillonnant",
-          "pastoral",
-          "paissant"
+          "paissant",
+          "ailé",
+          "couronné"
         ],
         "reponse": "paissant",
-        "explication": "Se dit d’un herbivore représenté les pattes au sol et la tête paraissant paître."
+        "explication": "En héraldique, l’animal paissant baisse la tête comme pour brouter."
       }
     ],
     "defi": {
-      "consigne": "Invente un dialogue où apparaît « paissant ».",
+      "consigne": "Emploie « paissant » dans la description d’un pré ou d’un blason.",
       "exemples": [
-        "D’ailleurs, dans la basse-cour dépeuplée, ne trouverais-je pas Baptiste paissant les herbes poussées çà et là le long des murs?",
-        "Nous vîmes des vaches paissant dans le pré."
+        "Le blason de la commune porte un bœuf paissant sur fond vert.",
+        "Le randonneur admire le troupeau paissant au flanc de la colline."
       ]
     }
   },
@@ -1235,43 +1399,47 @@
     "mot": "paranormal",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Qui n’est pas explicable par la science.",
-    "etymologie": "De l’élément para- issu du grec qui signifie « à côté de » et de l’adjectif normal.",
+    "definition": "1. Qui ne trouve aucune explication dans le cours normal des phénomènes, dont la science ne peut rendre compte. 2. (nom masculin) Ensemble des phénomènes et des sujets tenus pour inexplicables.",
+    "etymologie": "XXe siècle. Composé de para-, « à côté de », et de normal.",
     "exemples": [
-      "Ziri n’a vécu aucune expérience paranormale.",
-      "Trois Étasuniens sur quatre croient en l’existence de phénomènes paranormaux."
+      "Les habitants attribuent ces bruits nocturnes à un phénomène paranormal.",
+      "Depuis son enfance, mon cousin se passionne pour le paranormal."
     ],
     "bluffs": [
-      "Qualifie une méthode scientifique utilisée pour répondre à une question légale ou judiciaire.",
-      "Qui n’est pas concevable, explicable, dont on ne peut aisément se rendre raison."
+      "Qui s’écarte de la moyenne tout en restant explicable.",
+      "Qui relève d’une maladie de l’esprit reconnue par les médecins."
     ],
     "voisins": [
       {
-        "mot": "parti",
-        "nuance": "En état d’ivresse."
+        "mot": "surnaturel",
+        "nuance": "Qui dépasse les lois de la nature, souvent avec une idée religieuse."
       },
       {
-        "mot": "possessif",
-        "nuance": "Qui marque la possession de la chose dont on parle."
+        "mot": "occulte",
+        "nuance": "Caché, lié à des pratiques secrètes."
+      },
+      {
+        "mot": "ordinaire",
+        "nuance": "Contraire : conforme au cours habituel des choses."
       }
     ],
     "trous": [
       {
-        "phrase": "Ziri n’a vécu aucune expérience {qui n’est pas explicable par la science}.",
+        "phrase": "Les habitants attribuent ces bruits nocturnes à un phénomène {inexplicable par la science}.",
         "options": [
-          "partie",
-          "possessife",
-          "paranormale"
+          "passager",
+          "paranormal",
+          "mécanique"
         ],
-        "reponse": "paranormale",
-        "explication": "Qui n’est pas explicable par la science."
+        "reponse": "paranormal",
+        "explication": "Un phénomène paranormal échappe à l’explication scientifique."
       }
     ],
     "defi": {
-      "consigne": "Emploie « paranormal » dans un titre de presse.",
+      "consigne": "Raconte un événement étrange avec « paranormal ».",
       "exemples": [
-        "Trois Étasuniens sur quatre croient en l’existence de phénomènes paranormaux.",
-        "Ziri n’a vécu aucune expérience paranormale."
+        "Les habitants attribuent ces bruits nocturnes à un phénomène paranormal.",
+        "Depuis son enfance, mon cousin se passionne pour le paranormal."
       ]
     }
   },
@@ -1279,43 +1447,48 @@
     "mot": "patronnesse",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Qui protège.",
-    "etymologie": "De l’anglais patroness (« protectrice »), féminin de patron (« protecteur ») oudérivé de patron (« protecteur »), avec le suffixe -esse.",
+    "definition": "1. (dans « dame patronnesse », souvent ironique) Se dit d’une femme qui s’occupe d’œuvres de bienfaisance. 2. (nom féminin) Femme qui patronne une œuvre de charité. 3. (vieilli) Qui protège.",
+    "etymologie": "XVIe siècle, au sens de « femme qui protège ». Dérivé de patron, avec influence de l’anglais patroness.",
     "exemples": [
-      "Elle était dame patronnesse de toutes les bonnes oeuvres.",
-      "Gorgeon était commissaire et sa femme patronnesse."
+      "Les dames patronnesses organisaient chaque hiver une vente au profit des orphelins.",
+      "La patronnesse de l’ouvroir distribuait elle-même les couvertures.",
+      "Dans ce vieux cantique, la ville invoque sa sainte patronnesse, gardienne des remparts."
     ],
     "bluffs": [
-      "Recouvert d’une housse de protection.",
-      "Qui dispose d’une protection ou qui est conçu pour résister aux chocs."
+      "Femme qui dirige une entreprise et emploie des salariés.",
+      "Sainte dont une personne a reçu le prénom à sa naissance."
     ],
     "voisins": [
       {
-        "mot": "pédagogique",
-        "nuance": "Relatif à la pédagogie."
+        "mot": "bienfaitrice",
+        "nuance": "Femme qui fait du bien, sans la nuance d’ironie."
       },
       {
-        "mot": "péristaltique",
-        "nuance": "Qui se fait par contraction."
+        "mot": "protectrice",
+        "nuance": "Proche du sens ancien."
+      },
+      {
+        "mot": "patronne",
+        "nuance": "Femme qui dirige ou sainte protectrice : sens différents."
       }
     ],
     "trous": [
       {
-        "phrase": "Elle était dame {qui protège} de toutes les bonnes oeuvres.",
+        "phrase": "La {bienveillante présidente} de l’ouvroir distribuait elle-même les couvertures.",
         "options": [
-          "patronnesse",
-          "pédagogique",
-          "péristaltique"
+          "trésorière",
+          "concierge",
+          "patronnesse"
         ],
         "reponse": "patronnesse",
-        "explication": "Qui protège."
+        "explication": "La patronnesse est la femme qui patronne une œuvre de charité."
       }
     ],
     "defi": {
-      "consigne": "Utilise « patronnesse » dans le récit d’un souvenir.",
+      "consigne": "Emploie « patronnesse » dans un récit d’autrefois.",
       "exemples": [
-        "Gorgeon était commissaire et sa femme patronnesse.",
-        "Elle était dame patronnesse de toutes les bonnes oeuvres."
+        "La patronnesse de l’ouvroir distribuait elle-même les couvertures.",
+        "Les dames patronnesses organisaient chaque hiver une vente au profit des orphelins."
       ]
     }
   },
@@ -1323,87 +1496,98 @@
     "mot": "pouffant",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Qu’on essaye en vain de contenir.",
-    "etymologie": "Adjectivation du participe présent de pouffer.",
+    "definition": "1. Se dit d’un rire que l’on essaie en vain de contenir et qui éclate. 2. Qui pouffe de rire. 3. (familier, rare) Qui fait rire, très amusant.",
+    "etymologie": "Participe présent de pouffer, dérivé de l’onomatopée pouf, employé comme adjectif.",
     "exemples": [
-      "Vous avez l’air de deux amoureux, cria-t-elle en pouffant.",
-      "Quand il est parti, nous nous sommes regardés en pouffant de rire."
+      "Un rire pouffant s’échappa du fond de la classe.",
+      "Les deux cousines, pouffantes derrière leurs mains, n’osaient plus se regarder.",
+      "Il nous a raconté une histoire pouffante sur son premier jour de travail."
     ],
     "bluffs": [
-      "Qui ne contente pas, qui ne satisfait pas.",
-      "Qui n’est pas contesté."
+      "Se dit d’un vêtement très ample et léger, gonflé d’air.",
+      "Qui respire bruyamment après un effort."
     ],
     "voisins": [
       {
-        "mot": "triomphateur",
-        "nuance": "Dont la victoire est sans conteste."
+        "mot": "irrépressible",
+        "nuance": "Qu’on ne peut retenir."
       },
       {
-        "mot": "pontifical",
-        "nuance": "Qui appartient à la dignité de pontife, d’évêque."
+        "mot": "hilare",
+        "nuance": "Qui rit largement, sans chercher à se retenir."
+      },
+      {
+        "mot": "désopilant",
+        "nuance": "Très drôle."
       }
     ],
     "trous": [
       {
-        "phrase": "Vous avez l’air de deux amoureux, cria-t-elle en {qu’on essaye en vain de contenir}.",
+        "phrase": "Un rire {mal contenu qui éclate} s’échappa du fond de la classe.",
         "options": [
-          "triomphateur",
-          "pontifical",
-          "pouffant"
+          "pouffant",
+          "forcé",
+          "méprisant"
         ],
         "reponse": "pouffant",
-        "explication": "Qu’on essaye en vain de contenir."
+        "explication": "Un rire pouffant est un rire qu’on retient mal."
       }
     ],
     "defi": {
-      "consigne": "Glisse « pouffant » dans une lettre à un ami.",
+      "consigne": "Emploie « pouffant » pour décrire un fou rire.",
       "exemples": [
-        "Quand il est parti, nous nous sommes regardés en pouffant de rire.",
-        "Vous avez l’air de deux amoureux, cria-t-elle en pouffant."
+        "Un rire pouffant s’échappa du fond de la classe.",
+        "Les deux cousines, pouffantes derrière leurs mains, n’osaient plus se regarder."
       ]
     }
   },
   {
     "mot": "rata",
     "nature": "nom masculin",
-    "registre": "courant",
-    "definition": "Mauvais ragoût.",
-    "etymologie": "Abréviation de ratatouille.",
+    "registre": "familier",
+    "definition": "1. (argot militaire) Ragoût grossier, souvent de pommes de terre ou de haricots. 2. (familier) Nourriture médiocre, peu appétissante. 3. (argot) Nourriture, repas en général. 4. (populaire, vieilli) Ratatouille, au sens de ragoût.",
+    "etymologie": "XIXe siècle. Abréviation de ratatouille.",
     "exemples": [
-      "Tom rata probablement son train.",
-      "Le chirurgien plastique rata le lifting et on lui réclama des millions en justice."
+      "À la caserne, on servait toujours le même rata aux haricots.",
+      "Je ne toucherai pas à ce rata : il sent le brûlé.",
+      "Allez, les gars, à table, le rata va refroidir !",
+      "Sa grand-mère appelait « rata » sa ratatouille de pommes de terre et de lard."
     ],
     "bluffs": [
-      "Mauvais père.",
-      "Vin de mauvaise qualité, piquette, pinard."
+      "Pain dur et sec que l’on distribuait aux marins pour les longs voyages.",
+      "Boisson chaude et amère qui remplaçait le café en temps de guerre."
     ],
     "voisins": [
       {
-        "mot": "rossard",
-        "nuance": "Mauvais cheval."
+        "mot": "ragoût",
+        "nuance": "Plat mijoté, sans idée de mauvaise qualité."
       },
       {
-        "mot": "salmis",
-        "nuance": "Ragoût de pièces de gibier, de volaille déjà rôties."
+        "mot": "tambouille",
+        "nuance": "Familier : cuisine, souvent sommaire."
+      },
+      {
+        "mot": "festin",
+        "nuance": "Contraire : repas abondant et délicieux."
       }
     ],
     "trous": [
       {
-        "phrase": "Tom {mauvais ragoût} probablement son train.",
+        "phrase": "À la caserne, on servait toujours le même {ragoût grossier} aux haricots.",
         "options": [
+          "pinard",
           "rata",
-          "rossard",
-          "salmis"
+          "biscuit"
         ],
         "reponse": "rata",
-        "explication": "Mauvais ragoût."
+        "explication": "Le rata est, en argot militaire, un ragoût sans finesse."
       }
     ],
     "defi": {
-      "consigne": "Glisse « rata » dans une lettre à un ami.",
+      "consigne": "Emploie « rata » en évoquant un repas peu réussi.",
       "exemples": [
-        "Le chirurgien plastique rata le lifting et on lui réclama des millions en justice.",
-        "Tom rata probablement son train."
+        "À la caserne, on servait toujours le même rata aux haricots.",
+        "Je ne toucherai pas à ce rata : il sent le brûlé."
       ]
     }
   },
@@ -1411,43 +1595,51 @@
     "mot": "roll",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Chariot à quatre roulettes fermé par des grilles servant à transporter des marchandises.",
-    "etymologie": "De l’anglais roll (« rouler »).",
+    "definition": "1. Chariot à quatre roulettes entouré de grilles, servant à transporter des marchandises. 2. (textile) Support ou bobine destinée à recevoir du fil ; la bobine pleine. 3. (emballage) Gros rouleau de papier ou de film. 4. (cuisine, anglicisme) Rouleau de riz garni, coupé en bouchées, à la manière japonaise. 5. (jeux, anglicisme familier) Lancer de dés ou tirage au sort. 6. (vieilli, rare) Unité de compte de 180 morues.",
+    "etymologie": "De l’anglais roll, « rouleau » et « rouler ».",
     "exemples": [
-      "Aimez-vous le rock and roll ?",
-      "Aimes-tu le rock and roll ?"
+      "L’employé pousse un roll chargé de bouteilles jusqu’au rayon.",
+      "À la filature, chaque roll vide repart vers le métier.",
+      "Il faut changer le roll de film avant d’emballer la palette suivante.",
+      "Au restaurant japonais, j’ai commandé un roll au saumon et à l’avocat.",
+      "Mon magicien est mort sur un mauvais roll.",
+      "Le vieux registre du port compte la pêche en rolls de cent quatre-vingts morues."
     ],
     "bluffs": [
-      "Navire destiné à transporter des marchandises.",
-      "Panier en corde rempli de foin, qui servait à nourrir les ânes bâtés pendant qu’ils marchaient."
+      "Plateau de bois sans roues sur lequel on empile des caisses pour les soulever.",
+      "Tapis mécanique qui achemine les colis d’un bout à l’autre d’un entrepôt."
     ],
     "voisins": [
       {
-        "mot": "wagon",
-        "nuance": "Véhicule sur rails employé par les chemins de fer pour transporter des marchandises ou des voyageurs."
+        "mot": "chariot",
+        "nuance": "Terme général pour un support roulant."
       },
       {
-        "mot": "bagel",
-        "nuance": "Pain roulé en forme d’anneau, à la texture très ferme, fait d’une pâte au levain naturel plongé brièvement dans l’eau bouillante avant d’être passé au four."
+        "mot": "transpalette",
+        "nuance": "Engin à fourches qui soulève les palettes."
+      },
+      {
+        "mot": "maki",
+        "nuance": "Rouleau japonais entouré d’algue."
       }
     ],
     "trous": [
       {
-        "phrase": "Aimez-vous le rock and {chariot à quatre roulettes fermé par des grilles servant à transporter des marchandises} ?",
+        "phrase": "L’employé pousse un {chariot grillagé à roulettes} chargé de bouteilles jusqu’au rayon.",
         "options": [
-          "wagon",
-          "roll",
-          "bagel"
+          "cageot",
+          "escabeau",
+          "roll"
         ],
         "reponse": "roll",
-        "explication": "Chariot à quatre roulettes fermé par des grilles servant à transporter des marchandises."
+        "explication": "Un roll est un chariot grillagé qui sert à la manutention."
       }
     ],
     "defi": {
-      "consigne": "Emploie « roll » en racontant la fin d’une journée.",
+      "consigne": "Emploie « roll » dans une scène de travail en magasin.",
       "exemples": [
-        "Aimes-tu le rock and roll ?",
-        "Aimez-vous le rock and roll ?"
+        "L’employé pousse un roll chargé de bouteilles jusqu’au rayon.",
+        "À la filature, chaque roll vide repart vers le métier."
       ]
     }
   },
@@ -1455,43 +1647,47 @@
     "mot": "roucoulant",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Qui roucoule.",
-    "etymologie": "Adjectivation du participe présent de roucouler.",
+    "definition": "1. Qui roucoule, en parlant du pigeon ou de la tourterelle. 2. (figuré, souvent plaisant) Se dit d’une voix, de propos tendres et langoureux.",
+    "etymologie": "Participe présent de roucouler, formé sur une onomatopée, employé comme adjectif.",
     "exemples": [
-      "Ce n’est pas qu’il serait difficile à nos tourtereaux ici roucoulant de se mettre à la mode.",
-      "Ça arrive, en roucoulant, de vrai, qu’i m’dit, et quand ça pète, tu parles d’un barouf, qu’i’ m’dit."
+      "Un pigeon roucoulant se promène sur le rebord de la fenêtre.",
+      "D’un ton roucoulant, il lui demanda de rester encore un peu."
     ],
     "bluffs": [
-      "Qui concerne une demande.",
-      "Qui intrigue."
+      "Se dit d’un oiseau qui imite la parole humaine.",
+      "Se dit d’une voix rauque et cassée par les cris."
     ],
     "voisins": [
       {
-        "mot": "ressassant",
-        "nuance": "Qui ressasse, qui revient sans cesse sur le même sujet."
+        "mot": "langoureux",
+        "nuance": "Qui exprime une tendresse alanguie."
       },
       {
-        "mot": "rebondissant",
-        "nuance": "Qui ricoche."
+        "mot": "mélodieux",
+        "nuance": "Agréable à entendre, sans idée amoureuse."
+      },
+      {
+        "mot": "criard",
+        "nuance": "Contraire : aigu et désagréable."
       }
     ],
     "trous": [
       {
-        "phrase": "Ce n’est pas qu’il serait difficile à nos tourtereaux ici {qui roucoule} de se mettre à la mode.",
+        "phrase": "D’un ton {tendre et langoureux}, il lui demanda de rester encore un peu.",
         "options": [
-          "ressassant",
-          "rebondissant",
-          "roucoulant"
+          "roucoulant",
+          "bourru",
+          "métallique"
         ],
         "reponse": "roucoulant",
-        "explication": "Qui roucoule."
+        "explication": "Une voix roucoulante est douce et amoureuse."
       }
     ],
     "defi": {
-      "consigne": "Raconte une surprise en employant « roucoulant ».",
+      "consigne": "Emploie « roucoulant » à propos d’un oiseau ou d’un amoureux.",
       "exemples": [
-        "Ça arrive, en roucoulant, de vrai, qu’i m’dit, et quand ça pète, tu parles d’un barouf, qu’i’ m’dit.",
-        "Ce n’est pas qu’il serait difficile à nos tourtereaux ici roucoulant de se mettre à la mode."
+        "D’un ton roucoulant, il lui demanda de rester encore un peu.",
+        "Un pigeon roucoulant se promène sur le rebord de la fenêtre."
       ]
     }
   },
@@ -1499,43 +1695,48 @@
     "mot": "scieur",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Celui dont le métier est de scier.",
-    "etymologie": "Dérivé de scier, avec le suffixe -eur.",
+    "definition": "1. Ouvrier dont le métier est de scier (le bois, la pierre, le marbre) ; scieur de long : celui qui débitait les troncs en planches dans le sens de la longueur. 2. (au féminin, scieuse) Machine à scier. 3. (adjectif, rare) Relatif à Scye, commune de Haute-Saône.",
+    "etymologie": "XIIIe siècle. Dérivé de scier. Sens 3 : du nom de Scye.",
     "exemples": [
-      "Il se fit scieur de long, et, admirablement servi par sa force herculéenne, gagna de six à sept francs par jour.",
-      "Je n’ai pas l’amour de moudre du blé breton, pas plus que les scieurs de long de scier des poutres où il y a des clous."
+      "Mon arrière-grand-père était scieur de long dans les forêts du Morvan.",
+      "La nouvelle scieuse débite en une heure ce qui prenait une journée au scieur.",
+      "Le bulletin scieur annonce la fête du village de Scye."
     ],
     "bluffs": [
-      "Celui qui fait métier d’étamer.",
-      "Celui qui fait métier d’accorder certains instruments de musique."
+      "Ouvrier qui abat les arbres à la hache dans la forêt.",
+      "Artisan qui assemble les planches pour fabriquer des tonneaux."
     ],
     "voisins": [
       {
-        "mot": "tanneur",
-        "nuance": "Celui dont le métier est de tanner des cuirs, de vendre des cuirs tannés."
+        "mot": "sciage",
+        "nuance": "L’action de scier elle-même."
       },
       {
-        "mot": "raccommodeur",
-        "nuance": "Celui qui fait métier de raccommoder certaines choses."
+        "mot": "bûcheron",
+        "nuance": "Celui qui abat les arbres."
+      },
+      {
+        "mot": "menuisier",
+        "nuance": "Celui qui travaille le bois déjà débité."
       }
     ],
     "trous": [
       {
-        "phrase": "Il se fit {celui dont le métier est de scier} de long, et, admirablement servi par sa force herculéenne, gagna de six à sept francs par jour.",
+        "phrase": "Mon arrière-grand-père était {spécialiste du sciage} de long dans les forêts du Morvan.",
         "options": [
-          "tanneur",
+          "marchand",
           "scieur",
-          "raccommodeur"
+          "guetteur"
         ],
         "reponse": "scieur",
-        "explication": "Celui dont le métier est de scier."
+        "explication": "Le scieur de long débitait les troncs en planches."
       }
     ],
     "defi": {
-      "consigne": "Emploie « scieur » en racontant la fin d’une journée.",
+      "consigne": "Emploie « scieur » à propos d’un métier d’autrefois.",
       "exemples": [
-        "Je n’ai pas l’amour de moudre du blé breton, pas plus que les scieurs de long de scier des poutres où il y a des clous.",
-        "Il se fit scieur de long, et, admirablement servi par sa force herculéenne, gagna de six à sept francs par jour."
+        "Mon arrière-grand-père était scieur de long dans les forêts du Morvan.",
+        "La nouvelle scieuse débite en une heure ce qui prenait une journée au scieur."
       ]
     }
   },
@@ -1543,43 +1744,48 @@
     "mot": "supination",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Position d’une personne couchée sur le dos, dont les bras et les jambes reposent à plat.",
-    "etymologie": "Du latin supinatio, dérivé de supinare (« coucher sur le dos, renverser en arrière, lever en l’air »).",
+    "definition": "1. (anatomie) Mouvement de rotation de l’avant-bras qui tourne la paume de la main vers le haut ; position qui en résulte. 2. (anatomie) Mouvement ou position du pied dont le bord intérieur se relève, l’appui se portant sur le bord extérieur. 3. (didactique) Position d’une personne couchée sur le dos, bras et jambes à plat.",
+    "etymologie": "XVIIe siècle. Dérivé savant du latin supinare, « renverser sur le dos, renverser en arrière ».",
     "exemples": [
-      "Les tractions en pronation sont plus difficiles que celles en supination.",
-      "Puis, par un mouvement inverse, il reploya sa main en supination, c’est-à-dire qu’il en retourna la paume, en l’élevant vers le zénith."
+      "La kinésithérapeute me demande de tourner la main en supination, paume vers le ciel.",
+      "L’usure de ses semelles sur le bord extérieur trahit une supination du pied.",
+      "Le blessé fut installé en supination sur le brancard."
     ],
     "bluffs": [
-      "Argent appliqué en couches très minces sur la superficie de quelque ouvrage.",
-      "Femme exerçant une position dominante dans une relation sadomasochiste."
+      "Rotation de l’avant-bras qui tourne la paume de la main vers le sol.",
+      "Action de plier le coude pour rapprocher la main de l’épaule."
     ],
     "voisins": [
       {
-        "mot": "gravelle",
-        "nuance": "Couche de tartre tapissant la paroi intérieure d’un tonneau ayant contenu du vin."
+        "mot": "pronation",
+        "nuance": "Mouvement contraire, paume vers le bas."
       },
       {
-        "mot": "déclive",
-        "nuance": "Fait d’imposer au corps une position inclinée où la tête est située au point le plus bas, en particulier pour favoriser l’expectoration."
+        "mot": "décubitus",
+        "nuance": "Position d’un corps allongé."
+      },
+      {
+        "mot": "rotation",
+        "nuance": "Mouvement autour d’un axe, terme général."
       }
     ],
     "trous": [
       {
-        "phrase": "Les tractions en pronation sont plus difficiles que celles en {position d’une personne couchée sur le dos, dont les bras et les jambes reposent à plat}.",
+        "phrase": "La kinésithérapeute me demande de tourner la main en {rotation paume vers le haut}, paume vers le ciel.",
         "options": [
-          "gravelle",
-          "supination",
-          "déclive"
+          "pronation",
+          "flexion",
+          "supination"
         ],
         "reponse": "supination",
-        "explication": "Position d’une personne couchée sur le dos, dont les bras et les jambes reposent à plat."
+        "explication": "En supination, la paume est tournée vers le haut."
       }
     ],
     "defi": {
-      "consigne": "Emploie « supination » en racontant la fin d’une journée.",
+      "consigne": "Emploie « supination » dans une consigne de rééducation.",
       "exemples": [
-        "Puis, par un mouvement inverse, il reploya sa main en supination, c’est-à-dire qu’il en retourna la paume, en l’élevant vers le zénith.",
-        "Les tractions en pronation sont plus difficiles que celles en supination."
+        "La kinésithérapeute me demande de tourner la main en supination, paume vers le ciel.",
+        "L’usure de ses semelles sur le bord extérieur trahit une supination du pied."
       ]
     }
   },
@@ -1587,43 +1793,48 @@
     "mot": "tertulia",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "Forum, lieu public de réunion.",
-    "etymologie": "De l’espagnol tertulia : « mot qui commence à s’acclimater chez nous » souligne Littré.",
+    "definition": "1. (Espagne) Réunion habituelle d’amis ou de connaissances qui causent, souvent au café ou dans un salon. 2. Lieu public de réunion, forum. 3. (Espagne, médias) Émission de radio ou de télévision où des chroniqueurs débattent de l’actualité.",
+    "etymologie": "Mot espagnol, d’origine incertaine ; Littré le signalait comme commençant à s’acclimater en français.",
     "exemples": [
-      "Jamais soirée élégante ne lui avait inspiré plus d’ennui, il donnait à tous les diables la marquise de Benavidès et sa tertulia.",
-      "Café Marigny, place Dauphine, tout cela est parti, il reste les tertulias, les cafés chantants."
+      "Chaque jeudi soir, la tertulia du café réunit un libraire, deux peintres et un retraité.",
+      "La place du village est devenue une tertulia où chacun vient commenter les nouvelles.",
+      "Il écoute en voiture la tertulia politique de la radio madrilène."
     ],
     "bluffs": [
-      "Lieu où l’on garde le Trésor public, administration du Trésor, des finances de l’État.",
-      "Officière publique préposée au greffe."
+      "Sieste prolongée que l’on fait en Espagne aux heures chaudes.",
+      "Tournée des bars où l’on grignote de petites assiettes debout."
     ],
     "voisins": [
       {
-        "mot": "fantasia",
-        "nuance": "Réunion du club des haschischins, ou consommateurs de dawamesk."
+        "mot": "cénacle",
+        "nuance": "Cercle restreint d’écrivains ou d’artistes."
       },
       {
-        "mot": "take",
-        "nuance": "Prise de position publique."
+        "mot": "causerie",
+        "nuance": "Conversation familière ou petit exposé."
+      },
+      {
+        "mot": "salon",
+        "nuance": "Réunion mondaine tenue chez un particulier."
       }
     ],
     "trous": [
       {
-        "phrase": "Jamais soirée élégante ne lui avait inspiré plus d’ennui, il donnait à tous les diables la marquise de Benavidès et {forum, lieu public de réunion}.",
+        "phrase": "Chaque jeudi soir, la {réunion d’habitués} du café réunit un libraire, deux peintres et un retraité.",
         "options": [
-          "sa tertulia",
-          "sa fantasia",
-          "sa take"
+          "tertulia",
+          "corrida",
+          "sieste"
         ],
-        "reponse": "sa tertulia",
-        "explication": "Forum, lieu public de réunion."
+        "reponse": "tertulia",
+        "explication": "Une tertulia est une réunion où l’on vient converser."
       }
     ],
     "defi": {
-      "consigne": "Emploie « tertulia » en racontant la fin d’une journée.",
+      "consigne": "Décris une soirée à Madrid avec le mot « tertulia ».",
       "exemples": [
-        "Café Marigny, place Dauphine, tout cela est parti, il reste les tertulias, les cafés chantants.",
-        "Jamais soirée élégante ne lui avait inspiré plus d’ennui, il donnait à tous les diables la marquise de Benavidès et sa tertulia."
+        "Chaque jeudi soir, la tertulia du café réunit un libraire, deux peintres et un retraité.",
+        "La place du village est devenue une tertulia où chacun vient commenter les nouvelles."
       ]
     }
   },
@@ -1631,43 +1842,47 @@
     "mot": "torero",
     "nature": "nom masculin",
     "registre": "courant",
-    "definition": "Celui qui affronte le taureau lors d’une corrida, qu’il soit matador ou membre de la cuadrilla.",
-    "etymologie": "De l’espagnol torero (sens identique) de toro (« taureau »).",
+    "definition": "1. Homme qui combat le taureau, à pied ou à cheval, selon les règles de la corrida, matador ou membre de son équipe. 2. (figuré, rare) Personne qui affronte un danger avec panache.",
+    "etymologie": "XVIIIe siècle. Mot espagnol, du latin taurarius, gladiateur combattant les taureaux, dérivé de taurus, « taureau ».",
     "exemples": [
-      "Non, répondit le torero en attachant son regard profond sur Militona.",
-      "Elle cause de ceci, de cela, avec le torero."
+      "Le torero salua la foule avant de déployer sa cape.",
+      "En traversant le boulevard entre les camions, il jouait les toreros."
     ],
     "bluffs": [
-      "Engorgement ou allongement de la membrane qui tapisse le palais du cheval.",
-      "Réunion à huis clos des membres d’un parti politique."
+      "Cavalier qui garde à cheval les troupeaux dans les grandes plaines.",
+      "Président qui dirige la course et accorde les récompenses."
     ],
     "voisins": [
       {
-        "mot": "chulo",
-        "nuance": "Toréro à pied qui excite le taureau en agitant une cape aux couleurs vives."
+        "mot": "matador",
+        "nuance": "Le torero chargé de la mise à mort."
       },
       {
-        "mot": "pharynx",
-        "nuance": "Cavité musculo-membraneuse, séparée de la bouche par le voile du palais et se continuant par l’œsophage."
+        "mot": "picador",
+        "nuance": "Cavalier armé d’une pique."
+      },
+      {
+        "mot": "toréador",
+        "nuance": "Forme vieillie ou d’opéra."
       }
     ],
     "trous": [
       {
-        "phrase": "Non, répondit {celui qui affronte le taureau lors d’une corrida, qu’il soit matador ou membre de la cuadrilla} en attachant son regard profond sur Militona.",
+        "phrase": "Le {combattant de l’arène} salua la foule avant de déployer sa cape.",
         "options": [
-          "le chulo",
-          "le torero",
-          "le pharynx"
+          "picador",
+          "torero",
+          "gardian"
         ],
-        "reponse": "le torero",
-        "explication": "Celui qui affronte le taureau lors d’une corrida, qu’il soit matador ou membre de la cuadrilla."
+        "reponse": "torero",
+        "explication": "Le torero affronte le taureau dans l’arène."
       }
     ],
     "defi": {
-      "consigne": "Raconte une surprise en employant « torero ».",
+      "consigne": "Emploie « torero » au sens propre ou figuré.",
       "exemples": [
-        "Elle cause de ceci, de cela, avec le torero.",
-        "Non, répondit le torero en attachant son regard profond sur Militona."
+        "Le torero salua la foule avant de déployer sa cape.",
+        "En traversant le boulevard entre les camions, il jouait les toreros."
       ]
     }
   },
@@ -1675,43 +1890,47 @@
     "mot": "védique",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Relatif aux védas.",
-    "etymologie": "Dérivé de véda, avec le suffixe -ique.",
+    "definition": "1. Relatif au Véda, aux textes sacrés de l’Inde ancienne, ou au védisme. 2. (nom masculin) Le védique : forme ancienne du sanscrit dans laquelle sont rédigés les Védas.",
+    "etymologie": "XIXe siècle. Dérivé de Véda, mot sanscrit signifiant « savoir ».",
     "exemples": [
-      "Qu’on lise le Rig-Véda, le Véda vraiment védique.",
-      "Pour la retrouver, j’essayai de reprendre mes livres, et je commençai la lecture d’une étude sur les poèmes védiques."
+      "Indra occupe une grande place dans le panthéon védique.",
+      "Cette étudiante apprend le védique pour lire les hymnes dans le texte."
     ],
     "bluffs": [
-      "Relatif au cheval, à l’équitation ou à l’hippologie.",
-      "Relatif aux bronches."
+      "Relatif à l’enseignement du Bouddha et à ses monastères.",
+      "Relatif aux anciens prêtres des Gaulois."
     ],
     "voisins": [
       {
-        "mot": "générique",
-        "nuance": "Relatif au genre."
+        "mot": "brahmanique",
+        "nuance": "Relatif au brahmanisme, qui prolonge la religion des Védas."
       },
       {
-        "mot": "sympathique",
-        "nuance": "Relatif à la sympathie."
+        "mot": "sanscrit",
+        "nuance": "Langue savante de l’Inde, dont le védique est la forme ancienne."
+      },
+      {
+        "mot": "hindou",
+        "nuance": "Relatif à l’hindouisme, bien plus large et plus récent."
       }
     ],
     "trous": [
       {
-        "phrase": "Qu’on lise le Rig-Véda, le Véda vraiment {relatif aux védas}.",
+        "phrase": "Indra occupe une grande place dans le panthéon {de la religion des Védas}.",
         "options": [
-          "védique",
-          "générique",
-          "sympathique"
+          "grec",
+          "celtique",
+          "védique"
         ],
         "reponse": "védique",
-        "explication": "Relatif aux védas."
+        "explication": "Védique signifie relatif aux Védas."
       }
     ],
     "defi": {
-      "consigne": "Fais deviner le sens de « védique » en l’employant dans une phrase.",
+      "consigne": "Emploie « védique » à propos de l’Inde ancienne.",
       "exemples": [
-        "Pour la retrouver, j’essayai de reprendre mes livres, et je commençai la lecture d’une étude sur les poèmes védiques.",
-        "Qu’on lise le Rig-Véda, le Véda vraiment védique."
+        "Indra occupe une grande place dans le panthéon védique.",
+        "Cette étudiante apprend le védique pour lire les hymnes dans le texte."
       ]
     }
   },
@@ -1719,43 +1938,51 @@
     "mot": "vitreux",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "Qui est de la nature du verre ou la pâte de verre.",
-    "etymologie": "Du latin vitrosus.",
+    "definition": "1. De la nature du verre. 2. (géologie) Se dit d’une roche constituée en totalité ou en grande partie de verre. 3. (physique, chimie) Qui n’est pas formé de cristaux ; amorphe. 4. Plus ou moins translucide, qui ressemble au verre par son aspect. 5. Qui manque de brillant, terne, en parlant d’une lumière, d’un œil, d’un regard.",
+    "etymologie": "XIIIe siècle. Dérivé de vitre.",
     "exemples": [
-      "L’œil était vitreux, la langue rouge et criblée de pustules.",
-      "Son oeil vitreux exprima une terreur invincible."
+      "L’émail de ce vase forme une couche vitreuse.",
+      "L’obsidienne est une roche vitreuse née d’une lave refroidie très vite.",
+      "Chauffé, ce polymère quitte son état vitreux et devient souple.",
+      "Cette porcelaine a un aspect vitreux qui laisse deviner l’ombre des doigts.",
+      "Fiévreux, il nous regardait d’un œil vitreux."
     ],
     "bluffs": [
-      "Qui est de la nature de l’eau.",
-      "Relatif au verre ou à sa fabrication."
+      "Qui est rempli de petits trous laissant passer l’eau.",
+      "Qui brille d’un éclat vif et changeant, comme une pierre précieuse."
     ],
     "voisins": [
       {
-        "mot": "schisteux",
-        "nuance": "Qui est de la nature du schiste."
+        "mot": "vitrifié",
+        "nuance": "Transformé en verre ou recouvert d’une couche de verre."
       },
       {
-        "mot": "laineux",
-        "nuance": "Qui a beaucoup de laine, qui est fourni de laine. Se dit des moutons et des étoffes faites de laine."
+        "mot": "amorphe",
+        "nuance": "Sans structure cristalline."
+      },
+      {
+        "mot": "éclatant",
+        "nuance": "Contraire du sens « terne »."
       }
     ],
     "trous": [
       {
-        "phrase": "L’œil était {qui est de la nature du verre ou la pâte de verre}, la langue rouge et criblée de pustules.",
+        "phrase": "Fiévreux, il nous regardait d’un œil {terne et sans expression}.",
         "options": [
-          "schisteux",
-          "laineux",
-          "vitreux"
+          "vitreux",
+          "malicieux",
+          "perçant"
         ],
         "reponse": "vitreux",
-        "explication": "Qui est de la nature du verre ou la pâte de verre."
+        "explication": "Un œil vitreux a perdu son éclat."
       }
     ],
     "defi": {
-      "consigne": "Raconte une surprise en employant « vitreux ».",
+      "consigne": "Emploie « vitreux » à propos d’un matériau ou d’un regard.",
       "exemples": [
-        "Son oeil vitreux exprima une terreur invincible.",
-        "L’œil était vitreux, la langue rouge et criblée de pustules."
+        "Fiévreux, il nous regardait d’un œil vitreux.",
+        "L’émail de ce vase forme une couche vitreuse.",
+        "L’obsidienne est une roche vitreuse née d’une lave refroidie très vite."
       ]
     }
   }
