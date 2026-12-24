@@ -467,12 +467,14 @@
     "mot": "collection",
     "nature": "nom féminin",
     "registre": "courant",
-    "definition": "1. Réunion d’objets de même nature rassemblés par goût ou par curiosité (collection de timbres, de papillons) ; 2. Ensemble de livres ou de disques publiés sous un titre commun, avec une présentation commune (collection de poche) ; 3. (mode) Ensemble des modèles présentés par un créateur pour une saison ; 4. (familier) Grande quantité de personnes ou de choses (une collection de ratés) ; 5. (médecine) Amas de liquide (pus, sang) dans une cavité du corps ; 6. (mathématiques, informatique) Ensemble d’éléments regroupés dans une même structure.",
-    "etymologie": "Du latin collectio (« action de recueillir, réunion »), dérivé de colligere (« réunir, recueillir »). Mot absent de l’Académie.",
+    "definition": "1. Ensemble d’objets de même sorte réunis par goût, par curiosité, ou pour leur valeur artistique, scientifique ou documentaire. 2. (Édition) Série d’ouvrages ou de disques publiés sur un même thème ou sous une présentation commune. 3. Ensemble, suite des numéros d’un périodique. 4. (Mode) Ensemble des nouveaux modèles créés par un couturier pour une saison. 5. Ensemble d’échantillons des produits qu’un fabricant propose à sa clientèle. 6. (Familier, ironique) Grande quantité de personnes ou de choses. 7. (Médecine) Amas d’une substance (pus, sang) dans une partie du corps. 8. (Mathématiques, informatique) Ensemble d’éléments regroupés dans une même structure.",
+    "etymologie": "Du latin collectio, « action de recueillir, de rassembler ». Attesté au XIVᵉ siècle au sens d’« amas de pus », au XVIIᵉ siècle au sens moderne.",
     "exemples": [
       "Mon grand-père range sa collection de timbres dans de gros classeurs bleus.",
       "Ce roman vient de paraître dans une collection de poche.",
+      "La bibliothèque conserve la collection complète de ce journal depuis son premier numéro.",
       "La styliste a dévoilé sa collection d’été sur un podium vide.",
+      "Le représentant a étalé sur la table sa nouvelle collection de papiers peints.",
       "Ce soir-là, j’ai croisé toute une collection de personnages bizarres dans le train.",
       "Le médecin a drainé la collection purulente qui s’était formée sous l’abcès.",
       "Dans ce programme, une collection regroupe plusieurs valeurs sous un même nom."
@@ -1072,7 +1074,7 @@
     "nature": "nom masculin",
     "registre": "courant",
     "definition": "1. Luminaire élevé posé sur le sol d’une pièce ; 2. Colonne portant une lanterne qui éclaire une voie publique (réverbère) ; 3. (antiquité, rare) Support de lampes, candélabre.",
-    "etymologie": "Du latin lampadarius (« porte-flambeau »). Mot absent de l’Académie.",
+    "etymologie": "Du latin médiéval lampadarium, « chandelier ». Attesté au XVIᵉ siècle au sens de « support de lampes ».",
     "exemples": [
       "Dans le salon, un lampadaire éclaire le fauteuil de lecture.",
       "Les lampadaires de l’avenue s’allument dès le début de la nuit.",
@@ -1580,10 +1582,12 @@
     "mot": "répandu",
     "nature": "adjectif",
     "registre": "courant",
-    "definition": "1. Courant, habituel, largement diffusé (un usage très répandu) ; 2. Étendu ou éparpillé sur une surface, en parlant d’un liquide, d’une poudre, d’une odeur, d’une lumière (du lait répandu sur la table) ; 3. Propagé, communiqué à beaucoup de gens (une rumeur répandue) ; 4. (vieilli) En parlant d’une personne, qui fréquente beaucoup le monde, très mondain.",
-    "etymologie": "Participe passé adjectivé du verbe répandre. Mot absent de l’Académie sous cette forme.",
+    "definition": "1. Fréquent, qui se trouve en abondance dans un lieu. 2. Partagé par un grand nombre de personnes, courant (usage, opinion, prénom). 3. Épars, disséminé. 4. Versé, étalé ou éparpillé sur une surface ou dans l’air (liquide, poudre, odeur, lumière). 5. Propagé, communiqué à beaucoup de gens. 6. (Vieilli) Se dit d’une personne qui fréquente beaucoup le monde et a de nombreuses relations.",
+    "etymologie": "Participe passé de répandre, adjectif attesté au XIIIᵉ siècle.",
     "exemples": [
-      "Ce prénom est très répandu dans la région depuis un siècle.",
+      "Cette espèce d’oiseau est très répandue dans la région.",
+      "Ce prénom est très répandu depuis un siècle.",
+      "Des hameaux répandus dans la montagne gardaient leurs vieux toits de lauze.",
       "Elle a épongé le lait répandu sur la table de la cuisine.",
       "La rumeur répandue dans le village a fini par faire le tour du canton.",
       "Le comte était fort répandu dans les salons de la capitale."
@@ -1608,20 +1612,20 @@
     ],
     "trous": [
       {
-        "phrase": "Ce prénom est très {courant, habituel un peu partout} dans la région depuis un siècle.",
+        "phrase": "Ce prénom est très {courant, partagé par beaucoup de gens} depuis un siècle.",
         "options": [
           "répandu",
           "inconnu",
           "oublié"
         ],
         "reponse": "répandu",
-        "explication": "Un prénom répandu est courant un peu partout."
+        "explication": "Un prénom répandu est courant, beaucoup de gens le portent."
       }
     ],
     "defi": {
       "consigne": "Emploie « répandu » pour une coutume, un liquide ou une nouvelle.",
       "exemples": [
-        "Ce prénom est très répandu dans la région depuis un siècle.",
+        "Ce prénom est très répandu depuis un siècle.",
         "Elle a épongé le lait répandu sur la table de la cuisine.",
         "La rumeur répandue dans le village a fini par faire le tour du canton."
       ]
@@ -1828,11 +1832,12 @@
     "mot": "tâcher",
     "nature": "verbe",
     "registre": "courant",
-    "definition": "1. (tâcher de + infinitif) S’efforcer de, faire des efforts pour ; 2. (familier) Tâcher que + subjonctif : faire en sorte que ; 3. (vieilli) Travailler à une tâche, s’y appliquer.",
-    "etymologie": "Dérivé de tâche, lui-même issu du latin médiéval tasca, apparenté à taxare.",
+    "definition": "1. (Tâcher de + infinitif) S’efforcer de mener à bien quelque chose, faire des efforts pour. 2. (Tâcher que + subjonctif) Faire en sorte que. 3. (Vieilli) Tâcher à + infinitif : s’efforcer de. 4. (Vieilli) Travailler à une tâche, s’y appliquer.",
+    "etymologie": "Dérivé de tâche, attesté au XIVᵉ siècle ; tâche vient du latin médiéval tasca, apparenté à taxare.",
     "exemples": [
       "Tâche de rentrer avant la nuit, il va pleuvoir.",
       "Tâchez que tout soit prêt pour l’arrivée des invités.",
+      "Il tâchait à dissimuler son embarras.",
       "L’ouvrier tâchait à sa besogne depuis l’aube sans lever la tête."
     ],
     "bluffs": [
