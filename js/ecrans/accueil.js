@@ -23,11 +23,15 @@ export function dessiner(app) {
     tuileRituel = el("div", { class: "tuile" }, el("span", { class: "emoji" }, "🌙"),
       el("div", {}, el("div", { class: "t" }, "Rien de neuf aujourd'hui"), el("div", { class: "s" }, "Tous tes mots sont à jour. Le mode libre t'attend.")));
   } else {
-    const reste = new Set(rituel.etapes.slice(rituel.index).map(e => e.mot)).size;
+    const restantes = rituel.etapes.slice(rituel.index);
+    const nbRappels = restantes.filter(e => e.type === "rappel").length;
+    const nbNouveaux = new Set(restantes.filter(e => e.type !== "rappel").map(e => e.mot)).size;
+    const detail = [nbNouveaux && `${pluriel(nbNouveaux, "mot")} ${nbNouveaux > 1 ? "nouveaux" : "nouveau"}`, nbRappels && pluriel(nbRappels, "rappel")]
+      .filter(Boolean).join(" + ");
     tuileRituel = el("button", { class: "tuile principale", onclick: () => app.aller("rituel") },
       el("span", { class: "emoji" }, "☀️"),
       el("div", {}, el("div", { class: "t" }, rituel.index ? "Reprendre le rituel" : "Rituel du jour"),
-        el("div", { class: "s" }, `${pluriel(reste, "mot")} · 3 à 5 minutes`)));
+        el("div", { class: "s" }, detail)));
   }
 
   const tuiles = [tuileRituel];
