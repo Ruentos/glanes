@@ -2,7 +2,7 @@
 
 Glanes est une PWA de vocabulaire français, sans framework (modules ES), installée hors connexion. Elle est en ligne sur https://ruentos.github.io/glanes/ ; le dépôt est `Ruentos/glanes`. La branche locale `master` suit `origin/main`.
 
-Reprise du 17 décembre après la publication de la version glanes-v640. Le rituel propose cinq mots nouveaux si disponibles, un Mot juste en cas de découverte, puis jusqu’à cinq rappels en plus (publié le 29/12, glanes-v708). La version glanes-v709 (29/12, locale, non publiée) ne supprime plus que les caches de Glanes, pour cohabiter avec Angloword sur la même adresse. Les sessions déjà créées sont conservées. Le bilan distingue score et maîtrise. Le mode libre affiche les 24 760 mots distincts accessibles au tirage actuel.
+Reprise du 17 décembre après la publication de la version glanes-v640. Le rituel propose cinq mots nouveaux si disponibles, un Mot juste en cas de découverte, puis jusqu’à cinq rappels en plus (publié le 29/12, glanes-v708). La version glanes-v709 (29/12, publiée) ne supprime plus que les caches de Glanes, pour cohabiter avec Angloword sur la même adresse. Les sessions déjà créées sont conservées. Le bilan distingue score et maîtrise. Le mode libre affiche les 24 760 mots distincts accessibles au tirage actuel.
 
 Langue verte propose désormais un Bluff indépendant de cinq mots et le dictionnaire. Positions équilibrées sur six cartes en rituel et en mode libre. Guigne et boudoir corrigés pour ne plus présenter un sens réel comme faux.
 
