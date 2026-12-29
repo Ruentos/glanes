@@ -1,5 +1,5 @@
 // Cache hors ligne de Glanes. Incrémenter VERSION à chaque changement de fichier.
-const VERSION = "glanes-v708";
+const VERSION = "glanes-v709";
 const FICHIERS = [
   "./", "index.html", "manifest.json", "css/app.css",
   "js/app.js", "js/donnees.js",
@@ -17,7 +17,7 @@ self.addEventListener("install", e => {
 
 self.addEventListener("activate", e => {
   e.waitUntil(caches.keys()
-    .then(cles => Promise.all(cles.filter(k => k !== VERSION).map(k => caches.delete(k))))
+    .then(cles => Promise.all(cles.filter(k => k.startsWith("glanes-") && k !== VERSION).map(k => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 
