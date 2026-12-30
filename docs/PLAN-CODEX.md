@@ -6,6 +6,8 @@ Reprise du 17 décembre après la publication de la version glanes-v640. Le ritu
 
 Langue verte propose désormais un Bluff indépendant de cinq mots et le dictionnaire. Positions équilibrées sur six cartes en rituel et en mode libre. Guigne et boudoir corrigés pour ne plus présenter un sens réel comme faux.
 
+**Angloword**, l'app sœur pour l'anglais, a son propre dépôt (`C:\Users\yhp\angloword`) et son propre plan : `docs/PLAN-CODEX.md` dans ce dépôt. C'est le chantier en cours.
+
 ## Règles à respecter
 
 1. **Ne jamais pousser (`git push`) sans l'accord explicite du propriétaire.** Pousser publie le site.
