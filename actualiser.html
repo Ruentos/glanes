@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Actualiser Glanes</title>
+</head>
+<body style="font-family: system-ui, sans-serif; background: #1B2340; color: #F3EEE3; padding: 32px; text-align: center">
+<p id="message">Mise à jour de Glanes… Tes mots et ta série sont conservés.</p>
+<script>
+// Retire l'application enregistrée sur le téléphone (pas la progression), puis la recharge depuis le site.
+(async () => {
+  const message = document.getElementById("message");
+  if (!navigator.onLine) { message.textContent = "Pas de connexion : rien n'a été modifié. Réessaie en Wi-Fi."; return; }
+  try {
+    const enregistrement = await navigator.serviceWorker?.getRegistration();
+    await enregistrement?.unregister();
+    for (const cle of await caches.keys()) if (cle.startsWith("glanes-")) await caches.delete(cle);
+    location.replace("./");
+  } catch {
+    message.textContent = "La mise à jour a échoué. Ferme cette page et réessaie en Wi-Fi.";
+  }
+})();
+</script>
+</body>
+</html>
