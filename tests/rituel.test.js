@@ -169,3 +169,17 @@ test("des mots tous distincts, et 5 rappels quand il n'y a plus de mot inédit",
   assert.equal(r.etapes.length, 5);
   assert.deepEqual(r.bonus, ["v5"]);
 });
+test("un rituel du jour pas commencé, composé avec l'ancienne formule, est recomposé", () => {
+  const e = etatInitial();
+  const { formule, ...ancien } = composerRituel(e, RICHES, J);
+  e.rituel = { ...ancien, etapes: ancien.etapes.slice(0, 1) };
+  assert.equal(rituelDuJour(e, RICHES, J).etapes.length, 6);
+});
+test("un rituel commencé ou fini avec l'ancienne formule est conservé", () => {
+  const e = etatInitial();
+  const { formule, ...ancien } = composerRituel(e, RICHES, J);
+  for (const suite of [{ index: 2 }, { fini: true }]) {
+    e.rituel = { ...ancien, ...suite };
+    assert.equal(rituelDuJour(e, RICHES, J), e.rituel);
+  }
+});

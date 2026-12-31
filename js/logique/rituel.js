@@ -4,6 +4,9 @@ import { estVert } from "./verte.js";
 import { nouvelleCarte, revoir, promouvoirArgent, employer, aRevoir } from "./srs.js";
 import { enregistrerJour, garderJour } from "./serie.js";
 
+// Augmenter quand la composition change : un rituel du jour pas encore commencé est alors recomposé.
+const FORMULE = 2;
+
 const etape = (type, mot) => ({ type, mot, fait: false, reussi: null });
 
 export function composerRituel(etat, riches, jour) {
@@ -35,7 +38,7 @@ export function composerRituel(etat, riches, jour) {
   if (nouveaux.length) etapes.push(etape("motjuste", nouveaux[0]));
   etapes.push(...rappels.map(c => etape("rappel", c.mot)));
   const defiMot = nouveaux[0] ?? rappels.find(c => c.type === "riche")?.mot ?? null;
-  return { jour, etapes, index: 0, fini: false, bonus: dus.slice(rappels.length).map(c => c.mot),
+  return { jour, formule: FORMULE, etapes, index: 0, fini: false, bonus: dus.slice(rappels.length).map(c => c.mot),
            defi: { mot: defiMot, fait: false } };
 }
 
@@ -55,7 +58,9 @@ export function sansLangueVerte(etat, riches) {
 }
 
 export function rituelDuJour(etat, riches, jour) {
-  return etat.rituel?.jour === jour ? etat.rituel : composerRituel(etat, riches, jour);
+  const r = etat.rituel;
+  const garder = r?.jour === jour && (r.formule === FORMULE || r.index > 0 || r.fini);
+  return garder ? r : composerRituel(etat, riches, jour);
 }
 
 export function repondre(etat, jour, reussi) {

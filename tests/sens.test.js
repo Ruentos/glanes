@@ -62,12 +62,12 @@ test("Les autres sens apparaissent dans l’Herbier et seulement après le choix
   const page = String(fiche(app, { mot: longue.mot }));
   for (const exemple of longue.exemples) assert.ok(page.includes(exemple), exemple);
   for (const type of ["bluff", "motjuste", "rappel"]) {
-    app.etat.rituel = { jour, index: 0, etapes: [{ type, mot: longue.mot }, { type, mot }] };
+    app.etat.rituel = { jour, formule: 2, index: 0, etapes: [{ type, mot: longue.mot }, { type, mot }] };
     const resultat = dessiner(app);
     assert.ok(!String(resultat).includes(dernier));
     resultat.enfants.find(e => e.className === "options").enfants[0].click();
     assert.ok(String(resultat).includes(dernier));
-    app.etat.rituel = { jour, index: 0, etapes: [{ type, mot }, { type, mot }] };
+    app.etat.rituel = { jour, formule: 2, index: 0, etapes: [{ type, mot }, { type, mot }] };
     for (let i = 0; i < 3; i++) {
       const ecran = dessiner(app);
       assert.doesNotMatch(String(ecran), /mèche/);

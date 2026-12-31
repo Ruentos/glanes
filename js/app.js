@@ -2,6 +2,7 @@
 import { charger, sauver } from "./logique/stockage.js";
 import { jourDe } from "./logique/dates.js";
 import { chargerDonnees } from "./donnees.js";
+import { suivreMisesAJour } from "./maj.js";
 import { el, appliquerTheme } from "./ecrans/commun.js";
 
 const ECRANS = {
@@ -82,7 +83,9 @@ document.addEventListener("visibilitychange", () => {
 });
 
 if ("serviceWorker" in navigator && location.protocol !== "file:") {
-  navigator.serviceWorker.register("sw.js").catch(e => console.warn("service worker", e));
+  suivreMisesAJour(navigator.serviceWorker, {
+    page: document, surAccueil: () => app.ecran === "accueil", recharger: () => location.reload(),
+  }).catch(e => console.warn("service worker", e));
 }
 
 demarrer();

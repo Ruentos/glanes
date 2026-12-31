@@ -1,6 +1,7 @@
 // Réglages : thème, remise à zéro, sources.
 import { el, appliquerTheme } from "./commun.js";
 import { etatInitial } from "../logique/stockage.js";
+import { VERSION_APP } from "../maj.js";
 
 import { sansLangueVerte } from "../logique/rituel.js";
 
@@ -44,6 +45,7 @@ export function dessiner(app) {
         app.aller("accueil");
       } }, "Réinitialiser ma progression")),
     el("div", { class: "section" }, el("h2", {}, "À propos"),
+      el("p", { class: "doux" }, `Version ${VERSION_APP}`),
       el("p", { class: "doux" }, "Définitions issues du Wiktionnaire, licence CC BY-SA 4.0, extraites par kaikki.org. Fréquences : wordfreq."),
       el("p", { class: "doux" }, "Les lots 132 à 254 adaptent aussi des étymologies et exemples du Wiktionnaire. ", el("a", { href: "data/sources-10k.txt" }, "Sources et licence"), " · ", el("a", { href: "data/sources-20k.txt" }, "Sources des nouveaux lots"))));
 }
